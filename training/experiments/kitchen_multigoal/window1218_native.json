@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "scene": "FloorPlan1",
+  "anchor_id": 1218,
+  "category": "Window",
+  "object_id": "Window|-02.23|+01.43|-01.20",
+  "pose": [
+    -0.25,
+    0.9009995460510254,
+    -1.25,
+    270.0
+  ],
+  "reference_rgb_sha256": "35e35242ba156324d957b34e1c5a42882c916c8458e1fc26a92c460a8085428f",
+  "cold_replays": [
+    {
+      "metadata_visible": false,
+      "object_distance_m": 2.04996514,
+      "mask_pixels": 7186,
+      "centroid_xy": [
+        0.5110116956363832,
+        0.32330553055954586
+      ],
+      "rgb_mae": 0.00020594175170068028,
+      "rgb_max": 6,
+      "rgb_fraction_over_8": 0.0,
+      "layout_signature": "617b4f9455977a05e78c00bd20fee958d5b4372949e7c05a587faff73ed141c3"
+    },
+    {
+      "metadata_visible": false,
+      "object_distance_m": 2.04996514,
+      "mask_pixels": 7186,
+      "centroid_xy": [
+        0.5110116956363832,
+        0.32330553055954586
+      ],
+      "rgb_mae": 0.00020594175170068028,
+      "rgb_max": 6,
+      "rgb_fraction_over_8": 0.0,
+      "layout_signature": "617b4f9455977a05e78c00bd20fee958d5b4372949e7c05a587faff73ed141c3"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+# New Photographs, Familiar Destinations?
+
+**Success criteria, visual similarity and spatial overlap in VUSFA zero-shot navigation**
+
+A robot given a new photograph drives to a familiar kitchen window. It may have recognized a new place. It may also have repeated a route it already knew. To tell these explanations apart, we kept the full trajectory and asked two questions: *Did the robot stop where it was asked to go? What other photograph would have earned it credit for that very same stop?*
+
+This repository accompanies a study of the zero-shot protocol in [Siriwardhana et al. (2019)](https://arxiv.org/abs/1908.06376). It contains our training and evaluation code, the precise policy checkpoint used in the paired experiments, and the episode records behind the results below. **[Read the English report (PDF)](report/new-photographs-familiar-destinations.pdf).**
+
+## Recompute the results
+
+From the root of a checkout, using Python 3:
+
+```sh
+python evaluation/reproduce.py
+```
+
+The command reads the archived trials and scores the recorded paths. It runs on CPU with the Python standard library and needs no simulator, downloaded visual encoder or retraining. The archive contains **13,600** main-evaluation trajectories and **1,600** additional goal-exchange trajectories. See the [evaluation directory](evaluation/) for the registration, scoring code and live-policy evaluation requirements.
+
+## What the robot actually did
+
+We froze one policy in AI2-THOR's FloorPlan1 kitchen. Five target photographs had been used in training. All other 675 cardinal views were held out and ranked by their maximum frozen ResNet-50 cosine similarity to the training views. Each target was tested from ten reachable, initially unsolved poses. Both controllers received the same starts, headings and random seeds, with a 500-step limit per episode.
+
+An **arrival** is any visit within 1 m of the assigned goal by navigable distance and within a heading error strictly below 25°. A **correct stop** requires the agent to issue STOP there. Each percentage below uses all episodes in its row.
+
+| Goal set | Episodes per controller | Actor arrival | Actor correct stop | SF lookahead arrival | SF lookahead correct stop |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Trained, 5 goals | 50 | 47 (94.00%) | 46 (92.00%) | 40 (80.00%) | 40 (80.00%) |
+| Held out, 337 low-similarity goals | 3,370 | 148 (4.39%) | 102 (3.03%) | 72 (2.14%) | 53 (1.57%) |
+| Held out, 338 high-similarity goals | 3,380 | 663 (19.62%) | 566 (16.75%) | 432 (12.78%) | 407 (12.04%) |
+
+The Actor reached its assigned held-out goal in **811 of 6,750** episodes and stopped correctly in **668**. In **551 of those 668** successful stops, the very same final pose would also satisfy a training goal. The high-similarity advantage in correct stopping was **13.72 percentage points** (95% interval 10.70–16.74). After removing targets whose success regions could overlap a trained destination, it was **0.54 points** (−0.50 to 1.66). The report also scores the same paths at 0.50 m and 0.25 m, and clusters its uncertainty estimates by target floor position.
+
+One trajectory captures the distinction. In trial 7 for goal 1188 the robot began 2.56 m away. By step 11 it was within 0.97 m and 15° of the requested view. It continued until step 50 and stopped at a pose acceptable for two trained goals, 1.14 m from the requested one. An arrival-only score gives this episode full credit.
+
+In the original VUSFA implementation, entering the exact discrete target state ends an episode automatically. The local spatial tolerances allow us to study recognition and overlapping endpoints explicitly. The percentages above measure our kitchen experiment; the report separately audits the neighbourhood structure of the authors' four released scenes.
+
+## Model, training and evaluation
+
+Four recent observations and a target photograph pass through a frozen visual backbone. The variational state and goal encodings feed a successor-feature predictor and a goal-weight head. Their inner product estimates value, and the Actor also receives the predicted successor features. We kept this central VUSFA design while adapting training to synchronous PPO, five actions including STOP, dense potential-based rewards and auxiliary route-action supervision.
+
+| Training setting | Value |
+| --- | --- |
+| Task | One fixed-layout kitchen, five image goals, random feasible starts and headings |
+| Sampling | 2,048 balanced logical robots × four steps, giving 8,192 new transitions per round |
+| Optimization | Four PPO passes, minibatch 512, Adam, initial learning rate 0.00002, discount 0.958 |
+| Motion | Forward/backward 0.25 m, left/right 15°, explicit STOP |
+| Representation | Frozen legacy ResNet-50. The SF loss trains its predictor with the shared variational encoder detached on this loss path. |
+
+The **Actor** evaluates a frozen policy with sampled state and goal encodings. The **SF lookahead controller** retains the Actor's STOP decision. When it continues, four independent simulator copies preview forward, backward, left and right; the controller ranks the legal moves by the successor value of their resulting observation histories. This supplementary controller has access to simulated next observations and omits the immediate reward from its ranking. [Barreto et al. (2017)](https://proceedings.neurips.cc/paper_files/paper/2017/file/350db081a661525235354dd3e19b8c05-Paper.pdf) instead learn action-conditioned successor features for generalized policy improvement.
+
+## Files and runtime
+
+| Location | Contents |
+| --- | --- |
+| [training/](training/) | PyTorch training code, the five-goal run configuration and setup requirements |
+| [evaluation/](evaluation/) | Paired inference, goal exchange, trajectory records, and offline scoring |
+| [checkpoints/round_01665.pt](checkpoints/round_01665.pt) | Frozen local model at round 1,665, after 13,639,680 environment steps |
+| [report/](report/) | English PDF of the study |
+
+The checkpoint is **27,297,933 bytes**, SHA-256 `f16a353a87f3fb4b259e220c1515a5185c8ad8784dd776c1eb04315c0fc625f3`. The image encoder is distributed separately; its [download and checksum](NOTICE.md) identify the exact legacy weights. Fresh navigation rollouts and training also require the calibrated kitchen assets and custom Windows LoCoBot player described in the [training setup](training/). Offline rescoring uses the recorded trajectories directly.
+
+## License and attribution
+
+Our original project code and locally trained policy parameters are released under the [MIT License](LICENSE). [Provenance and attribution](NOTICE.md) identifies the original VUSFA paper and source revision, the pretrained visual weights, and AI2-THOR. When discussing the results, cite the report as *New Photographs, Familiar Destinations? Success criteria, visual similarity and spatial overlap in VUSFA zero-shot navigation* and identify the checkpoint or repository revision used.

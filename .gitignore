@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+*.pt
+!checkpoints/round_01665.pt
+*.pth
+*.h5
+*.hdf5
+runs/

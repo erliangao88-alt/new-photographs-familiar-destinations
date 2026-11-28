@@ -1,0 +1,76 @@
+{
+  "visual_backbone": {
+    "file": "candidate_keras_v02_notop.h5",
+    "bytes": 94653016,
+    "sha256": "751baea102ae63f0990607883ff819cfe18276d5116605673c5ff7e42e34e945",
+    "url": "https://github.com/fchollet/deep-learning-models/releases/download/v0.2/resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5"
+  },
+  "windows_player": {
+    "AI2-THOR-Base.dll": "b165e53a6dcea6d5685bd5b45c1f7206f74a7f5e73e41244d096d1f56d92c8eb",
+    "AI2THOR.exe": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd",
+    "Assembly-CSharp-firstpass.dll": "14a8ca8fd31a1ea79b2b1c18d3fe0c971182aa90bcf40b75241d2abf96e1f7aa",
+    "Assembly-CSharp.dll": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439",
+    "UnityPlayer.dll": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11",
+    "data.unity3d": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c"
+  },
+  "window_catalog": {
+    "cardinal/FloorPlan1.npz": {
+      "bytes": 51511559,
+      "sha256": "b54f3b954f296886dc3ad0e7ed77d08da7f212c079df8d1ad438880dbd83bb7d"
+    },
+    "anchors/distance_audit.json": {
+      "bytes": 3087,
+      "sha256": "3ee0f07d65ec0c31b5188917336c352365b0f61577e8be2990bed302f43c670b"
+    },
+    "anchors/distance_manifest.json": {
+      "bytes": 586,
+      "sha256": "3b6e88aa7f013289b024bdcba7ead47401e4a7a8fcd5c9633217ace18270f4e3"
+    },
+    "anchors/FloorPlan1.barriers.json": {
+      "bytes": 307,
+      "sha256": "17d7d3186fca3cb9cf24491de1ad36debdd996c43792871baa9caaead7a2accb"
+    },
+    "anchors/FloorPlan1.boundary.npz": {
+      "bytes": 11843,
+      "sha256": "4454c8204f41b4ec93a85e63ce5622c79a08ed0ab133c86f289ca5a30951a972"
+    },
+    "anchors/FloorPlan1.distances.npz": {
+      "bytes": 4175,
+      "sha256": "e0fa2d726908c9e1a488c98ab6677c865aad9e82304417fd2cea97a947931b08"
+    },
+    "anchors/FloorPlan1.field.npz": {
+      "bytes": 16207,
+      "sha256": "f4b07e848c3bf3eb4c2bd2bb6e6ed28248a8d337485589d77bf92629fd498637"
+    },
+    "anchors/FloorPlan1.json": {
+      "bytes": 1300,
+      "sha256": "68886c67f29f906dd877f5e3106f2a564403c84921ac48f2a89481f99d749753"
+    },
+    "anchors/FloorPlan1.poses.npy": {
+      "bytes": 65408,
+      "sha256": "48e771cc69210b4315e462b17593067032d4ad09e7c933386a640a8741f654b7"
+    },
+    "anchors/FloorPlan1.rgb.npy": {
+      "bytes": 614154368,
+      "sha256": "2a591de48ee8d1df3c4f01cc7fbd2d3c4f3a358b9558809d17f31a0b198d7516"
+    },
+    "anchors/FloorPlan1.survey.npz": {
+      "bytes": 43475,
+      "sha256": "132373148eb5a58b1d54a68eaba4036b14924adc6d846250309ae2f93b1225c1"
+    }
+  },
+  "base_environment": {
+    "anchors/FloorPlan1.field.npz": {
+      "bytes": 16207,
+      "sha256": "f4b07e848c3bf3eb4c2bd2bb6e6ed28248a8d337485589d77bf92629fd498637"
+    },
+    "anchors/FloorPlan1.json": {
+      "bytes": 1297,
+      "sha256": "4b07b6bc57d6036c213b86c1b89384193e4d1124f10c96d13d075c1015f7925a"
+    },
+    "protocol/protocol.json": {
+      "bytes": 184027,
+      "sha256": "f99ae29cfc0be227add1820ae5ef169a1f0d0dc039e5442673991e1ede39f672"
+    }
+  }
+}

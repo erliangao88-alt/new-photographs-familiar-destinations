@@ -1,0 +1,547 @@
+{
+  "archive": "https://vision.stanford.edu/yukezhu/thor_v1_scene_dumps.zip",
+  "source_task_list": "https://github.com/shamanez/VUSFA-Variational-Universal-Successor-Features-Approximator/blob/8a0c76575a3b793b949616663e5e8f4f134d57b3/6.USF-A3C-Dep-VAR-S/constants.py#L32-L37",
+  "source_reader": "https://github.com/shamanez/VUSFA-Variational-Universal-Successor-Features-Approximator/blob/8a0c76575a3b793b949616663e5e8f4f134d57b3/6.USF-A3C-Dep-VAR-S/scene_loader.py",
+  "feature_slot": 0,
+  "metric": "maximum cosine with same-room retained reference features; graph distance is separately minimized",
+  "unreachable": "included in whole-candidate denominator, excluded from finite-distance correlation and near/far cosine contrast",
+  "train_ids": {
+    "bathroom_02": [
+      26,
+      37,
+      43,
+      53,
+      69
+    ],
+    "bedroom_04": [
+      134,
+      264,
+      320,
+      384,
+      387
+    ],
+    "kitchen_02": [
+      368,
+      90,
+      136,
+      207,
+      157,
+      329
+    ],
+    "living_room_08": [
+      193,
+      92,
+      135,
+      206,
+      228,
+      254
+    ]
+  },
+  "sha256": {
+    "bathroom_02": "4ea0a8d65ef984548e0e68f03764f7b715e33bf8eba93ef99a35ccbdfe192a30",
+    "bedroom_04": "8642bc9873ffe07dbf8d25940ebcc7590d95794a7d61f79725ed08f7e3c4b000",
+    "kitchen_02": "bb222aa90c463c10bbaf76897165a9fb1c116d5a0706fcab5d17fa109c5b1386",
+    "living_room_08": "fe90830e37ad1c0feffe0867fb751bbaa8c9cb50dfeaeefc2ad84feceb33781b"
+  },
+  "per_room": {
+    "bathroom_02": {
+      "n": 175,
+      "reachable": 175,
+      "unreachable": 0,
+      "near_n": 41,
+      "near_share_all": 0.2342857142857143,
+      "near_share_reachable": 0.2342857142857143,
+      "far_n": 134,
+      "near_mean": 0.751256992694903,
+      "far_mean": 0.6875420570985817,
+      "near_median": 0.742777978706762,
+      "far_median": 0.6875981197465393,
+      "difference": 0.06371493559632124,
+      "bands": {
+        "1": {
+          "n": 15,
+          "mean": 0.7723053619879283
+        },
+        "2": {
+          "n": 26,
+          "mean": 0.7391137027181576
+        },
+        "3-4": {
+          "n": 43,
+          "mean": 0.7151859152573911
+        },
+        "5-8": {
+          "n": 87,
+          "mean": 0.675332490537557
+        },
+        "9+": {
+          "n": 4,
+          "mean": 0.6559286545936724
+        },
+        "unreachable": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "spearman_steps_similarity_reachable": -0.3465544063130389
+    },
+    "bedroom_04": {
+      "n": 403,
+      "reachable": 383,
+      "unreachable": 20,
+      "near_n": 39,
+      "near_share_all": 0.0967741935483871,
+      "near_share_reachable": 0.10182767624020887,
+      "far_n": 344,
+      "near_mean": 0.721311905479109,
+      "far_mean": 0.6748036393459066,
+      "near_median": 0.7526568716085468,
+      "far_median": 0.6937875147926011,
+      "difference": 0.04650826613320236,
+      "bands": {
+        "1": {
+          "n": 12,
+          "mean": 0.7520167891327011
+        },
+        "2": {
+          "n": 27,
+          "mean": 0.7076652905219569
+        },
+        "3-4": {
+          "n": 85,
+          "mean": 0.7587582514165073
+        },
+        "5-8": {
+          "n": 87,
+          "mean": 0.7232615882656466
+        },
+        "9+": {
+          "n": 172,
+          "mean": 0.6088037347992877
+        },
+        "unreachable": {
+          "n": 20,
+          "mean": 0.5900054144856506
+        }
+      },
+      "spearman_steps_similarity_reachable": -0.4905891703983467
+    },
+    "kitchen_02": {
+      "n": 670,
+      "reachable": 670,
+      "unreachable": 0,
+      "near_n": 60,
+      "near_share_all": 0.08955223880597014,
+      "near_share_reachable": 0.08955223880597014,
+      "far_n": 610,
+      "near_mean": 0.7715877116028488,
+      "far_mean": 0.5979686819670494,
+      "near_median": 0.767701910433721,
+      "far_median": 0.5776773472982595,
+      "difference": 0.17361902963579934,
+      "bands": {
+        "1": {
+          "n": 18,
+          "mean": 0.7834527838798508
+        },
+        "2": {
+          "n": 42,
+          "mean": 0.7665026806269908
+        },
+        "3-4": {
+          "n": 106,
+          "mean": 0.7850149555804137
+        },
+        "5-8": {
+          "n": 104,
+          "mean": 0.6622074306803969
+        },
+        "9+": {
+          "n": 400,
+          "mean": 0.5316993447940376
+        },
+        "unreachable": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "spearman_steps_similarity_reachable": -0.7809773001181556
+    },
+    "living_room_08": {
+      "n": 462,
+      "reachable": 458,
+      "unreachable": 4,
+      "near_n": 72,
+      "near_share_all": 0.15584415584415584,
+      "near_share_reachable": 0.1572052401746725,
+      "far_n": 386,
+      "near_mean": 0.8126681266243347,
+      "far_mean": 0.7450347387919113,
+      "near_median": 0.8313292550062554,
+      "far_median": 0.769063708517809,
+      "difference": 0.06763338783242345,
+      "bands": {
+        "1": {
+          "n": 24,
+          "mean": 0.8412952529781493
+        },
+        "2": {
+          "n": 48,
+          "mean": 0.7983545634474275
+        },
+        "3-4": {
+          "n": 116,
+          "mean": 0.7869720753306538
+        },
+        "5-8": {
+          "n": 108,
+          "mean": 0.7417355902185757
+        },
+        "9+": {
+          "n": 162,
+          "mean": 0.7172049672328129
+        },
+        "unreachable": {
+          "n": 4,
+          "mean": 0.7264159526506759
+        }
+      },
+      "spearman_steps_similarity_reachable": -0.33134357071618215
+    }
+  },
+  "pooled": {
+    "n": 1710,
+    "reachable": 1686,
+    "unreachable": 24,
+    "near_n": 212,
+    "near_share_all": 0.1239766081871345,
+    "near_share_reachable": 0.1257413997627521,
+    "far_n": 1474,
+    "near_mean": 0.7723588152231099,
+    "far_mean": 0.6625558973946946,
+    "near_median": 0.7735970201166609,
+    "far_median": 0.6868902049772823,
+    "difference": 0.10980291782841534,
+    "bands": {
+      "1": {
+        "n": 69,
+        "mean": 0.7956814214597715
+      },
+      "2": {
+        "n": 143,
+        "mean": 0.7611052499760493
+      },
+      "3-4": {
+        "n": 350,
+        "mean": 0.7707079764467161
+      },
+      "5-8": {
+        "n": 386,
+        "mean": 0.7011779828762853
+      },
+      "9+": {
+        "n": 738,
+        "mean": 0.591063549611359
+      },
+      "unreachable": {
+        "n": 24,
+        "mean": 0.6127405041798215
+      }
+    },
+    "spearman_steps_similarity_reachable": -0.5845264287935885
+  },
+  "source5_20_goals": {
+    "source": "https://github.com/shamanez/VUSFA-Variational-Universal-Successor-Features-Approximator/blob/8a0c76575a3b793b949616663e5e8f4f134d57b3/5.USF-Dep-Policy-A3C/constants.py#L30-L35",
+    "train_ids": {
+      "bathroom_02": [
+        26,
+        37,
+        43,
+        53,
+        69
+      ],
+      "bedroom_04": [
+        134,
+        264,
+        320,
+        384,
+        387
+      ],
+      "kitchen_02": [
+        90,
+        136,
+        207,
+        157,
+        329
+      ],
+      "living_room_08": [
+        193,
+        92,
+        135,
+        228,
+        254
+      ]
+    },
+    "per_room": {
+      "bathroom_02": {
+        "n": 175,
+        "reachable": 175,
+        "unreachable": 0,
+        "near_n": 41,
+        "near_share_all": 0.2342857142857143,
+        "near_share_reachable": 0.2342857142857143,
+        "far_n": 134,
+        "near_mean": 0.751256992694903,
+        "far_mean": 0.6875420570985817,
+        "near_median": 0.742777978706762,
+        "far_median": 0.6875981197465393,
+        "difference": 0.06371493559632124,
+        "bands": {
+          "1": {
+            "n": 15,
+            "mean": 0.7723053619879283
+          },
+          "2": {
+            "n": 26,
+            "mean": 0.7391137027181576
+          },
+          "3-4": {
+            "n": 43,
+            "mean": 0.7151859152573911
+          },
+          "5-8": {
+            "n": 87,
+            "mean": 0.675332490537557
+          },
+          "9+": {
+            "n": 4,
+            "mean": 0.6559286545936724
+          },
+          "unreachable": {
+            "n": 0,
+            "mean": null
+          }
+        },
+        "spearman_steps_similarity_reachable": -0.3465544063130389
+      },
+      "bedroom_04": {
+        "n": 403,
+        "reachable": 383,
+        "unreachable": 20,
+        "near_n": 39,
+        "near_share_all": 0.0967741935483871,
+        "near_share_reachable": 0.10182767624020887,
+        "far_n": 344,
+        "near_mean": 0.721311905479109,
+        "far_mean": 0.6748036393459066,
+        "near_median": 0.7526568716085468,
+        "far_median": 0.6937875147926011,
+        "difference": 0.04650826613320236,
+        "bands": {
+          "1": {
+            "n": 12,
+            "mean": 0.7520167891327011
+          },
+          "2": {
+            "n": 27,
+            "mean": 0.7076652905219569
+          },
+          "3-4": {
+            "n": 85,
+            "mean": 0.7587582514165073
+          },
+          "5-8": {
+            "n": 87,
+            "mean": 0.7232615882656466
+          },
+          "9+": {
+            "n": 172,
+            "mean": 0.6088037347992877
+          },
+          "unreachable": {
+            "n": 20,
+            "mean": 0.5900054144856506
+          }
+        },
+        "spearman_steps_similarity_reachable": -0.4905891703983467
+      },
+      "kitchen_02": {
+        "n": 671,
+        "reachable": 671,
+        "unreachable": 0,
+        "near_n": 49,
+        "near_share_all": 0.07302533532041729,
+        "near_share_reachable": 0.07302533532041729,
+        "far_n": 622,
+        "near_mean": 0.7608222844411994,
+        "far_mean": 0.5974422909505546,
+        "near_median": 0.7674344158177102,
+        "far_median": 0.5837464402579744,
+        "difference": 0.1633799934906448,
+        "bands": {
+          "1": {
+            "n": 15,
+            "mean": 0.7732726071765567
+          },
+          "2": {
+            "n": 34,
+            "mean": 0.75532949499913
+          },
+          "3-4": {
+            "n": 90,
+            "mean": 0.7704546946891856
+          },
+          "5-8": {
+            "n": 106,
+            "mean": 0.6791693005217472
+          },
+          "9+": {
+            "n": 426,
+            "mean": 0.5405545459951011
+          },
+          "unreachable": {
+            "n": 0,
+            "mean": null
+          }
+        },
+        "spearman_steps_similarity_reachable": -0.756060742304536
+      },
+      "living_room_08": {
+        "n": 463,
+        "reachable": 459,
+        "unreachable": 4,
+        "near_n": 62,
+        "near_share_all": 0.13390928725701945,
+        "near_share_reachable": 0.13507625272331156,
+        "far_n": 397,
+        "near_mean": 0.7937324766244778,
+        "far_mean": 0.7406114509127345,
+        "near_median": 0.822284287931826,
+        "far_median": 0.7657033995884135,
+        "difference": 0.053121025711743264,
+        "bands": {
+          "1": {
+            "n": 20,
+            "mean": 0.8289735110692529
+          },
+          "2": {
+            "n": 42,
+            "mean": 0.7769510316507755
+          },
+          "3-4": {
+            "n": 127,
+            "mean": 0.7824262166503069
+          },
+          "5-8": {
+            "n": 108,
+            "mean": 0.7329587661222584
+          },
+          "9+": {
+            "n": 162,
+            "mean": 0.7129325293614981
+          },
+          "unreachable": {
+            "n": 4,
+            "mean": 0.7264159526506759
+          }
+        },
+        "spearman_steps_similarity_reachable": -0.2956487981380822
+      }
+    },
+    "pooled": {
+      "n": 1712,
+      "reachable": 1688,
+      "unreachable": 24,
+      "near_n": 191,
+      "near_share_all": 0.11156542056074767,
+      "near_share_reachable": 0.11315165876777251,
+      "far_n": 1497,
+      "near_mean": 0.7613843272382863,
+      "far_mean": 0.6612524639744839,
+      "near_median": 0.7703331571051066,
+      "far_median": 0.6842667769174153,
+      "difference": 0.10013186326380241,
+      "bands": {
+        "1": {
+          "n": 62,
+          "mean": 0.786892600458786
+        },
+        "2": {
+          "n": 129,
+          "mean": 0.7491245370082784
+        },
+        "3-4": {
+          "n": 345,
+          "mean": 0.7650912978640193
+        },
+        "5-8": {
+          "n": 388,
+          "mean": 0.7031679831247108
+        },
+        "9+": {
+          "n": 764,
+          "mean": 0.5930749520344607
+        },
+        "unreachable": {
+          "n": 24,
+          "mean": 0.6127405041798215
+        }
+      },
+      "spearman_steps_similarity_reachable": -0.5769246525362836
+    }
+  },
+  "range_36": {
+    "n": [
+      1712,
+      1712
+    ],
+    "reachable": [
+      1688,
+      1688
+    ],
+    "unreachable": [
+      24,
+      24
+    ],
+    "near_n": [
+      186,
+      201
+    ],
+    "near_share_all": [
+      0.10864485981308411,
+      0.11740654205607477
+    ],
+    "near_share_reachable": [
+      0.11018957345971564,
+      0.11907582938388625
+    ],
+    "far_n": [
+      1487,
+      1502
+    ],
+    "near_mean": [
+      0.746122836749783,
+      0.7724081649760107
+    ],
+    "far_mean": [
+      0.6505492985875387,
+      0.6626979150594269
+    ],
+    "near_median": [
+      0.7512255599519939,
+      0.7735970201166609
+    ],
+    "far_median": [
+      0.6765034587059924,
+      0.687883036569372
+    ],
+    "difference": [
+      0.09206462283066597,
+      0.11246265364140096
+    ],
+    "spearman_steps_similarity_reachable": [
+      -0.5955468184429933,
+      -0.5204872350491078
+    ]
+  }
+}
