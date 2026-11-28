@@ -14,7 +14,7 @@ From the root of a checkout, using Python 3:
 python evaluation/reproduce.py
 ```
 
-The command reads the archived trials and scores the recorded paths. It runs on CPU with the Python standard library and needs no simulator, downloaded visual encoder or retraining. The archive contains **13,600** main-evaluation trajectories and **1,600** additional goal-exchange trajectories. See the [evaluation directory](evaluation/) for the registration, scoring code and live-policy evaluation requirements.
+The [scoring script](evaluation/reproduce.py) reads the recorded paths from the [trajectory archive](evaluation/data/audit.zip) in [release v1.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v1.0.0). It runs on CPU with the Python standard library and needs no simulator, downloaded visual encoder or retraining. The archive contains **13,600** main-evaluation trajectories and **1,600** additional goal-exchange trajectories. See the [evaluation directory](evaluation/) for the registration, scoring code and live-policy evaluation requirements.
 
 ## What the robot actually did
 
@@ -28,11 +28,24 @@ An **arrival** is any visit within 1 m of the assigned goal by navigable distanc
 | Held out, 337 low-similarity goals | 3,370 | 148 (4.39%) | 102 (3.03%) | 72 (2.14%) | 53 (1.57%) |
 | Held out, 338 high-similarity goals | 3,380 | 663 (19.62%) | 566 (16.75%) | 432 (12.78%) | 407 (12.04%) |
 
-The Actor reached its assigned held-out goal in **811 of 6,750** episodes and stopped correctly in **668**. In **551 of those 668** successful stops, the very same final pose would also satisfy a training goal. The high-similarity advantage in correct stopping was **13.72 percentage points** (95% interval 10.70–16.74). After removing targets whose success regions could overlap a trained destination, it was **0.54 points** (−0.50 to 1.66). The report also scores the same paths at 0.50 m and 0.25 m, and clusters its uncertainty estimates by target floor position.
+In §5 of the preprint, the Actor reached its assigned held-out goal in **811 of 6,750** episodes and stopped correctly in **668**. In **551 of those 668** successful stops, the very same final pose would also satisfy a training goal. In §6, the high-minus-low difference in correct-stop rates was **13.72 percentage points** (95% interval 10.70–16.74). Among the 435 held-out targets whose success regions were disjoint from all trained destinations, the Actor stopped correctly in 30/1,440 high-similarity trials and 45/2,910 low-similarity trials. The difference fell to **0.54 points** (−0.50 to 1.66). The report also scores the same paths at 0.50 m and 0.25 m, and clusters its uncertainty estimates by target floor position.
 
 One trajectory captures the distinction. In trial 7 for goal 1188 the robot began 2.56 m away. By step 11 it was within 0.97 m and 15° of the requested view. It continued until step 50 and stopped at a pose acceptable for two trained goals, 1.14 m from the requested one. An arrival-only score gives this episode full credit.
 
 In the original VUSFA implementation, entering the exact discrete target state ends an episode automatically. The local spatial tolerances allow us to study recognition and overlapping endpoints explicitly. The percentages above measure our kitchen experiment; the report separately audits the neighbourhood structure of the authors' four released scenes.
+
+### What changed when we exchanged the goal image?
+
+In §7.1 of the preprint, each pair of photographs was tested from ten shared starts. We kept the start pose and seed fixed, supplied each image in turn, and scored each final STOP against both destinations. Each row contains 400 episodes (20 pairs × 10 starts × 2 images). Subtracting the alternative-image stop rate from the supplied-image stop rate gives the difference in the last column.
+
+| Controller | Similarity | STOP at supplied goal | STOP at alternative goal | Difference (percentage points) |
+| --- | --- | ---: | ---: | ---: |
+| Actor | High | 56/400 | 6/400 | 12.50 |
+| Actor | Low | 1/400 | 0/400 | 0.25 |
+| SF lookahead | High | 50/400 | 0/400 | 12.50 |
+| SF lookahead | Low | 1/400 | 2/400 | −0.25 |
+
+Both controllers stopped more often at the supplied goal on high-similarity pairs. Each stopped correctly only once on low-similarity pairs, leaving too few correct stops to judge whether it distinguished the images. The archive records the main Actor trials in `actor.jsonl` and the goal exchanges in `extra_actor.jsonl` and `extra_sf.jsonl`. The [paired scoring script](evaluation/cross_score.py) also computes intervals by resampling goal pairs.
 
 ## Model, training and evaluation
 
