@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="Replay a recorded VUSFA navigation trial and compare arrival with a correct stop at the assigned destination.">
+  <title>Would you count this run? · New Photographs, Familiar Destinations?</title>
+  <link rel="stylesheet" href="./replay.css">
+  <script defer src="./replay.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="project-link" href="https://github.com/erliangao88-alt/new-photographs-familiar-destinations#readme">
+        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="4" fill="#163c39"/><path d="M6 7v8l4 4 9-9" fill="none" stroke="#b5e0c8" stroke-width="2"/><path d="M17.8 5.8 21.2 9.2 17.8 12.6 14.4 9.2Z" fill="#eec297"/></svg>
+        <span>New Photographs, Familiar Destinations?</span>
+      </a>
+      <a class="repo-link" href="https://github.com/erliangao88-alt/new-photographs-familiar-destinations">GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <div class="intro">
+        <p class="subject">VUSFA <span aria-hidden="true">/</span> Successor representation navigation</p>
+        <h1>Would you count this run?</h1>
+        <p class="lede">The robot was given an unseen goal photograph. Replay its route and choose what earns it a success.</p>
+      </div>
+      <noscript><p class="notice">Enable JavaScript to play and rescore the recorded trajectory.</p></noscript>
+      <p id="load-message" class="notice" role="status">Loading the recorded trajectory…</p>
+      <div id="experiment" class="experiment" hidden>
+        <section class="replay-panel" aria-labelledby="map-heading">
+          <div class="map-surface">
+            <div class="chart-header">
+              <h2 id="map-heading">Kitchen trajectory</h2>
+              <span class="scene" id="trial-label"></span>
+            </div>
+            <svg id="map" role="img" aria-labelledby="plot-title plot-desc" viewBox="0 0 600 332">
+              <title id="plot-title">Overhead map of the recorded robot trajectory</title>
+              <desc id="plot-desc">The arrow shows robot position and heading. The diamond marks the assigned goal. Rings mark trained goals whose stopping criteria the final pose satisfied.</desc>
+              <g id="grid" aria-hidden="true"></g>
+              <g id="anchors" aria-hidden="true"></g>
+              <g id="destinations" aria-hidden="true"></g>
+              <g aria-hidden="true">
+                <polyline id="trail-outline" class="trail-outline"></polyline>
+                <polyline id="trail" class="trail"></polyline>
+              </g>
+              <g id="landmarks" aria-hidden="true"></g>
+              <g id="evidence-marker" aria-hidden="true" visibility="hidden">
+                <circle r="10" class="evidence-center"></circle>
+                <circle r="15" class="evidence-halo"></circle>
+                <path id="evidence-leader" class="evidence-leader"></path>
+                <text id="map-evidence-label" class="map-label evidence-label"></text>
+              </g>
+              <g id="robot" aria-hidden="true">
+                <circle r="10" fill="#142c2d" stroke="#fff7e7" stroke-width="1.7"></circle>
+                <path d="M0 -8 L5.3 5.2 L0 2.7 L-5.3 5.2 Z" fill="#fff7e7"></path>
+              </g>
+            </svg>
+            <ul class="legend" aria-label="Map key">
+              <li><svg width="13" height="13" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="9" fill="none" stroke="#fff7e7" stroke-width="1.6"/><path d="M0 -7 4.8 4.5 0 2 -4.8 4.5Z" fill="#fff7e7"/></svg>Robot</li>
+              <li><span class="route-key"></span>Recorded route</li>
+              <li><span class="goal-key"></span>Assigned goal</li>
+              <li><span class="training-key"></span>Trained goal</li>
+            </ul>
+          </div>
+          <div class="transport">
+            <div class="transport-top">
+              <div class="step-count">Step <b id="step-number">0</b><span> / <span id="step-total">50</span></span></div>
+              <span class="action-readout" id="action"></span>
+            </div>
+            <div class="playback-row">
+              <button type="button" id="play" aria-label="Replay trajectory"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="play-icon" d="M6 3.5 16 10 6 16.5Z"/></svg><span id="play-label">Replay</span></button>
+              <input id="step" type="range" min="0" step="1" max="50" value="50" aria-label="Trajectory step">
+            </div>
+            <div class="jump-row">
+              <span>Jump to</span>
+              <button type="button" data-seek="arrival">First arrival <span id="jump-arrival"></span></button>
+              <button type="button" data-seek="stop">Final STOP <span id="jump-stop"></span></button>
+            </div>
+          </div>
+        </section>
+        <section class="scoring" aria-labelledby="scoring-heading">
+          <h2 id="scoring-heading">Score the trajectory</h2>
+          <fieldset class="rules"><legend class="sr-only">Choose a scoring rule</legend>
+            <label><input type="radio" name="rule" value="arrival" checked><span>Arrival</span></label>
+            <label><input type="radio" name="rule" value="stop"><span>Correct STOP</span></label>
+          </fieldset>
+          <p id="rule-description" class="rule-description"></p>
+          <div class="verdict-wrap" id="verdict" data-status="pending" aria-live="polite" aria-atomic="true">
+            <div class="verdict-kicker">Verdict <span class="small-rule"></span> <span id="evidence-step" data-step=""></span></div>
+            <div class="verdict-title"><span id="verdict-icon" aria-hidden="true"></span><strong id="verdict-text">Pending</strong></div>
+            <p id="evidence-text"></p>
+          </div>
+          <dl class="telemetry">
+            <div><dt>Navigable distance</dt><dd id="distance"></dd></div>
+            <div><dt>Heading error</dt><dd id="heading"></dd></div>
+          </dl>
+          <p id="telemetry-caption" class="telemetry-caption">Measured at the displayed step, relative to the assigned goal.</p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <p>AI2-THOR <span aria-hidden="true">·</span> FloorPlan1 <span aria-hidden="true">·</span> Frozen VUSFA Actor</p>
+      <nav aria-label="Study resources">
+        <a id="archive-link" href="https://github.com/erliangao88-alt/new-photographs-familiar-destinations/blob/v1.0.0/evaluation/data/audit.zip">Trajectory archive ↗</a>
+        <a id="scoring-link" href="https://github.com/erliangao88-alt/new-photographs-familiar-destinations/blob/v1.0.0/evaluation/reproduce.py">Scoring code ↗</a>
+        <a href="https://github.com/erliangao88-alt/new-photographs-familiar-destinations#readme">Study README ↗</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
