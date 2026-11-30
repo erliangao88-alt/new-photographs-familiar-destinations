@@ -1,17 +1,38 @@
 # New Photographs, Familiar Destinations?
 
-**Success criteria, visual similarity and spatial overlap in VUSFA zero-shot navigation**
+**Zero-shot visual navigation with successor representations**
 
-A robot given a new photograph drives to a familiar kitchen window. It may have recognized a new place. It may also have repeated a route it already knew. To tell these explanations apart, we kept the full trajectory and asked two questions: *Did the robot stop where it was asked to go? What other photograph would have earned it credit for that very same stop?*
+In an AI2-THOR kitchen, we test how well VUSFA uses successor features (SF) to navigate to the place shown in a new goal photograph.
 
-This repository accompanies a study of the zero-shot protocol in [Siriwardhana et al. (2019)](https://arxiv.org/abs/1908.06376). It contains our training and evaluation code, the precise policy checkpoint used in the paired experiments, and the episode records behind the results below. **[Read the English report (PDF)](report/new-photographs-familiar-destinations.pdf).**
+[Read the English report (PDF)](report/new-photographs-familiar-destinations.pdf) · [Recompute the results](#recompute-the-results) · [Explore the evaluation data](evaluation/)
+
+**The robot entered the goal region at step 11. It kept moving and stopped at step 50. Should this count as success?**
+
+![Animated top-down replay of the VUSFA Actor navigating to held-out goal 1188. It enters the goal region at step 11, then stops outside it at step 50.](assets/goal-1188-trial-7.gif)
+
+*Goal 1188, trial 7.* The Actor started 2.56 m from the requested view. At step 11 it was 0.97 m away with a 15° heading error. Its final STOP was 1.14 m from the requested view, at a pose that qualified for two training goals. The same recorded route therefore earns credit for arrival and misses the correct-stop criterion.
+
+This study revisits the zero-shot protocol of [Siriwardhana et al. (2019)](https://arxiv.org/abs/1908.06376). We ask how often a new goal photograph leads the robot to a destination that also qualifies for a familiar training goal.
+
+## Does the stopping advantage survive spatial separation?
+
+![The Actor's high-minus-low visual-similarity gap in correct stopping is 13.72 percentage points (95% interval 10.70 to 16.74) across all 675 held-out goals and 0.54 points (−0.50 to 1.66) among 435 goals whose success regions are disjoint from every training goal.](assets/similarity-gap.png)
+
+Across all held-out goals, correct stopping was **13.72 percentage points** more common in the high-similarity group. Among goals whose success regions were spatially separate from every training goal, the gap was **0.54 points**. Both estimates use the same frozen Actor and count an active STOP within 1 m of the goal by navigable distance and less than 25° from its heading. The intervals come from resampling target floor positions.
 
 ## Recompute the results
 
-From the root of a checkout, using Python 3:
+From the repository root, run the offline scoring script with **Python 3.10+**.
 
 ```sh
 python evaluation/reproduce.py
+```
+
+Two lines from the expected Actor output give the arrival count, correct stops and the comparison plotted above.
+
+```text
+  Held-out arrivals 811; correct stops 668; also valid for a training goal 551
+  High minus low correct stopping: 13.72 pp; disjoint-goal subset: 0.54 pp.
 ```
 
 The [scoring script](evaluation/reproduce.py) reads the recorded paths from the [trajectory archive](evaluation/data/audit.zip) in [release v1.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v1.0.0). It runs on CPU with the Python standard library and needs no simulator, downloaded visual encoder or retraining. The archive contains **13,600** main-evaluation trajectories and **1,600** additional goal-exchange trajectories. See the [evaluation directory](evaluation/) for the registration, scoring code and live-policy evaluation requirements.
@@ -29,8 +50,6 @@ An **arrival** is any visit within 1 m of the assigned goal by navigable distanc
 | Held out, 338 high-similarity goals | 3,380 | 663 (19.62%) | 566 (16.75%) | 432 (12.78%) | 407 (12.04%) |
 
 In §5 of the preprint, the Actor reached its assigned held-out goal in **811 of 6,750** episodes and stopped correctly in **668**. In **551 of those 668** successful stops, the very same final pose would also satisfy a training goal. In §6, the high-minus-low difference in correct-stop rates was **13.72 percentage points** (95% interval 10.70–16.74). Among the 435 held-out targets whose success regions were disjoint from all trained destinations, the Actor stopped correctly in 30/1,440 high-similarity trials and 45/2,910 low-similarity trials. The difference fell to **0.54 points** (−0.50 to 1.66). The report also scores the same paths at 0.50 m and 0.25 m, and clusters its uncertainty estimates by target floor position.
-
-One trajectory captures the distinction. In trial 7 for goal 1188 the robot began 2.56 m away. By step 11 it was within 0.97 m and 15° of the requested view. It continued until step 50 and stopped at a pose acceptable for two trained goals, 1.14 m from the requested one. An arrival-only score gives this episode full credit.
 
 In the original VUSFA implementation, entering the exact discrete target state ends an episode automatically. The local spatial tolerances allow us to study recognition and overlapping endpoints explicitly. The percentages above measure our kitchen experiment; the report separately audits the neighbourhood structure of the authors' four released scenes.
 
