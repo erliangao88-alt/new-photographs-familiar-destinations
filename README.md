@@ -10,6 +10,8 @@ In an AI2-THOR kitchen, we test how well VUSFA uses successor features (SF) to n
 
 ![Animated top-down replay of the VUSFA Actor navigating to held-out goal 1188. It enters the goal region at step 11, then stops outside it at step 50.](assets/goal-1188-trial-7.gif)
 
+**[Score this run yourself](https://erliangao88-alt.github.io/new-photographs-familiar-destinations/)** · Replay the route and switch between arrival and correct STOP.
+
 *Goal 1188, trial 7.* The Actor started 2.56 m from the requested view. At step 11 it was 0.97 m away with a 15° heading error. Its final STOP was 1.14 m from the requested view, at a pose that qualified for two training goals. The same recorded route therefore earns credit for arrival and misses the correct-stop criterion.
 
 This study revisits the zero-shot protocol of [Siriwardhana et al. (2019)](https://arxiv.org/abs/1908.06376). We ask how often a new goal photograph leads the robot to a destination that also qualifies for a familiar training goal.
