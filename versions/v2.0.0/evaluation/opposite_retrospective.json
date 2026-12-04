@@ -1,0 +1,22 @@
+{
+  "native/actor": {
+    "all_arms": 320
+  },
+  "native/sf": {
+    "all_arms": 320
+  },
+  "cardinal/actor": {
+    "all_arms": 320,
+    "eligible_arms": 4,
+    "correct_first_translation": 0,
+    "correct_stop": 0,
+    "cross_stop": 0
+  },
+  "cardinal/sf": {
+    "all_arms": 320,
+    "eligible_arms": 4,
+    "correct_first_translation": 2,
+    "correct_stop": 0,
+    "cross_stop": 0
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "schema": 1,
+  "room_order": [
+    "FloorPlan1",
+    "FloorPlan201",
+    "FloorPlan301",
+    "FloorPlan401"
+  ],
+  "distance_limit_m": 1.0,
+  "heading_error_strict_deg": 25.0,
+  "rooms": {
+    "FloorPlan1": {
+      "anchors": "C:\\Users\\Public\\Robotics\\VUSFA\\experiments\\kitchen_multigoal\\window1218_assets\\anchors",
+      "cardinal": "C:\\Users\\Public\\Robotics\\VUSFA\\experiments\\kitchen_multigoal\\window1218_assets\\cardinal\\FloorPlan1.npz",
+      "goal_pose_indices": [
+        1740,
+        1218,
+        1122,
+        3324,
+        2610
+      ],
+      "labels": [
+        "Cabinet",
+        "Front window",
+        "Refrigerator",
+        "Storage rack",
+        "Stool"
+      ],
+      "distance_sha256": "41cb6f9b1c31ac57d30f5ba6c706a1ea9f62ce2b228cf00a138c5898a0a8bd3d",
+      "field_sha256": "f4b07e848c3bf3eb4c2bd2bb6e6ed28248a8d337485589d77bf92629fd498637",
+      "cardinal_sha256": "b54f3b954f296886dc3ad0e7ed77d08da7f212c079df8d1ad438880dbd83bb7d",
+      "rgb_sha256": "2a591de48ee8d1df3c4f01cc7fbd2d3c4f3a358b9558809d17f31a0b198d7516",
+      "pose_sha256": "48e771cc69210b4315e462b17593067032d4ad09e7c933386a640a8741f654b7",
+      "pose_count": 4080,
+      "position_count": 170,
+      "targets": [
+        {
+          "anchor": 1740,
+          "label": "Cabinet",
+          "pose": [
+            0.5,
+            0.9009995460510254,
+            -1.5,
+            180.0
+          ],
+          "rgb_sha256": "6f4d9fd877e2dfe79936c757d3d50f262cf4049db66f0e819bed9fbd033581c4",
+          "eligible_positions": 29,
+          "eligible_poses": 87,
+          "exclusive_poses": 51,
+          "distance_quantiles_m": [
+            0.6922977924346927,
+            2.2796658277511597,
+            4.0789937496185305
+          ],
+          "adjacent_yaw_cosines": [
+            0.7941477298736572,
+            0.7658581733703613
+          ]
+        },
+        {
+          "anchor": 1218,
+          "label": "Front window",
+          "pose": [
+            -0.25,
+            0.9009995460510254,
+            -1.25,
+            270.0
+          ],
+          "rgb_sha256": "35e35242ba156324d957b34e1c5a42882c916c8458e1fc26a92c460a8085428f",
+          "eligible_positions": 26,
+          "eligible_poses": 78,
+          "exclusive_poses": 75,
+          "distance_quantiles_m": [
+            0.7865124821662903,
+            2.4514360427856445,
+            4.010714864730835
+          ],
+          "adjacent_yaw_cosines": [
+            0.8480156064033508,
+            0.8804991245269775
+          ]
+        },
+        {
+          "anchor": 1122,
+          "label": "Refrigerator",
+          "pose": [
+            -0.5,
+            0.9009995460510254,
+            1.75,
+            270.0
+          ],
+          "rgb_sha256": "212f362f0fdc0bb77548962e8f12868cb7e87ebadb92fd11a99e3ac3988abcb3",
+          "eligible_positions": 33,
+          "eligible_poses": 99,
+          "exclusive_poses": 99,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            2.558220148086548,
+            4.277710485458374
+          ],
+          "adjacent_yaw_cosines": [
+            0.87342768907547,
+            0.8869531154632568
+          ]
+        },
+        {
+          "anchor": 3324,
+          "label": "Storage rack",
+          "pose": [
+            1.75,
+            0.9009995460510254,
+            -1.5,
+            180.0
+          ],
+          "rgb_sha256": "8dd3cc5eb46c6df69aea0961bb34a4a9fe995643f250e46ccfd601b2c55c012d",
+          "eligible_positions": 31,
+          "eligible_poses": 93,
+          "exclusive_poses": 57,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            2.702202796936035,
+            4.428980255126953
+          ],
+          "adjacent_yaw_cosines": [
+            0.8486707210540771,
+            0.8159242868423462
+          ]
+        },
+        {
+          "anchor": 2610,
+          "label": "Stool",
+          "pose": [
+            1.25,
+            0.9009995460510254,
+            -0.5,
+            270.0
+          ],
+          "rgb_sha256": "cd32e0be0cd0203b9343b359648f2fb6f41049c20b30ef36c41c43ba1e9b4b37",
+          "eligible_positions": 35,
+          "eligible_poses": 105,
+          "exclusive_poses": 102,
+          "distance_quantiles_m": [
+            0.7071067690849304,
+            2.004239559173584,
+            3.6095427513122558
+          ],
+          "adjacent_yaw_cosines": [
+            0.9013872146606445,
+            0.8605219721794128
+          ]
+        }
+      ],
+      "shared_success_pose_counts": [
+        [
+          87,
+          0,
+          0,
+          36,
+          0
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          99,
+          0,
+          0
+        ],
+        [
+          36,
+          0,
+          0,
+          93,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          105
+        ]
+      ],
+      "goal_feature_cosines": [
+        [
+          0.9999998807907104,
+          0.7289522290229797,
+          0.5722383260726929,
+          0.6030109524726868,
+          0.5693686604499817
+        ],
+        [
+          0.7289523482322693,
+          1.0,
+          0.6615077257156372,
+          0.6158493757247925,
+          0.7067087292671204
+        ],
+        [
+          0.5722383260726929,
+          0.6615076065063477,
+          0.9999997615814209,
+          0.6707261204719543,
+          0.629138171672821
+        ],
+        [
+          0.6030110716819763,
+          0.6158493757247925,
+          0.6707262992858887,
+          1.0000001192092896,
+          0.6300449371337891
+        ],
+        [
+          0.5693686008453369,
+          0.7067087292671204,
+          0.6291381120681763,
+          0.6300449371337891,
+          1.0000001192092896
+        ]
+      ]
+    },
+    "FloorPlan201": {
+      "anchors": "C:\\Users\\Public\\Robotics\\AI2THOR\\pdusf\\locobot_vector_rooms_15",
+      "cardinal": "C:\\Users\\Public\\Robotics\\AI2THOR\\pdusf\\locobot_vector_rooms\\FloorPlan201.npz",
+      "goal_pose_indices": [
+        1944,
+        2268,
+        4422,
+        3372,
+        3576
+      ],
+      "labels": [
+        "Armchair",
+        "Dining table",
+        "Curtains and lamp",
+        "Dark sofa",
+        "Television"
+      ],
+      "distance_sha256": "6fbd373df9667b790ab201a276423b1843e8d0403a1573f330131db1efd36e80",
+      "field_sha256": "498813582c35bc55442a01e89ccdd174462a20109bb8c163a6a7f7aef5ae4e5f",
+      "cardinal_sha256": "62523b7fb17ccaad49c5e4347b9d3d8dabf224c03c4a63fc0859feec397b159a",
+      "rgb_sha256": "5ffbcb10d0bd6ce383836a2e03827b18bdb5649e343658323fd4cbc80a0f66ca",
+      "pose_sha256": "f3e426cf88300aa4eef252b6288e6ef81a7ed40cb0d752bdbbd7eb0f5fed362b",
+      "pose_count": 6312,
+      "position_count": 263,
+      "targets": [
+        {
+          "anchor": 1944,
+          "label": "Armchair",
+          "pose": [
+            -4.0,
+            0.9026570916175842,
+            4.75,
+            0.0
+          ],
+          "rgb_sha256": "c253e407008171c7e8306013c30b303c1ca9ae487325f2ba69a870ef36fc4b73",
+          "eligible_positions": 41,
+          "eligible_poses": 123,
+          "exclusive_poses": 99,
+          "distance_quantiles_m": [
+            0.7581138849258424,
+            3.0476160049438477,
+            5.434254741668701
+          ],
+          "adjacent_yaw_cosines": [
+            0.9102926254272461,
+            0.8945768475532532
+          ]
+        },
+        {
+          "anchor": 2268,
+          "label": "Dining table",
+          "pose": [
+            -3.75,
+            0.9026570916175842,
+            2.5,
+            180.0
+          ],
+          "rgb_sha256": "18e8d374821c0b833fdb906b0bdf3f3fcf83fce720f99bcf151bf70bd08b32a4",
+          "eligible_positions": 37,
+          "eligible_poses": 111,
+          "exclusive_poses": 111,
+          "distance_quantiles_m": [
+            0.7905694246292114,
+            2.5,
+            4.25323076248169
+          ],
+          "adjacent_yaw_cosines": [
+            0.9096287488937378,
+            0.8667375445365906
+          ]
+        },
+        {
+          "anchor": 4422,
+          "label": "Curtains and lamp",
+          "pose": [
+            -1.5,
+            0.9026570916175842,
+            0.5,
+            90.0
+          ],
+          "rgb_sha256": "e23c180b82be3277adf249e14d4fbdb5b5bceec18417ecaf61f3889f4fd44c5b",
+          "eligible_positions": 23,
+          "eligible_poses": 69,
+          "exclusive_poses": 69,
+          "distance_quantiles_m": [
+            1.1444272041320804,
+            3.718116044998169,
+            6.080223560333253
+          ],
+          "adjacent_yaw_cosines": [
+            0.8743314146995544,
+            0.9395708441734314
+          ]
+        },
+        {
+          "anchor": 3372,
+          "label": "Dark sofa",
+          "pose": [
+            -3.0,
+            0.9026570916175842,
+            5.0,
+            180.0
+          ],
+          "rgb_sha256": "b6fbf50b2f3dc52278fa494759b9ecca0908e9806c6442cf86a4139649761ecb",
+          "eligible_positions": 34,
+          "eligible_poses": 102,
+          "exclusive_poses": 102,
+          "distance_quantiles_m": [
+            0.9013878107070923,
+            3.1090006828308105,
+            5.399744319915772
+          ],
+          "adjacent_yaw_cosines": [
+            0.9318081140518188,
+            0.9515056610107422
+          ]
+        },
+        {
+          "anchor": 3576,
+          "label": "Television",
+          "pose": [
+            -2.75,
+            0.9026570916175842,
+            5.5,
+            0.0
+          ],
+          "rgb_sha256": "de6402fae146be9d3ae17ab4d9b593474592f1a16f4975cc7a504f714e5bf4ed",
+          "eligible_positions": 24,
+          "eligible_poses": 72,
+          "exclusive_poses": 48,
+          "distance_quantiles_m": [
+            1.037329149246216,
+            3.6157894134521484,
+            5.820650482177735
+          ],
+          "adjacent_yaw_cosines": [
+            0.8839522004127502,
+            0.8984699845314026
+          ]
+        }
+      ],
+      "shared_success_pose_counts": [
+        [
+          123,
+          0,
+          0,
+          0,
+          24
+        ],
+        [
+          0,
+          111,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          69,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          102,
+          0
+        ],
+        [
+          24,
+          0,
+          0,
+          0,
+          72
+        ]
+      ],
+      "goal_feature_cosines": [
+        [
+          1.0000001192092896,
+          0.7265077233314514,
+          0.5607091784477234,
+          0.7155935764312744,
+          0.763209342956543
+        ],
+        [
+          0.7265077829360962,
+          0.9999999403953552,
+          0.5888954997062683,
+          0.6864807605743408,
+          0.7154772877693176
+        ],
+        [
+          0.5607091784477234,
+          0.5888955593109131,
+          1.000000238418579,
+          0.5343093276023865,
+          0.563524603843689
+        ],
+        [
+          0.7155935764312744,
+          0.6864807605743408,
+          0.5343093872070312,
+          1.000000238418579,
+          0.6834747791290283
+        ],
+        [
+          0.7632092237472534,
+          0.7154772877693176,
+          0.5635246634483337,
+          0.6834747791290283,
+          0.9999999403953552
+        ]
+      ]
+    },
+    "FloorPlan301": {
+      "anchors": "C:\\Users\\Public\\Robotics\\AI2THOR\\pdusf\\locobot_vector_rooms_15",
+      "cardinal": "C:\\Users\\Public\\Robotics\\AI2THOR\\pdusf\\locobot_vector_rooms\\FloorPlan301.npz",
+      "goal_pose_indices": [
+        1624,
+        1248,
+        1884,
+        396,
+        330
+      ],
+      "labels": [
+        "Bed with laptop",
+        "White door",
+        "Writing desk",
+        "Bedroom window",
+        "Tall dresser"
+      ],
+      "distance_sha256": "a8b606ff0669beed89d954d1171ac7a63b1f2aa22db2ea62af5dd0467da5b093",
+      "field_sha256": "5352bbf40437f970adc970a86ef72e9254adf37ee0a1c665a20973ab2f8eee8a",
+      "cardinal_sha256": "a0f4fa46309a758be2fb7038d26c8c0045524f99f0c88caef03a221250b5fe2d",
+      "rgb_sha256": "92d51aecfdcaa843212ce7240e2cfe35797a039189e998c183a4c4e1d40fb1cc",
+      "pose_sha256": "42d3deae06073fd07987b11bb828bf65bab32f8233b765104faf93f16432e7b7",
+      "pose_count": 2568,
+      "position_count": 107,
+      "targets": [
+        {
+          "anchor": 1624,
+          "label": "Bed with laptop",
+          "pose": [
+            1.5,
+            0.9104161858558655,
+            1.5,
+            240.0
+          ],
+          "rgb_sha256": "794ee3412f6d870c541ee00a9d62e5710928cee83868b908ae6dbd1670adcab5",
+          "eligible_positions": 29,
+          "eligible_poses": 87,
+          "exclusive_poses": 87,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            1.457737922668457,
+            2.8845561981201175
+          ],
+          "adjacent_yaw_cosines": [
+            0.9440011978149414,
+            0.8932669162750244
+          ]
+        },
+        {
+          "anchor": 1248,
+          "label": "White door",
+          "pose": [
+            1.25,
+            0.9104161858558655,
+            0.25,
+            0.0
+          ],
+          "rgb_sha256": "49d93a72087e645ad34b638c30bdceaf6fe7f0817fb01f0c2f92bc67565d2f17",
+          "eligible_positions": 46,
+          "eligible_poses": 138,
+          "exclusive_poses": 138,
+          "distance_quantiles_m": [
+            0.5,
+            1.0606601238250732,
+            1.8543441057205208
+          ],
+          "adjacent_yaw_cosines": [
+            0.8383360505104065,
+            0.8649047017097473
+          ]
+        },
+        {
+          "anchor": 1884,
+          "label": "Writing desk",
+          "pose": [
+            2.0,
+            0.9104161858558655,
+            -0.75,
+            180.0
+          ],
+          "rgb_sha256": "63e75de130b191e47b1a11f8afb4be668b574fad2ce0992ecd88145e4e730d73",
+          "eligible_positions": 23,
+          "eligible_poses": 69,
+          "exclusive_poses": 69,
+          "distance_quantiles_m": [
+            0.6659978270530702,
+            1.7954609394073486,
+            2.5747213840484617
+          ],
+          "adjacent_yaw_cosines": [
+            0.8250678181648254,
+            0.8410518169403076
+          ]
+        },
+        {
+          "anchor": 396,
+          "label": "Bedroom window",
+          "pose": [
+            0.25,
+            0.9104161858558655,
+            -0.5,
+            180.0
+          ],
+          "rgb_sha256": "804f9d84358d9b5a0f4b610467db22c09401dc01aab7657d016e9b18535dd35d",
+          "eligible_positions": 24,
+          "eligible_poses": 72,
+          "exclusive_poses": 72,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            1.5811388492584229,
+            2.4849242687225344
+          ],
+          "adjacent_yaw_cosines": [
+            0.871125340461731,
+            0.8641118407249451
+          ]
+        },
+        {
+          "anchor": 330,
+          "label": "Tall dresser",
+          "pose": [
+            0.0,
+            0.9104161858558655,
+            -0.75,
+            270.0
+          ],
+          "rgb_sha256": "0c427b02d784aed948a78de2c6dd74fb0b81dca8fa07ea8dfce28799a2b00c5d",
+          "eligible_positions": 22,
+          "eligible_poses": 66,
+          "exclusive_poses": 66,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            1.9070616960525513,
+            2.8099152565002443
+          ],
+          "adjacent_yaw_cosines": [
+            0.9172044992446899,
+            0.9326986074447632
+          ]
+        }
+      ],
+      "shared_success_pose_counts": [
+        [
+          87,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          138,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          69,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          72,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          66
+        ]
+      ],
+      "goal_feature_cosines": [
+        [
+          1.0000001192092896,
+          0.7128930687904358,
+          0.593122124671936,
+          0.5935238599777222,
+          0.6879163384437561
+        ],
+        [
+          0.7128931283950806,
+          0.9999999403953552,
+          0.6209479570388794,
+          0.6152214407920837,
+          0.7018299102783203
+        ],
+        [
+          0.593122124671936,
+          0.6209479570388794,
+          1.0,
+          0.5085961818695068,
+          0.6784617304801941
+        ],
+        [
+          0.5935240387916565,
+          0.6152214407920837,
+          0.5085961818695068,
+          0.9999999403953552,
+          0.5348221063613892
+        ],
+        [
+          0.6879163384437561,
+          0.7018299102783203,
+          0.6784617304801941,
+          0.5348221063613892,
+          1.0000001192092896
+        ]
+      ]
+    },
+    "FloorPlan401": {
+      "anchors": "C:\\Users\\Public\\Robotics\\AI2THOR\\pdusf\\locobot_vector_rooms_15",
+      "cardinal": "C:\\Users\\Public\\Robotics\\AI2THOR\\pdusf\\locobot_vector_rooms\\FloorPlan401.npz",
+      "goal_pose_indices": [
+        2238,
+        786,
+        1673,
+        3150,
+        672
+      ],
+      "labels": [
+        "Bathtub and curtain",
+        "Metal rack",
+        "Pedestal sink",
+        "Toilet",
+        "White wall shelves"
+      ],
+      "distance_sha256": "39361e1bcf20e96223fb78282f41a8b80c35f7d15513528b9bb9a20dbde3b0fb",
+      "field_sha256": "7900914daf3262045453684c4c5c18027720ed8186a223674f8c008edb6c27f6",
+      "cardinal_sha256": "ca47663441fb7eab7dfa71ed810b93b9cf449f80dbc4615c984b5811788025ac",
+      "rgb_sha256": "031e111a9007c44361be92f53431811a8e6d2c21950b09f78217ad45652d66bf",
+      "pose_sha256": "30e56ea2787aa1db1f75e398a393657aab6a95c0dc13078752c8dea31192037c",
+      "pose_count": 3288,
+      "position_count": 137,
+      "targets": [
+        {
+          "anchor": 2238,
+          "label": "Bathtub and curtain",
+          "pose": [
+            -1.5,
+            0.9016166925430298,
+            0.25,
+            90.0
+          ],
+          "rgb_sha256": "e416c91751263adcff21f617886e617cbea284014de119ad1dbbe0952ea5b06a",
+          "eligible_positions": 24,
+          "eligible_poses": 72,
+          "exclusive_poses": 72,
+          "distance_quantiles_m": [
+            0.7328427076339722,
+            2.2360680103302,
+            3.342890405654907
+          ],
+          "adjacent_yaw_cosines": [
+            0.8653584122657776,
+            0.9318507313728333
+          ]
+        },
+        {
+          "anchor": 786,
+          "label": "Metal rack",
+          "pose": [
+            -2.5,
+            0.9016166925430298,
+            0.25,
+            270.0
+          ],
+          "rgb_sha256": "411816761d33cd52b330d934e5c5c6d36aeaf54c7caa36eeb2daa119375b9017",
+          "eligible_positions": 26,
+          "eligible_poses": 78,
+          "exclusive_poses": 74,
+          "distance_quantiles_m": [
+            0.7433612108230591,
+            2.136000871658325,
+            3.3458116531372073
+          ],
+          "adjacent_yaw_cosines": [
+            0.9179025888442993,
+            0.8993238806724548
+          ]
+        },
+        {
+          "anchor": 1673,
+          "label": "Pedestal sink",
+          "pose": [
+            -2.0,
+            0.9016166925430298,
+            2.0,
+            255.0
+          ],
+          "rgb_sha256": "28ef13e127ed2d532a6d26c26d6975e4186a8c2f9bb4eb0d08fe8e3ca946c3b0",
+          "eligible_positions": 48,
+          "eligible_poses": 144,
+          "exclusive_poses": 140,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            1.25,
+            1.820027470588684
+          ],
+          "adjacent_yaw_cosines": [
+            0.938538134098053,
+            0.914411187171936
+          ]
+        },
+        {
+          "anchor": 3150,
+          "label": "Toilet",
+          "pose": [
+            -0.75,
+            0.9016166925430298,
+            2.75,
+            90.0
+          ],
+          "rgb_sha256": "408b3a3511b5a09851fe6960c5a9b254ceee3df3b86dc175d72ffd2135c35e08",
+          "eligible_positions": 25,
+          "eligible_poses": 75,
+          "exclusive_poses": 75,
+          "distance_quantiles_m": [
+            0.7328427076339722,
+            1.820027470588684,
+            2.701899766921997
+          ],
+          "adjacent_yaw_cosines": [
+            0.9376466274261475,
+            0.911855161190033
+          ]
+        },
+        {
+          "anchor": 672,
+          "label": "White wall shelves",
+          "pose": [
+            -2.75,
+            0.9016166925430298,
+            3.0,
+            0.0
+          ],
+          "rgb_sha256": "418b7d1a462e16cc008508295ed89db8602cfc9f2364e9c437c45f5c03b8aff3",
+          "eligible_positions": 38,
+          "eligible_poses": 114,
+          "exclusive_poses": 114,
+          "distance_quantiles_m": [
+            0.55901700258255,
+            1.5811388492584229,
+            2.643078947067261
+          ],
+          "adjacent_yaw_cosines": [
+            0.8869451880455017,
+            0.9311316013336182
+          ]
+        }
+      ],
+      "shared_success_pose_counts": [
+        [
+          72,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          78,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          144,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          75,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          114
+        ]
+      ],
+      "goal_feature_cosines": [
+        [
+          0.9999999403953552,
+          0.5742775201797485,
+          0.6186245679855347,
+          0.5867289304733276,
+          0.5790567398071289
+        ],
+        [
+          0.5742777585983276,
+          1.0000001192092896,
+          0.7063506841659546,
+          0.7731353044509888,
+          0.6765280961990356
+        ],
+        [
+          0.6186245679855347,
+          0.7063508033752441,
+          1.000000238418579,
+          0.8189302086830139,
+          0.7206172943115234
+        ],
+        [
+          0.5867288112640381,
+          0.7731353044509888,
+          0.8189301490783691,
+          0.9999998807907104,
+          0.7664136290550232
+        ],
+        [
+          0.5790567994117737,
+          0.6765280961990356,
+          0.7206172347068787,
+          0.7664136290550232,
+          1.0000001192092896
+        ]
+      ]
+    }
+  }
+}

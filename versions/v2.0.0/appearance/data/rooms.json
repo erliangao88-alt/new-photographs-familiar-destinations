@@ -1,0 +1,49 @@
+{
+  "FloorPlan1": {
+    "goal_anchor": 2610,
+    "scoring_reference_pose_ids": [
+      1740,
+      1218,
+      1122,
+      3324,
+      2610
+    ],
+    "target_object_id": "Stool|+00.70|+00.00|-00.51",
+    "background_object_id": "Cabinet|-01.18|+00.50|-02.20"
+  },
+  "FloorPlan201": {
+    "goal_anchor": 1944,
+    "scoring_reference_pose_ids": [
+      1944,
+      2268,
+      3372,
+      3576
+    ],
+    "target_object_id": "ArmChair|-04.38|+00.00|+06.02",
+    "background_object_id": "TVStand|-02.39|+00.01|+06.30"
+  },
+  "FloorPlan301": {
+    "goal_anchor": 1884,
+    "scoring_reference_pose_ids": [
+      1624,
+      1248,
+      1884,
+      396,
+      330
+    ],
+    "target_object_id": "Desk|+02.21|+00.01|-01.26",
+    "background_object_id": "Chair|+02.43|+00.01|-00.99"
+  },
+  "FloorPlan401": {
+    "goal_anchor": 786,
+    "scoring_reference_pose_ids": [
+      2238,
+      786,
+      1673,
+      3150,
+      672
+    ],
+    "target_object_id": "SideTable|-03.17|+00.00|+00.17",
+    "background_object_id": "Mirror|-03.45|+01.58|+01.52"
+  }
+}

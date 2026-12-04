@@ -1,0 +1,60 @@
+\section{New goals in familiar rooms}
+
+Room-specific cosine cutoffs were 0.764, 0.772, 0.798 and 0.782, in kitchen-to-bathroom order. We certify disjointness when every scored training-reference centre lies more than twice the walking radius away or differs in heading by more than twice the angular tolerance. Remaining cases are labelled potentially overlapping; actual dual credit is evaluated at the final pose with respect to the same reference panel. Native trajectories use 15-degree turns and allow forward or backward motion at noncardinal headings. An additional census uses measured four-heading transitions. Its 90-degree turns change the action set, so protocol-specific success rates are reported separately.
+
+\begin{center}\begin{minipage}{\linewidth}
+{\small\bfseries Table 3. Native held-out results. High/low entries are correct-stop rates within each stratum.\par}\smallskip
+\centering\small\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Room & Trials & Arrival & STOP & Dual & All high/low & Disjoint high/low\\\midrule
+Kitchen & 6,750 & 543 & 419 & 299 & 10.1\% / 2.3\% & 1.5\% / 0.5\%\\
+Living room & 10,470 & 381 & 326 & 212 & 5.4\% / 0.8\% & 1.0\% / 0.7\%\\
+Bedroom & 4,240 & 370 & 319 & 248 & 9.7\% / 5.3\% & 0.8\% / 0.1\%\\
+Bathroom & 5,440 & 504 & 423 & 281 & 12.7\% / 2.9\% & 1.2\% / 1.7\%\\
+\bottomrule\end{tabular}\end{minipage}\end{center}
+
+\begin{center}\begin{minipage}{\linewidth}
+{\small\bfseries Table 4. Appearance and active stopping. Contrasts are high minus low in percentage points, weighted by each similarity group’s own gallery overlap composition within room, then averaged equally over rooms; brackets give goal-cluster 95\% intervals.\par}\smallskip
+\centering\small\begin{tabular}{@{}lrrr@{}}\toprule
+Zones & High stops/trials & Low stops/trials & Difference [95\% interval]\\\midrule
+All & 1,175/13,460 & 312/13,440 & +6.63 [+5.59, +7.70]\\
+Possible overlap & 1,112/7,930 & 236/3,220 & +6.53 [+4.43, +8.57]\\
+Disjoint & 63/5,530 & 76/10,220 & +0.36 [-0.08, +0.82]\\
+\bottomrule\end{tabular}\end{minipage}\end{center}
+
+Rescoring the same 26,900 native trajectories at 1.0, 0.5 and 0.25\,m yields 1,487, 362 and 99 correct stops. In the four-heading census, 2,690 images produced 2,444 arrivals, 1,443 correct stops and 924 dual-credit stops in 26,900 episodes. The room-equal similarity advantage fell from +6.11 points to +0.38 for disjoint goals. The earlier single-kitchen experiment showed the same attenuation.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.94\linewidth]{proximity_en.pdf}\par\smallskip
+\raggedright\small Figure 2. Similarity contrasts before and after isolating spatially distinct destinations. Segments are four-room 95\% goal-cluster intervals. The earlier kitchen study is shown as published point estimates.
+\end{minipage}\end{center}
+
+\subsection{Where does the agent stop after passing the goal?}
+
+\begin{center}\begin{minipage}{\linewidth}
+{\small\bfseries Table 5. Native episodes without a correct stop. The last column is a subset of old-goal stops.\par}\smallskip
+\centering\small\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Trajectory & Episodes & Old STOP & Row share & Other STOP & Timeout & Nearest old\\\midrule
+Reached, no correct stop & 311 & 69 & 22.2\% & 242 & 0 & 16\\
+Never reached & 25,102 & 7,916 & 31.5\% & 17,186 & 0 & 2,486\\
+\bottomrule\end{tabular}\end{minipage}\end{center}
+
+Among 311 visits without correct stopping, 69 ended at a training goal and 16 at the visually nearest one. On disjoint tasks, we compare the visually nearest old goal with a different old goal matched as closely as possible on distance from that episode's start. The difference in erroneous stopping was +2.74 [+1.99, +3.47] points; limiting the matched distance discrepancy to 0.5\,m yielded +1.81 [+0.79, +2.79]. Matching controls one component of accessibility. A paired change of photograph tests whether the association follows the requested image.
+
+Among agents that visited the novel destination without stopping correctly, 22.2\% eventually parked at an old destination. The corresponding share among failures that never reached the requested goal was 31.5\%. These conditional rates locate the final decisions in both kinds of failure. They describe trajectories selected by their outcomes and cannot attribute a causal effect to passing through.
+
+Of these pass-throughs, 204 ended in an active stop still within 1 m of the assigned centre, with the wrong heading. Another 107 ended in a stop outside the metre radius and 0 exhausted the action budget. Figure 3 gives a recorded instance of the first outcome.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.94\linewidth]{route_en.pdf}\par\smallskip
+\raggedright\small Figure 3. Bathroom view 276, trial 5 (zero-based). The agent entered the assigned region at step 25. At step 43 it stopped 0.284 m from the new centre but faced 75° away from its required heading. This pose satisfied old goal 786. Arrows show headings; the dotted lines use their corresponding vertical axes. Table 5 gives population counts.
+\end{minipage}\end{center}
+
+\subsection{Paired image swaps and successor-value action selection}
+
+The two arms of each of 160 pairs share the start, heading and all three random streams. Changing the request changed the terminal pose in 120/160 pairs. Across 320 arms, five stops satisfied the requested goal, four the alternative, 103 another trained destination and 208 another location. Fifteen stops satisfied the old goal most similar to the instructed image, versus 31 for the old goal most similar to the alternative image. The matched room-equal difference was -5.00 [-9.06, -0.62] points. This runs against a universal nearest-image retrieval account. Familiar locations earn measurable credit, yet their attraction does not mean each new request sends the agent to its closest training photograph.
+
+Each similarity stratum contributed 160 swap requests. At high similarity, two stops satisfied the instruction and one the alternative. At low similarity the corresponding counts were three and three. Correct stops sit near a floor in both strata, making changes of route and the destinations of erroneous stops especially informative.
+
+The successor-value rule uses the Actor's STOP proposal. When movement is proposed, it previews legal actions in the simulator and selects the successor observation with greatest estimated $\psi^\top\omega$. This is a decision-rule robustness check using simulator access. On matched native held-out trials it recorded 5/320 arrivals, 5/320 correct stops and 18/320 timeouts; on swap arms the counts were 4/320, 3/320 and 7/320. Both controllers share the STOP gate. The lookahead evaluates simulated consequences rather than directly reading four action values from the current observation.\cite{barreto}
+
+On the identical 320 held-out tasks, the original Actor arrived 21 times and stopped correctly 14 times; on the identical 320 swap arms, it arrived eight times and stopped correctly five times. Changing action selection with the same frozen value model yielded fewer correct stops in both matched comparisons.

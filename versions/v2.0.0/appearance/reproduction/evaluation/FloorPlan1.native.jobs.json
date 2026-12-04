@@ -1,0 +1,1352 @@
+[
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 0,
+    "start": 1842,
+    "seed": 2602753289,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 1,
+    "start": 3578,
+    "seed": 3759152775,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 2,
+    "start": 103,
+    "seed": 1753733141,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 3,
+    "start": 1221,
+    "seed": 1017848658,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 4,
+    "start": 804,
+    "seed": 1498621294,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 5,
+    "start": 3725,
+    "seed": 3875653488,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 6,
+    "start": 721,
+    "seed": 3387145892,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 7,
+    "start": 1625,
+    "seed": 2257559082,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 8,
+    "start": 1325,
+    "seed": 4132404797,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 9,
+    "start": 776,
+    "seed": 4139525565,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 10,
+    "start": 888,
+    "seed": 659243372,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 11,
+    "start": 492,
+    "seed": 3973573892,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 12,
+    "start": 1956,
+    "seed": 1990199057,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 13,
+    "start": 1575,
+    "seed": 1136920875,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 14,
+    "start": 1700,
+    "seed": 4102130465,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 15,
+    "start": 1961,
+    "seed": 2980409685,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 16,
+    "start": 3979,
+    "seed": 1679714877,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 17,
+    "start": 3285,
+    "seed": 2080318077,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 18,
+    "start": 1599,
+    "seed": 3942862858,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 19,
+    "start": 786,
+    "seed": 3098959333,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 20,
+    "start": 3552,
+    "seed": 1756860545,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 21,
+    "start": 1675,
+    "seed": 1467437540,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 22,
+    "start": 3751,
+    "seed": 435413301,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 23,
+    "start": 1067,
+    "seed": 140658198,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 24,
+    "start": 2875,
+    "seed": 3741743582,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 25,
+    "start": 391,
+    "seed": 2839143932,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 26,
+    "start": 1947,
+    "seed": 2821198397,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 27,
+    "start": 2137,
+    "seed": 3979461718,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 28,
+    "start": 1743,
+    "seed": 3947675198,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 29,
+    "start": 5,
+    "seed": 2222298360,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 30,
+    "start": 2116,
+    "seed": 3302847454,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 31,
+    "start": 183,
+    "seed": 3561658112,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 32,
+    "start": 468,
+    "seed": 2971403419,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 33,
+    "start": 3605,
+    "seed": 1290277307,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 34,
+    "start": 234,
+    "seed": 1660467473,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 35,
+    "start": 3515,
+    "seed": 3628720900,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 36,
+    "start": 635,
+    "seed": 4021228524,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 37,
+    "start": 1618,
+    "seed": 4111864789,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 38,
+    "start": 3179,
+    "seed": 3938072661,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 39,
+    "start": 578,
+    "seed": 736841515,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 40,
+    "start": 2779,
+    "seed": 3736452009,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 41,
+    "start": 3676,
+    "seed": 3724934786,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 42,
+    "start": 823,
+    "seed": 3233916325,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 43,
+    "start": 3124,
+    "seed": 864921093,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 44,
+    "start": 2924,
+    "seed": 3061455819,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 45,
+    "start": 3550,
+    "seed": 2630674545,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 46,
+    "start": 4059,
+    "seed": 196826844,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 47,
+    "start": 369,
+    "seed": 510080066,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 48,
+    "start": 1768,
+    "seed": 3275551284,
+    "protocol": "native"
+  },
+  {
+    "goal": 2610,
+    "group": "known",
+    "similarity": 1.0,
+    "nearest_training": 2610,
+    "possible_overlap": true,
+    "old_distance_m": [
+      1.2701842784881592,
+      1.8109406232833862,
+      3.262197256088257,
+      1.1180340051651,
+      0.0
+    ],
+    "old_angle": [
+      90.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scene": "FloorPlan1",
+    "experiment": "known",
+    "trial": 49,
+    "start": 2882,
+    "seed": 2770065703,
+    "protocol": "native"
+  }
+]

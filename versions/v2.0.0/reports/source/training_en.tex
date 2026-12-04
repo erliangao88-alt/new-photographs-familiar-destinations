@@ -1,0 +1,10 @@
+\begin{center}\begin{minipage}{\linewidth}
+{\small\bfseries Table 1. Three online training windows of 409,600 environment steps each.\par}\smallskip
+\centering\small\begin{tabular}{@{}lrrrrr@{}}\toprule
+Rounds & Success/ended & Success & Reward/step & Latent KL & Grad. clips\\\midrule
+1--50 & 364/11,912 & 3.1\% & -0.039 & 1.266 & 0\\
+955--1,004 & 21,788/22,774 & 95.7\% & +0.488 & 0.471 & 2\\
+1,910--1,959 & 25,333/25,757 & 98.4\% & +0.573 & 0.307 & 1\\
+\bottomrule\end{tabular}\end{minipage}\end{center}
+
+Each window contains 3,200 optimizer steps. In the last window, successful episodes started 1.948\,m from the goal on average, travelled 1.472\,m and lasted 15.20 actions. The 1\,m acceptance radius allows a successful stop before the goal centre. Short-horizon training SF relative RMS error averaged 32.69\%; 4.40\% of PPO action ratios fell outside the clip interval. Gradients were clipped on 35 of 125,376 updates over the entire run. The online denominator counts naturally ended training episodes under the collection policy. Frozen evaluation draws starts under a separate protocol and samples both state and goal latents.

@@ -1,0 +1,294 @@
+{
+  "vusfa/__init__.py": {
+    "bytes": 109,
+    "sha256": "38503c1a61a411900c62dee4760ab6f35d9381ba5f31d58f25dca0118485dda4"
+  },
+  "vusfa/action_pairs.py": {
+    "bytes": 14204,
+    "sha256": "bc60dd4f93e0cc88e82a98ff5f0b83b41b445ee5e4303f47e925a480e3fd7add"
+  },
+  "vusfa/behavior_stop.py": {
+    "bytes": 3131,
+    "sha256": "9a6add8f87bd0ed98556ec9c0b3566ca092850de27df985311395d462fbca3bf"
+  },
+  "vusfa/calibrate_dual.py": {
+    "bytes": 4218,
+    "sha256": "f3f0f8d24e7e292f40b31377903001d455b78b13b841ec06e7d8d6c5689f9cfc"
+  },
+  "vusfa/checkpoint.py": {
+    "bytes": 15867,
+    "sha256": "9dfd92db07f81993f4f12bc0e3e30fb51df08498ce0609b5ba957686c6992742"
+  },
+  "vusfa/direction_monitor.py": {
+    "bytes": 9021,
+    "sha256": "e414ebd1719a5a3d096790c998415eb846aa42a0ca0ab6e6d69e83bd69c7b504"
+  },
+  "vusfa/direction_training.py": {
+    "bytes": 7465,
+    "sha256": "880d1797b539c897861ce86aae738ba77b862e82c986afff385600a96306bda9"
+  },
+  "vusfa/env/__init__.py": {
+    "bytes": 71,
+    "sha256": "548c3f30731c28cf050ea1b98e2397dadb8d354d6a1fc2f4dff0f64ebd9b0516"
+  },
+  "vusfa/env/fine_distance_field.py": {
+    "bytes": 13889,
+    "sha256": "0a0c8f980d913722ca142c3c5e13bf7ab63da1fc7490dc8b5cae99613915b200"
+  },
+  "vusfa/env/fine_env.py": {
+    "bytes": 25721,
+    "sha256": "5ff96ea2cdd01f01c9c99db7196ccb22b5fd826abfbb6536b360456c7b6cf2f2"
+  },
+  "vusfa/env/fine_native.py": {
+    "bytes": 3525,
+    "sha256": "9bfea801090e85ba447d653afc5114302d279dca432986ac94873a9586d5d86d"
+  },
+  "vusfa/env/lane_api.py": {
+    "bytes": 1656,
+    "sha256": "bb13d81326a73585dd413dff8d26256cf3ea40829751f4e878d881ad60da8e64"
+  },
+  "vusfa/env/nativebridge/__init__.py": {
+    "bytes": 51,
+    "sha256": "b3db28a2c23b23ee53587e7ed082c841673a1c948ae8f0effbf38ae80bff6657"
+  },
+  "vusfa/env/nativebridge/capture_boundary.py": {
+    "bytes": 5926,
+    "sha256": "1dee8f6a507eb42d06ea8cad0ed134de9184a75d06484d59e3d420924b2d5a7e"
+  },
+  "vusfa/env/nativebridge/fine_worker.py": {
+    "bytes": 4802,
+    "sha256": "d460ddf3f1ab5bebfca9c21294c6aa327538543d40acf169faa80063343cecb3"
+  },
+  "vusfa/env/nativebridge/private_desktop.py": {
+    "bytes": 5612,
+    "sha256": "958b8ab960c5aff68df1cae0001dcae31c3a4b124b072b3895a2b82bd79a9373"
+  },
+  "vusfa/env/nativebridge/thor_env.py": {
+    "bytes": 7841,
+    "sha256": "ba4b1902d421762a57e229f4e52abcfb4d02d45be18302c6c1ce784b62ca3dd3"
+  },
+  "vusfa/env/nativebridge/thor_windows.py": {
+    "bytes": 2304,
+    "sha256": "8158804d6dea151b59ef923353bd96b3bbf7e72852f0fe4d1dcc8382fee861a9"
+  },
+  "vusfa/env/nativebridge/wire.py": {
+    "bytes": 2700,
+    "sha256": "0342566eccbff2e25c54a7cc8a3de70fee215ee016a33acfbb6021fe54e13576"
+  },
+  "vusfa/env/nativebridge/worker.py": {
+    "bytes": 15420,
+    "sha256": "8e2841726eb3ef7b7df66e445c1b5a974049bb9b60d94181141f618848c50289"
+  },
+  "vusfa/env/paths.py": {
+    "bytes": 369,
+    "sha256": "2a57d139e597a5f4404a3761ad0a226a26795bf4773d8a858e662063be352f1e"
+  },
+  "vusfa/env/protocol.py": {
+    "bytes": 5761,
+    "sha256": "082bf6722b2084ffd3804ee15fbd23e59266e4e7fe27eddc387a927a5fe073c4"
+  },
+  "vusfa/env/qualify_boundary.py": {
+    "bytes": 9604,
+    "sha256": "f9d511edd3c946b6629ef94c0fab0fa400a9c8269ac85bc98e60390e30bab2ed"
+  },
+  "vusfa/environment.py": {
+    "bytes": 3654,
+    "sha256": "8dcf5839b83aacff659d8493d0725c9485ce0a63175587f3156ae93058f76412"
+  },
+  "vusfa/evaluate_fixed_starts.py": {
+    "bytes": 8145,
+    "sha256": "9501d045e9668afb6c151be12e649a3d83446f4e7136cef9ae28b365769b4525"
+  },
+  "vusfa/goal_curriculum.py": {
+    "bytes": 8380,
+    "sha256": "b531c2463fb519560a974e3b413294adb7377f0bfa3508b9dbd662bf831f2861"
+  },
+  "vusfa/goal_swap_monitor.py": {
+    "bytes": 3183,
+    "sha256": "05f60a9e2118c7735fcca1b19f266c45157cf4455029b2bceedf4e3f28b8fa20"
+  },
+  "vusfa/model.py": {
+    "bytes": 9075,
+    "sha256": "7000a4b37469883fea11c616471e5ccc4eac1f8edf4d5753476d4b22378319f2"
+  },
+  "vusfa/ppo.py": {
+    "bytes": 24840,
+    "sha256": "c528e302128510458310b2de4225c1218d21ac7aee0e1eacf6dc0d705b50d55d"
+  },
+  "vusfa/replay_archive.py": {
+    "bytes": 4984,
+    "sha256": "3d125051c53ec91f15a7b1eb35b2ed5b7fde051f4aee6d7a032f9b2e6e4b9d10"
+  },
+  "vusfa/rollout.py": {
+    "bytes": 18868,
+    "sha256": "9fdf432c8beae185a7f9fe2941fc8c1a233699755eebea7818c00693e328e27d"
+  },
+  "vusfa/rollout_diagnostics.py": {
+    "bytes": 14271,
+    "sha256": "ead745f824373cf8a4c83d5c8b2e89203da1ea0448abd698eb7e38877b51dded"
+  },
+  "vusfa/sf_teacher.py": {
+    "bytes": 1581,
+    "sha256": "f0aea5d4b291c037a4838527872e0448e06cb86daa3824cef0bdcfd8cc3393ad"
+  },
+  "vusfa/train.py": {
+    "bytes": 30616,
+    "sha256": "bcc0e9c646cfe180444a3394600e610ddd8a23466278e0ba3943d095ebce360e"
+  },
+  "vusfa/update_diagnostics.py": {
+    "bytes": 21194,
+    "sha256": "ada589bed6aa877d466ca5e13c13ec133b21daeab9aa5f4ee355a15678911f97"
+  },
+  "vusfa/vision.py": {
+    "bytes": 6830,
+    "sha256": "c0979803cc2b837a659138802b69e1ebbb3d52c915e29b873c7d7227511206bb"
+  },
+  "assets/environment/protocol/protocol.json": {
+    "bytes": 184027,
+    "sha256": "f99ae29cfc0be227add1820ae5ef169a1f0d0dc039e5442673991e1ede39f672"
+  },
+  "experiments/four_room/assets/catalog.json": {
+    "bytes": 23473,
+    "sha256": "16b1f3060795225e8eae3c5414e84fae4aedca687d0a93d7ac02566bb7faf5d8"
+  },
+  "experiments/four_room/assets/FloorPlan1.distances.npy": {
+    "bytes": 3528,
+    "sha256": "41cb6f9b1c31ac57d30f5ba6c706a1ea9f62ce2b228cf00a138c5898a0a8bd3d"
+  },
+  "experiments/four_room/assets/FloorPlan201.distances.npy": {
+    "bytes": 5388,
+    "sha256": "6fbd373df9667b790ab201a276423b1843e8d0403a1573f330131db1efd36e80"
+  },
+  "experiments/four_room/assets/FloorPlan301.distances.npy": {
+    "bytes": 2268,
+    "sha256": "a8b606ff0669beed89d954d1171ac7a63b1f2aa22db2ea62af5dd0467da5b093"
+  },
+  "experiments/four_room/assets/FloorPlan401.distances.npy": {
+    "bytes": 2868,
+    "sha256": "39361e1bcf20e96223fb78282f41a8b80c35f7d15513528b9bb9a20dbde3b0fb"
+  },
+  "experiments/four_room/build_catalog.py": {
+    "bytes": 6182,
+    "sha256": "5ca64a34e6c5b02b754b2c9c3c43a8afb2ebff0b786f0ae86e17f0e753ca466a"
+  },
+  "experiments/four_room/check_view_neighbors.py": {
+    "bytes": 2441,
+    "sha256": "f1d1a9c9be63602a4c49ffdad0e4ceef4e69520c3e94838ca12b38d6c527c744"
+  },
+  "experiments/four_room/checkpoints.py": {
+    "bytes": 1795,
+    "sha256": "54b016f920ee35306515ee89ad2c890b9b9ad56e6e562b98d46e10027d9827c0"
+  },
+  "experiments/four_room/collection.py": {
+    "bytes": 6220,
+    "sha256": "0071fc485f7332e8fb1dd5bd2996daf2cc048184773490f97f27a2a6074f89ed"
+  },
+  "experiments/four_room/config.json": {
+    "bytes": 2193,
+    "sha256": "447ffbdf459b4b4ba79a9fdb3d88d61511e420785b35aa43ee84658b3b3cd99b"
+  },
+  "experiments/four_room/environment.py": {
+    "bytes": 6129,
+    "sha256": "ec6e0a99e1eee1fe974b36e859398000c92903c9c9ae708ab0dfc2543030d37e"
+  },
+  "experiments/four_room/launch.ps1": {
+    "bytes": 1076,
+    "sha256": "ef5d3f52ecb2681c7c60a8446684d490a60e7ac88e723d041caf439a85d86ea1"
+  },
+  "experiments/four_room/parallel_collection.py": {
+    "bytes": 8400,
+    "sha256": "7c812a0bf442b6dc756133b5e6cfcc97c3793541ae6f234d75f6b0abb18a7f5c"
+  },
+  "experiments/four_room/parallel_native.py": {
+    "bytes": 6651,
+    "sha256": "92da2e9107e45b8ffc1f0c98107a3772269a171eaec3189f722b9614a7de7e64"
+  },
+  "experiments/four_room/parallel_telemetry.py": {
+    "bytes": 8510,
+    "sha256": "c91592999423cd1a6498c33814fdab1094690066ff61555efc140fc5a5dc492a"
+  },
+  "experiments/four_room/probes.py": {
+    "bytes": 1743,
+    "sha256": "54541975ab2c0efda201552e997a1f0f35447ab0744e75cb5e6f290635068151"
+  },
+  "experiments/four_room/routes.py": {
+    "bytes": 8119,
+    "sha256": "18c3606dc9ced85d6129c06f1a4f64ed5b4928b7f9a12908d27b98293b37d979"
+  },
+  "experiments/four_room/test_environment.py": {
+    "bytes": 2802,
+    "sha256": "0583134754d621f9a99d8229ce9dba556e9434e24a9502d5a2b7cd6836b9f3ac"
+  },
+  "experiments/four_room/test_parallel_collection.py": {
+    "bytes": 6612,
+    "sha256": "6832eeedd52f7ccedad142190d09cb7c50ba235af0fd82919cad3b28f5f46a00"
+  },
+  "experiments/four_room/test_parallel_native.py": {
+    "bytes": 6215,
+    "sha256": "af54191f77b3205a7085a2ce64c7ae3a488e18f1416b5421b96b3672f17325aa"
+  },
+  "experiments/four_room/test_routes.py": {
+    "bytes": 3096,
+    "sha256": "7eba40ce49d182d534a4df81b43cdb978c085192f2c16e2ddd45c6c8b7b4468d"
+  },
+  "experiments/four_room/train.py": {
+    "bytes": 5417,
+    "sha256": "6e7b9abdecd985aa8e5d809363b53eae6fa141c75dbc50c019adfe84284d4c85"
+  },
+  "experiments/four_room/verify.py": {
+    "bytes": 4055,
+    "sha256": "ea45599510affa5b0639e347580872278baee3302a5eb2ff02f1a14a9e3f6c81"
+  },
+  "experiments/four_room/watch.ps1": {
+    "bytes": 797,
+    "sha256": "5812a35475d5477a68a70eb831892f86cb48d20688e0cad6ab1bafd623ca125d"
+  },
+  "experiments/four_room/watch.py": {
+    "bytes": 13049,
+    "sha256": "7ed8aa174980878c3ec4dc7b067e47840a2d727f267c59c93cea8994110827c2"
+  },
+  "experiments/four_room/watch_rooms.py": {
+    "bytes": 3852,
+    "sha256": "50bbf91bc13b8cd61c31f60c27bcc9c76b4bcb29af916db62df2876071b05714"
+  },
+  "experiments/kitchen_multigoal/build_window1218_assets.py": {
+    "bytes": 8706,
+    "sha256": "d8cc5d48cca42b99648604b1eaa7a0fd71cd3f78c554248e2e23c69f1ae28596"
+  },
+  "experiments/kitchen_multigoal/config.json": {
+    "bytes": 2037,
+    "sha256": "551ff78d30586749b48927c5c3c4f91cefcde77cac70d3501be6bf1c7f6274c2"
+  },
+  "experiments/kitchen_multigoal/driver.py": {
+    "bytes": 12520,
+    "sha256": "ca050e6f0b90c3611715cd1655cd968bc3e3b3d85150b2596fe1a0f129f3fc78"
+  },
+  "experiments/kitchen_multigoal/multigoal.py": {
+    "bytes": 3198,
+    "sha256": "bf75df39dfc12c1e48e24d0a166983f43a8e71352440c7195f6bf8feef101f3f"
+  },
+  "experiments/kitchen_multigoal/route_dynamic.py": {
+    "bytes": 13847,
+    "sha256": "a088bab8c4c18ac1c986441343acbf751062be89c609bfa795e6a1fcf7e23961"
+  },
+  "experiments/kitchen_multigoal/route_graph.py": {
+    "bytes": 6207,
+    "sha256": "d667a37359b7235c2c4e74d34b3da65d77a2c130a99177ef316af59e8c8c5b37"
+  },
+  "experiments/kitchen_multigoal/route_loss.py": {
+    "bytes": 5688,
+    "sha256": "ceb26fbba8f753c395b201d13f6b2faf7f4d48fc79b1d19c1573cdd42d2caf24"
+  },
+  "experiments/kitchen_multigoal/route_teacher.py": {
+    "bytes": 18604,
+    "sha256": "8ad287fec740143c52747e1d218c2759ad2a4d3369749fbe01879574a8a4d7b4"
+  },
+  "experiments/kitchen_multigoal/source6_kl.py": {
+    "bytes": 17921,
+    "sha256": "af53a1391ea7701baf62d7144ade3e69a529342722bca9163d485e9edbd991eb"
+  },
+  "experiments/kitchen_multigoal/window1218_native.json": {
+    "bytes": 1143,
+    "sha256": "576d8da53421c8b71521cccce005387c9716dd3f51a88c4c83d77cdd14686fcf"
+  }
+}

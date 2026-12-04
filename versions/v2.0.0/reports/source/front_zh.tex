@@ -1,0 +1,29 @@
+\documentclass[UTF8,11pt,fontset=fandol]{ctexart}
+\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}}{}
+\IfFontExistsTF{Microsoft YaHei}{\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}}{}
+\input{layout}
+\newcommand{\headtext}{后继表征导航实验报告}
+\hypersetup{pdftitle={新图所至，是否旧地？四房间后继表征导航实验报告},pdflang={zh-CN}}
+\begin{document}\raggedbottom
+\papertitle{新图所至，是否旧地？}{后继表征导航的停车决策、目标邻近性与地标枢纽猜想}
+\noindent\textbf{实验报告}\hfill 四房间冻结评测 · v2.0.0\par
+\medskip\noindent\textbf{摘要}\quad\input{abstract_zh}\par
+\smallskip\noindent\textbf{关键词}\quad 后继表征；图像目标导航；零样本泛化；停车判据；地标
+\input{context_zh}
+\input{method_zh}
+\subsection*{训练记录与独立对照}
+\input{training_zh}
+\begin{center}\includegraphics[width=.92\linewidth]{training_curve_zh.pdf}\par{\small 图 1. 在线数据按不重叠的 50 轮窗口汇总；最后一个窗口为 9 轮。编码 KL 图中的虚线是容量 0.2。}\end{center}
+\input{controls_zh}
+每个回合从距指定目标中心至少 1 米、尚未达标的位置出发，最多执行 500 步。19 个已知目标合计到达率为 61.37\%，正确停车率为 60.42\%；进入正确区域却未在其中停车的有 9 次。全部 376 个失败回合均以错误停车结束，各目标超时数均为零。同样的 950 条轨迹按 0.5 米和 0.25 米半径复算，正确停车分别只有 22 次和 1 次。即使给它熟悉的目标图，策略学到的也是在训练所接受的邻域停车，精确回到中心则要困难得多。
+\input{familiar_zh}
+\input{interventions_zh}
+\section{讨论}
+\input{interpret_zh}
+\input{discussion_zh}
+\section{结论与数据}
+这项评测将三个动作分开：到达一个区域、认出给定的目的地、决定停车。训练终点的空间邻近与照片的视觉熟悉度足以改变零样本计分；因此，同场景新目标实验应分别公开每回合是否到达、是否主动停车、最终位姿还满足哪个旧目标，并给出剔除评分区重叠后的结果。八个新布局的低成功率与固定布局换色的成对结果共同说明，高质量证据来自能把熟悉外观、空间邻近和停车决策拆开的实验设计。
+\par 数据、训练记录、逐回合轨迹、核对脚本、冻结权重、可续训存档及真实导航录像见 \sourcecode{} 的 v2.0.0。v1.0.0 保留原单厨房对照。录像按起点可行走距离选取，不纳入成功率分母。
+\input{appendix_zh}
+\input{refs}
+\end{document}

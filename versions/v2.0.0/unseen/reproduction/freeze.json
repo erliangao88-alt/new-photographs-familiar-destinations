@@ -1,0 +1,31 @@
+{
+  "round": 1959,
+  "steps": 16048128,
+  "model_sha256": "b138f2be9f5f8bc225033d301ccca20d3b7d5e1ade20bf73cf9405e069ed1974",
+  "resume_sha256": "3d864ff24dc2fed48937d4babaaed56f6b6b09b72e48e0d6b0ab5820edc96c84",
+  "resume_bytes": 810416903,
+  "source_run": "FourRoom20_20261202_232459_860136",
+  "frozen_local": "2026-12-04T20:32:25.921340+08:00",
+  "training_goals": 20,
+  "evaluation_reference_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "checkpoint_round": 1959,
+  "checkpoint_sha256": "b138f2be9f5f8bc225033d301ccca20d3b7d5e1ade20bf73cf9405e069ed1974",
+  "vision_weight_sha256": "751baea102ae63f0990607883ff819cfe18276d5116605673c5ff7e42e34e945",
+  "rooms": {
+    "FloorPlan2": {
+      "reference_room": "FloorPlan1",
+      "calibration": {
+        "scene": "FloorPlan1",
+        "threshold": 0.7636605244795877,
+        "references": [
+          1740,
+          1218,
+          1122,
+          3324,
+          2610
+        ],
+        "heldout": 675,
+        "low": 337,
+        "high": 338
+      },
+      "features_sha256": "3d522c7cbb0a817ca64fbbf20c5653c5280c1ef13946e0b30f4e97da10baa101",
+      "graph_sha256": "92a5f659c69619fcd4a760c0449887eed5d77870c5a61ce8bd4342161a280fd1",
+      "native_field_sha256": "2a1434b3ee621b6f19928a4c46871eba392fe3cedf07195b8c2f34be2b73721e",
+      "survey_sha256": "e832984716502e97a4eeef299a14c48c59043e02f51b0b5bfe21b1493b20abb9",
+      "survey_cells": 18405,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 72616,
+      "adjacent_edges": 72616
+    },
+    "FloorPlan3": {
+      "reference_room": "FloorPlan1",
+      "calibration": {
+        "scene": "FloorPlan1",
+        "threshold": 0.7636605244795877,
+        "references": [
+          1740,
+          1218,
+          1122,
+          3324,
+          2610
+        ],
+        "heldout": 675,
+        "low": 337,
+        "high": 338
+      },
+      "features_sha256": "be4bb899c0b8664f50539b276a9c7ff8f3c4986f8816ed8c8b587d2e6cbf7b44",
+      "graph_sha256": "ef90c496dcaad13a8eb23a685eb54c2f487c7a6c8e933f995f0589b0b56bdd22",
+      "native_field_sha256": "78eec52441c3b9b69eab3be99d42780e43636989e6e84575a46d2e069d8f0ac9",
+      "survey_sha256": "ee45d8f16bf70d94006830c228bb70d37a8ab723d2568b58bb52434a0fdace16",
+      "survey_cells": 15006,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 59236,
+      "adjacent_edges": 59236
+    },
+    "FloorPlan202": {
+      "reference_room": "FloorPlan201",
+      "calibration": {
+        "scene": "FloorPlan201",
+        "threshold": 0.7724416816340615,
+        "references": [
+          1944,
+          2268,
+          3372,
+          3576
+        ],
+        "heldout": 1047,
+        "low": 523,
+        "high": 524
+      },
+      "features_sha256": "478f95e01cea853f88e3a624b0aa507369b60ad72c61d0172e65c0d175179665",
+      "graph_sha256": "a0a21f29c0f585a00cbdf91b2cd2e914fe9ab2aa0a6cc67f85743734c2ed5088",
+      "native_field_sha256": "b8e1ea98c254fcbb6b72c65a8a8aea574fa3dde9dc65c859b5a4452561592548",
+      "survey_sha256": "226848bfc2ff6cdb7883bf9c746bd6c374eeb194f10d2527f6180df71daa29bd",
+      "survey_cells": 17921,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": null,
+      "adjacent_edges": null
+    },
+    "FloorPlan203": {
+      "reference_room": "FloorPlan201",
+      "calibration": {
+        "scene": "FloorPlan201",
+        "threshold": 0.7724416816340615,
+        "references": [
+          1944,
+          2268,
+          3372,
+          3576
+        ],
+        "heldout": 1047,
+        "low": 523,
+        "high": 524
+      },
+      "features_sha256": "c88dd42771f8bb549c3dc367d9407e6c7bdcb1857330469f76c1091202407c04",
+      "graph_sha256": "9dd24ce63b3d8a98d3f23654468f09c609bc5f95f8c526afb7b7694a34ff84c0",
+      "native_field_sha256": "e1534b02a237a2d1bbccced0062409c8b7216360761936b08a2ff6f9e9951f0f",
+      "survey_sha256": "2aa72beaf2f0e83d69072f4ba3f4230b21c19f47701c238a02b922f563fb5639",
+      "survey_cells": 61249,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 242286,
+      "adjacent_edges": 242286
+    },
+    "FloorPlan302": {
+      "reference_room": "FloorPlan301",
+      "calibration": {
+        "scene": "FloorPlan301",
+        "threshold": 0.7979297589425585,
+        "references": [
+          1624,
+          1248,
+          1884,
+          396,
+          330
+        ],
+        "heldout": 424,
+        "low": 212,
+        "high": 212
+      },
+      "features_sha256": "e5ac0a70204268e4240d7d81dbca7a130742f63cdce508bb39caa3f615dd6700",
+      "graph_sha256": "2e7a50d5324d6d9b80a374c7aba01b11cc3253aff42745aafb1031d2cbcd57bb",
+      "native_field_sha256": "8921f0d8ddeca64b9e300cd8b89d1bac2be3f0a15887d6fc4173566a5a18dd5a",
+      "survey_sha256": "674af85bba4df5166f0c2c79c844c87cc521819d943a4ddac645c0b83aaa584c",
+      "survey_cells": 6158,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 24114,
+      "adjacent_edges": 24114
+    },
+    "FloorPlan303": {
+      "reference_room": "FloorPlan301",
+      "calibration": {
+        "scene": "FloorPlan301",
+        "threshold": 0.7979297589425585,
+        "references": [
+          1624,
+          1248,
+          1884,
+          396,
+          330
+        ],
+        "heldout": 424,
+        "low": 212,
+        "high": 212
+      },
+      "features_sha256": "9d89233e6c73134b97d7ab2c01837f0f38049f51b76e0ab65eee484db7074795",
+      "graph_sha256": "a49c86a6560e49413c409bc85e6fdb86b137c77a91a3bf3ed85f3945eccb1a00",
+      "native_field_sha256": "229a9fa4ad7640b4f378a76c32ffeaca090fbc600315e72c87f6bae294200a90",
+      "survey_sha256": "c0fa8caa4d727b16f935d822b891e6a546f224d6dd36d039ece67b6595054dda",
+      "survey_cells": 9427,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 37126,
+      "adjacent_edges": 37126
+    },
+    "FloorPlan402": {
+      "reference_room": "FloorPlan401",
+      "calibration": {
+        "scene": "FloorPlan401",
+        "threshold": 0.7822135983588769,
+        "references": [
+          2238,
+          786,
+          1673,
+          3150,
+          672
+        ],
+        "heldout": 544,
+        "low": 272,
+        "high": 272
+      },
+      "features_sha256": "c9e379a79c307967fe1de0f916c58e6c5a270badc90cf9835f9c7400abe888ef",
+      "graph_sha256": "218c2d46e0333ac0368ed6ae5900817893caf1abbe0b752862380d4b78441b31",
+      "native_field_sha256": "e08f3b3aa97995b524f53bb2eb277eb8714bea21f1ad33910fddc664ad157d43",
+      "survey_sha256": "30a40493bbffbd561b3c08df905710f11120f8655634a38b95d976d733106a13",
+      "survey_cells": 9437,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 37128,
+      "adjacent_edges": 37128
+    },
+    "FloorPlan403": {
+      "reference_room": "FloorPlan401",
+      "calibration": {
+        "scene": "FloorPlan401",
+        "threshold": 0.7822135983588769,
+        "references": [
+          2238,
+          786,
+          1673,
+          3150,
+          672
+        ],
+        "heldout": 544,
+        "low": 272,
+        "high": 272
+      },
+      "features_sha256": "5b2fa1a04152f085050a55859e22d18e7e48640283ab87aeb036c9e0ddacba41",
+      "graph_sha256": "568b677853c5ed0417357929a033291c073fab9cfb673e7840f12c7ee06f5977",
+      "native_field_sha256": "2e9375a8b4f68e673f35c899d21d7d8731a5c3d4cfa20aba2613aedf8a58d925",
+      "survey_sha256": "1935715170e5e3731af96a73bcbcfbf01fa1f19678fe105d6f831b631ba27804",
+      "survey_cells": 8357,
+      "survey_spacing_m": 0.025,
+      "surveyed_edges": 32946,
+      "adjacent_edges": 32946
+    }
+  }
+}

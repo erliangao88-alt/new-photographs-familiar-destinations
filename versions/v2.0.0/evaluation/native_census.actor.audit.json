@@ -1,0 +1,149 @@
+{
+  "geometry": {
+    "FloorPlan1": {
+      "heldout_goals": 675,
+      "native_anchor1.0": 237,
+      "cardinal_states1.0": 227,
+      "possible_training_overlap": 240
+    },
+    "FloorPlan201": {
+      "heldout_goals": 1047,
+      "native_anchor1.0": 241,
+      "cardinal_states1.0": 220,
+      "possible_training_overlap": 251
+    },
+    "FloorPlan301": {
+      "heldout_goals": 424,
+      "native_anchor1.0": 278,
+      "cardinal_states1.0": 202,
+      "possible_training_overlap": 285
+    },
+    "FloorPlan401": {
+      "heldout_goals": 544,
+      "native_anchor1.0": 327,
+      "cardinal_states1.0": 293,
+      "possible_training_overlap": 339
+    }
+  },
+  "strict25_min_margin_deg": 5.0,
+  "geometry_sensitivity": {
+    "success_1m/native_anchor_without_verified_overlap": {
+      "n": 16070,
+      "estimate_pp": 0.4405072464233091,
+      "ci95_pp": [
+        0.004409309806329464,
+        0.9031524790787347
+      ],
+      "rooms": 4
+    },
+    "success_1m/cardinal_states_without_verified_overlap": {
+      "n": 17480,
+      "estimate_pp": 0.7846625388586239,
+      "ci95_pp": [
+        0.29797225588440457,
+        1.3072091848568441
+      ],
+      "rooms": 4
+    },
+    "success_0p5m/native_anchor_without_verified_overlap": {
+      "n": 22070,
+      "estimate_pp": 0.415840233113326,
+      "ci95_pp": [
+        0.09446335235089465,
+        0.7283613022956471
+      ],
+      "rooms": 4
+    },
+    "success_0p5m/cardinal_states_without_verified_overlap": {
+      "n": 22320,
+      "estimate_pp": 0.4166446332291848,
+      "ci95_pp": [
+        0.09822989136286436,
+        0.7110225009571829
+      ],
+      "rooms": 4
+    },
+    "success_0p25m/native_anchor_without_verified_overlap": {
+      "n": 25130,
+      "estimate_pp": 0.3654327454383416,
+      "ci95_pp": [
+        0.16356074256993514,
+        0.5686961387755906
+      ],
+      "rooms": 4
+    },
+    "success_0p25m/cardinal_states_without_verified_overlap": {
+      "n": 25220,
+      "estimate_pp": 0.36224174837171447,
+      "ci95_pp": [
+        0.1564200199743991,
+        0.5749922202665066
+      ],
+      "rooms": 4
+    }
+  },
+  "swaps": {
+    "all": {
+      "arms": 320,
+      "image_nearest": 15,
+      "alternate_nearest": 31,
+      "changed_first_action": 88,
+      "changed_sequence": 242,
+      "changed_endpoint": 240,
+      "changed_route": 242,
+      "success": 5,
+      "cross": 4,
+      "instructed_visual_nearest_minus_alternate_visual_nearest_pp": {
+        "estimate_pp": -5.000000000000001,
+        "ci95_pp": [
+          -9.062500000000002,
+          -0.6249999999999999
+        ],
+        "rooms": 4
+      }
+    },
+    "low": {
+      "arms": 160,
+      "image_nearest": 5,
+      "alternate_nearest": 17,
+      "changed_first_action": 52,
+      "changed_sequence": 118,
+      "changed_endpoint": 118,
+      "changed_route": 118,
+      "success": 3,
+      "cross": 3,
+      "instructed_visual_nearest_minus_alternate_visual_nearest_pp": {
+        "estimate_pp": -7.500000000000001,
+        "ci95_pp": [
+          -12.5,
+          -2.5
+        ],
+        "rooms": 4
+      }
+    },
+    "high": {
+      "arms": 160,
+      "image_nearest": 10,
+      "alternate_nearest": 14,
+      "changed_first_action": 36,
+      "changed_sequence": 124,
+      "changed_endpoint": 122,
+      "changed_route": 124,
+      "success": 2,
+      "cross": 1,
+      "instructed_visual_nearest_minus_alternate_visual_nearest_pp": {
+        "estimate_pp": -2.5,
+        "ci95_pp": [
+          -7.5,
+          2.5
+        ],
+        "rooms": 4
+      }
+    }
+  },
+  "QA": {
+    "episodes": 28170,
+    "decisions": 379412,
+    "timeout": 0
+  }
+}

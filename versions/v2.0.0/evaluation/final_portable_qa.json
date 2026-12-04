@@ -1,0 +1,186 @@
+{
+  "native/actor": {
+    "scene_counts": {
+      "FloorPlan1": 7080,
+      "FloorPlan201": 10750,
+      "FloorPlan301": 4570,
+      "FloorPlan401": 5770
+    },
+    "scores": {
+      "heldout": {
+        "episodes": 26900,
+        "reach": 1798,
+        "correct_stop": 1487,
+        "timeout": 0,
+        "wrong_stop": 25413,
+        "decisions": 353504,
+        "successful_also_old": 1040,
+        "pass_old": 69,
+        "pass_outside": 242,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 8,
+        "correct_stop": 5,
+        "timeout": 0,
+        "wrong_stop": 315,
+        "decisions": 3211,
+        "successful_also_old": 0,
+        "pass_old": 0,
+        "pass_outside": 3,
+        "pass_timeout": 0
+      },
+      "known": {
+        "episodes": 950,
+        "reach": 583,
+        "correct_stop": 574,
+        "timeout": 0,
+        "wrong_stop": 376,
+        "decisions": 22697,
+        "successful_also_old": 574,
+        "pass_old": 1,
+        "pass_outside": 8,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 6.633678731505411,
+      "disjoint": 0.35542358616046743,
+      "possible": 6.533640171511244
+    }
+  },
+  "native/sf": {
+    "scene_counts": {
+      "FloorPlan1": 160,
+      "FloorPlan201": 160,
+      "FloorPlan301": 160,
+      "FloorPlan401": 160
+    },
+    "scores": {
+      "heldout": {
+        "episodes": 320,
+        "reach": 5,
+        "correct_stop": 5,
+        "timeout": 18,
+        "wrong_stop": 297,
+        "decisions": 16741,
+        "successful_also_old": 2,
+        "pass_old": 0,
+        "pass_outside": 0,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 4,
+        "correct_stop": 3,
+        "timeout": 7,
+        "wrong_stop": 310,
+        "decisions": 12599,
+        "successful_also_old": 0,
+        "pass_old": 0,
+        "pass_outside": 1,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 1.875,
+      "possible": 2.5,
+      "disjoint": 1.25
+    }
+  },
+  "cardinal/actor": {
+    "scene_counts": {
+      "FloorPlan1": 7080,
+      "FloorPlan201": 10750,
+      "FloorPlan301": 4570,
+      "FloorPlan401": 5770
+    },
+    "scores": {
+      "known": {
+        "episodes": 950,
+        "reach": 394,
+        "correct_stop": 344,
+        "timeout": 0,
+        "wrong_stop": 606,
+        "decisions": 30983,
+        "successful_also_old": 344,
+        "pass_old": 12,
+        "pass_outside": 38,
+        "pass_timeout": 0
+      },
+      "heldout": {
+        "episodes": 26900,
+        "reach": 2444,
+        "correct_stop": 1443,
+        "timeout": 1,
+        "wrong_stop": 25456,
+        "decisions": 277714,
+        "successful_also_old": 924,
+        "pass_old": 465,
+        "pass_outside": 536,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 14,
+        "correct_stop": 3,
+        "timeout": 0,
+        "wrong_stop": 317,
+        "decisions": 2096,
+        "successful_also_old": 0,
+        "pass_old": 5,
+        "pass_outside": 6,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 6.111983845825737,
+      "disjoint": 0.3821030500239746,
+      "possible": 6.219899488098575
+    }
+  },
+  "cardinal/sf": {
+    "scene_counts": {
+      "FloorPlan1": 160,
+      "FloorPlan201": 160,
+      "FloorPlan301": 160,
+      "FloorPlan401": 160
+    },
+    "scores": {
+      "heldout": {
+        "episodes": 320,
+        "reach": 13,
+        "correct_stop": 10,
+        "timeout": 15,
+        "wrong_stop": 295,
+        "decisions": 11248,
+        "successful_also_old": 4,
+        "pass_old": 0,
+        "pass_outside": 3,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 16,
+        "correct_stop": 7,
+        "timeout": 2,
+        "wrong_stop": 311,
+        "decisions": 4844,
+        "successful_also_old": 0,
+        "pass_old": 4,
+        "pass_outside": 5,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 25.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 3.7500000000000004,
+      "disjoint": 1.25,
+      "possible": 6.25
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scene": "FloorPlan1",
+  "threshold": 0.7636605244795877,
+  "references": [
+    1740,
+    1218,
+    1122,
+    3324,
+    2610
+  ],
+  "heldout": 675,
+  "low": 337,
+  "high": 338
+}

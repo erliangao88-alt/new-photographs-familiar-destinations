@@ -1,0 +1,6412 @@
+{
+  "acceptance_reports": [
+    {
+      "report": "C:\\Users\\Erlian Gao\\Documents\\Codex\\2026-11-06\\zhe-g\\work\\locobot_v2_accept_0\\status.json",
+      "sha256": "c060f6774037e68b59894e8e03158255b3db187c4ca8dd7f410d916346cbf2d4"
+    },
+    {
+      "report": "C:\\Users\\Erlian Gao\\Documents\\Codex\\2026-11-06\\zhe-g\\work\\locobot_v2_accept_1\\status.json",
+      "sha256": "7e83ac2b1a4f796c3343cdb9dbc0eefcbaa911befb22415a981017493580193c"
+    },
+    {
+      "report": "C:\\Users\\Erlian Gao\\Documents\\Codex\\2026-11-06\\zhe-g\\work\\locobot_v2_accept_2\\status.json",
+      "sha256": "23bcf906982bb7b221301b6553258115b0c63d2b2e5e9d0cfb0c30701e6918ed"
+    },
+    {
+      "report": "C:\\Users\\Erlian Gao\\Documents\\Codex\\2026-11-06\\zhe-g\\work\\locobot_v2_accept_3\\status.json",
+      "sha256": "94c393c54e27ef284769ba288ce0643acd3464f66f069c9e467c86d2fdbd350b"
+    }
+  ],
+  "agent_profile": "locobot",
+  "catalog_sha256": "aa2636697d6c8818025d54615e04acecd658252984a853f949248a611430b810",
+  "excluded": [],
+  "heldout_starts_per_goal": 5,
+  "player_sha256": {
+    "AI2-THOR-Base.dll": "b165e53a6dcea6d5685bd5b45c1f7206f74a7f5e73e41244d096d1f56d92c8eb",
+    "AI2THOR.exe": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd",
+    "Assembly-CSharp-firstpass.dll": "14a8ca8fd31a1ea79b2b1c18d3fe0c971182aa90bcf40b75241d2abf96e1f7aa",
+    "Assembly-CSharp.dll": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439",
+    "UnityPlayer.dll": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11",
+    "data.unity3d": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c"
+  },
+  "prior_protocol_sha256": "e45eaabd7b5dd94f037d8117ca1ee9089a6c70dbc4ed02123d20ac7ee7637746",
+  "provenance": "Local disjoint iTHOR split; native LoCoBot goals and episode seeds.",
+  "rgb_limits": {
+    "channel_delta": 8,
+    "fraction_over": 0.005,
+    "mean_abs_255": 0.5
+  },
+  "rooms": {
+    "FloorPlan1": {
+      "archive_sha256": "bcad1afa5b39ecb9e61927147ff6f47ed94aaaa18e3edd86edff1b2a51a5801b",
+      "episodes": [],
+      "goal_migration": null,
+      "goals": [
+        {
+          "category": "Cabinet",
+          "goal_id": "FloorPlan1-g00",
+          "image_index": 0,
+          "object_id": "Cabinet|+00.68|+00.50|-02.20",
+          "position": {
+            "x": 0.5,
+            "y": 0.900999546,
+            "z": -1.5
+          },
+          "scene": "FloorPlan1",
+          "yaw": 180
+        },
+        {
+          "category": "Drawer",
+          "goal_id": "FloorPlan1-g01",
+          "image_index": 1,
+          "object_id": "Drawer|-01.56|+00.33|-00.20",
+          "position": {
+            "x": -1.25,
+            "y": 0.900999546,
+            "z": -0.75
+          },
+          "scene": "FloorPlan1",
+          "yaw": 0
+        },
+        {
+          "category": "Fridge",
+          "goal_id": "FloorPlan1-g02",
+          "image_index": 2,
+          "object_id": "Fridge|-02.10|+00.00|+01.07",
+          "position": {
+            "x": -0.5,
+            "y": 0.900999546,
+            "z": 1.75
+          },
+          "scene": "FloorPlan1",
+          "yaw": 270
+        },
+        {
+          "category": "ShelvingUnit",
+          "goal_id": "FloorPlan1-g03",
+          "image_index": 3,
+          "object_id": "ShelvingUnit|+01.75|+00.01|-02.56",
+          "position": {
+            "x": 1.75,
+            "y": 0.900999546,
+            "z": -1.5
+          },
+          "scene": "FloorPlan1",
+          "yaw": 180
+        },
+        {
+          "category": "Stool",
+          "goal_id": "FloorPlan1-g04",
+          "image_index": 4,
+          "object_id": "Stool|+00.70|+00.00|-00.51",
+          "position": {
+            "x": 1.25,
+            "y": 0.900999546,
+            "z": -0.5
+          },
+          "scene": "FloorPlan1",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 680,
+        "directedEdgesTraversable": 570,
+        "landingPointsChecked": 170,
+        "points_sha256": "d5e534688596784defef2bfeeaf4523f651a9e9a849a603139a67dfb13f38aa1",
+        "reachableCells": 170,
+        "unstableLandings": 0
+      },
+      "scene_signature": "617b4f9455977a05e78c00bd20fee958d5b4372949e7c05a587faff73ed141c3"
+    },
+    "FloorPlan10": {
+      "archive_sha256": "425b651bc0c3e0c8e990c60b336af27b581481c6ea50b47e8e519d13a9326f14",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan10-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.900999665,
+          "z": -2.0
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.05,
+          "z": -2.0
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan10-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.900999665,
+            "z": -2.0
+          },
+          "scene": "FloorPlan10",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1168,
+        "directedEdgesTraversable": 1036,
+        "landingPointsChecked": 292,
+        "points_sha256": "edf05714469ad9d3dead2f994d39ed94677cd9f5c9402dff53a3f7ce7fcc5560",
+        "reachableCells": 292,
+        "unstableLandings": 0
+      },
+      "scene_signature": "e501f925ba604b9600dfd96f5ea21966ed6c4c56e32cd1a096bac039be8f411a"
+    },
+    "FloorPlan11": {
+      "archive_sha256": "73fa57f940101f8c916895db85a1d132cf7375096bcf28ab0a1490e4e4b963c2",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan11-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.9009996,
+          "z": -1.0
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.04999991,
+          "z": -1.0
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan11-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.9009996,
+            "z": -1.0
+          },
+          "scene": "FloorPlan11",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 336,
+        "directedEdgesTraversable": 280,
+        "landingPointsChecked": 84,
+        "points_sha256": "1a95f96b6d91669584e2924e14e77eb1fab74fa8fa3ccaa757cb08416b7d78de",
+        "reachableCells": 84,
+        "unstableLandings": 0
+      },
+      "scene_signature": "7c2726346696bdd1aac9bac8900684110793ff533defadd9ffabdfee045b8f18"
+    },
+    "FloorPlan12": {
+      "archive_sha256": "d066e4cbf6226e425227b80c5c117301cebd689ba9e8824e66f5bbf012d6e33c",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan12-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.979999959,
+          "z": -1.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.0500001274,
+          "z": -1.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan12-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.979999959,
+            "z": -1.25
+          },
+          "scene": "FloorPlan12",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 440,
+        "directedEdgesTraversable": 380,
+        "landingPointsChecked": 110,
+        "points_sha256": "e76e34900cca612ebfe3ef498359496495d73efeca8df0fa4a79582aad0d742b",
+        "reachableCells": 110,
+        "unstableLandings": 0
+      },
+      "scene_signature": "0ef425a9960b9f683bbf0446e79648ebfe35df89dc441c27e39be27d759ba54f"
+    },
+    "FloorPlan13": {
+      "archive_sha256": "2685f085d190a71d5357ecdf2f0b0971e2a55af083b37c5d8ce4356d6e5a9bde",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan13-g00",
+        "native_position": {
+          "x": -2.5,
+          "y": 0.8995019,
+          "z": 6.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -2.5,
+          "y": 0.04850212,
+          "z": 6.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan13-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.5,
+            "y": 0.8995019,
+            "z": 6.5
+          },
+          "scene": "FloorPlan13",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 924,
+        "directedEdgesTraversable": 838,
+        "landingPointsChecked": 231,
+        "points_sha256": "9a28edf91667b2c014c81b1e4bca80baff2fc2aa5f5f447165c2960083fb087e",
+        "reachableCells": 231,
+        "unstableLandings": 0
+      },
+      "scene_signature": "6808cf8bd1c9524d481a26d4c5c947eed2949cdfc9abb7305bfc0fabc5669664"
+    },
+    "FloorPlan14": {
+      "archive_sha256": "94ad0b75ba0f5a01bb24f95619fbe66b384d5ad75693c9ffc9881ad3e55f9d25",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan14-g00",
+        "native_position": {
+          "x": 0.0,
+          "y": 0.9009996,
+          "z": 2.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 0.0,
+          "y": 0.05,
+          "z": 2.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan14-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.0,
+            "y": 0.9009996,
+            "z": 2.5
+          },
+          "scene": "FloorPlan14",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 656,
+        "directedEdgesTraversable": 582,
+        "landingPointsChecked": 164,
+        "points_sha256": "aedd6da667cb10c1b70a037f768b3933ac17c8d2480482b50f97d6d7a68b4409",
+        "reachableCells": 164,
+        "unstableLandings": 0
+      },
+      "scene_signature": "46ec34f798e46e56b010d2f564a769991e20f9aadbd5b1778044e0ad5b268017"
+    },
+    "FloorPlan15": {
+      "archive_sha256": "436698697935722f80da9d961628178665b11d64956bf2d8702f9d6063878752",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan15-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.914953768,
+          "z": 1.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.06395448,
+          "z": 1.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan15-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.914953768,
+            "z": 1.25
+          },
+          "scene": "FloorPlan15",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 488,
+        "directedEdgesTraversable": 426,
+        "landingPointsChecked": 122,
+        "points_sha256": "830442533e2b3464d9cd425dc45b89d7793e5ac23094e47d5b6ad33cd442327f",
+        "reachableCells": 122,
+        "unstableLandings": 0
+      },
+      "scene_signature": "7caa48179dcc0c9ca393781d08f713180d4db49309a9e356659e3dd6e0ae1c19"
+    },
+    "FloorPlan16": {
+      "archive_sha256": "fe3c10bd7ac8d83b9b6707e1d7acf4dd85690e0df6fb1bea8b69225cff4b9a08",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan16-g00",
+        "native_position": {
+          "x": 0.5,
+          "y": 0.9037271,
+          "z": -1.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 0.5,
+          "y": 0.0527277477,
+          "z": -1.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan16-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.5,
+            "y": 0.9037271,
+            "z": -1.5
+          },
+          "scene": "FloorPlan16",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 964,
+        "directedEdgesTraversable": 856,
+        "landingPointsChecked": 241,
+        "points_sha256": "9320a469d3d12f95bda55a9b300764017955ddb9f74800869c3a3dd0c6cfe1d4",
+        "reachableCells": 241,
+        "unstableLandings": 0
+      },
+      "scene_signature": "e479ff92eb17110c6620b14d079015eee24d88584ee96921c65b07271856edc4"
+    },
+    "FloorPlan17": {
+      "archive_sha256": "1c06d4b9f3c8bd001430aa849601c7b7fe09d0d0da73477c3cf1f643cfc744ef",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan17-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.909,
+          "z": 0.0
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.0580000021,
+          "z": 0.0
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan17-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.909,
+            "z": 0.0
+          },
+          "scene": "FloorPlan17",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 392,
+        "directedEdgesTraversable": 324,
+        "landingPointsChecked": 98,
+        "points_sha256": "d0fda4446fb35e1a2bdabdf4b981172a5abcc52d75dcade0ede96aa4a4eaa95c",
+        "reachableCells": 98,
+        "unstableLandings": 0
+      },
+      "scene_signature": "bb450593a151ad84783f125085caa4195865ec79762990c05528ae4a270e7875"
+    },
+    "FloorPlan18": {
+      "archive_sha256": "6fd8052c96d4de11bf4d9ceac30ae83a2a090ee2e9fa407e11f649fcc9cd8999",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan18-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.900999665,
+          "z": 5.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05000035,
+          "z": 5.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan18-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.900999665,
+            "z": 5.25
+          },
+          "scene": "FloorPlan18",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1064,
+        "directedEdgesTraversable": 958,
+        "landingPointsChecked": 266,
+        "points_sha256": "38e39446e84df40a01d566cd84e653fec2eaf2af5220d7470de594acbca3a907",
+        "reachableCells": 266,
+        "unstableLandings": 0
+      },
+      "scene_signature": "63a1f89bc4f314f5f84ec13063fa53064b84fa27fa2ce627fca3208d248350c8"
+    },
+    "FloorPlan19": {
+      "archive_sha256": "ba4dd89e2c0c1a8b83d679e55eefe5ffe9a1858a6addbd9e8ff3d8fdc3f104e7",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan19-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.9023624,
+          "z": -1.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0513628,
+          "z": -1.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan19-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.9023624,
+            "z": -1.5
+          },
+          "scene": "FloorPlan19",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 348,
+        "directedEdgesTraversable": 302,
+        "landingPointsChecked": 87,
+        "points_sha256": "a5702eb7a4b9812e01052d450f8488498884e69168e5030cd3b6cd478d96181d",
+        "reachableCells": 87,
+        "unstableLandings": 0
+      },
+      "scene_signature": "936d93ea3ebe4b6e7d3855699771052a92f79e2df0e3ea74570a492cf8eb20b8"
+    },
+    "FloorPlan2": {
+      "archive_sha256": "0e88cb238fb2de49deef7d1c0edc15c8d2fc94d5b55e461e903cb101c7b6c71f",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan2-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.900999665,
+          "z": 1.75
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.05,
+          "z": 1.75
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan2-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.900999665,
+            "z": 1.75
+          },
+          "scene": "FloorPlan2",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 756,
+        "directedEdgesTraversable": 656,
+        "landingPointsChecked": 189,
+        "points_sha256": "19b16c6accd3d6e20313f85b6473cc0371495a585549772a604898559075ebd2",
+        "reachableCells": 189,
+        "unstableLandings": 0
+      },
+      "scene_signature": "966922a22c15e33a5d9b1172f125dac4338a1cf78c72a1dbb6c24e1b429ac9b9"
+    },
+    "FloorPlan20": {
+      "archive_sha256": "7d47800ce8a4baf2c1539b2345a9d7058d3d4ea6e518fa73a3d9c52934c85bd8",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan20-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.9009996,
+          "z": -0.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05,
+          "z": -0.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan20-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.9009996,
+            "z": -0.5
+          },
+          "scene": "FloorPlan20",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 476,
+        "directedEdgesTraversable": 384,
+        "landingPointsChecked": 119,
+        "points_sha256": "bdd3383ed774927e75c4a76a635f5fd6af7e92227b8a19f8df2c99c18d7d961a",
+        "reachableCells": 119,
+        "unstableLandings": 0
+      },
+      "scene_signature": "ce7b748c7b7ac99383db0a3198e8c350d0ed2f4772c435443f2036fdd5af7369"
+    },
+    "FloorPlan201": {
+      "archive_sha256": "157c5104c3ef8f5f761d7e895d4df4a8f1e3a349e4b4342bdf7eea2d4fcdb908",
+      "episodes": [],
+      "goal_migration": null,
+      "goals": [
+        {
+          "category": "ArmChair",
+          "goal_id": "FloorPlan201-g00",
+          "image_index": 0,
+          "object_id": "ArmChair|-04.38|+00.00|+06.02",
+          "position": {
+            "x": -4.0,
+            "y": 0.9026571,
+            "z": 4.75
+          },
+          "scene": "FloorPlan201",
+          "yaw": 0
+        },
+        {
+          "category": "CoffeeTable",
+          "goal_id": "FloorPlan201-g01",
+          "image_index": 1,
+          "object_id": "CoffeeTable|-02.33|+00.00|+04.92",
+          "position": {
+            "x": -1.5,
+            "y": 0.9026571,
+            "z": 5.0
+          },
+          "scene": "FloorPlan201",
+          "yaw": 270
+        },
+        {
+          "category": "Curtains",
+          "goal_id": "FloorPlan201-g02",
+          "image_index": 2,
+          "object_id": "Curtains|-00.08|+02.42|+00.97",
+          "position": {
+            "x": -1.5,
+            "y": 0.9026571,
+            "z": 0.5
+          },
+          "scene": "FloorPlan201",
+          "yaw": 90
+        },
+        {
+          "category": "Sofa",
+          "goal_id": "FloorPlan201-g03",
+          "image_index": 3,
+          "object_id": "Sofa|-02.40|00.00|+03.42",
+          "position": {
+            "x": -3.0,
+            "y": 0.9026571,
+            "z": 5.0
+          },
+          "scene": "FloorPlan201",
+          "yaw": 180
+        },
+        {
+          "category": "TVStand",
+          "goal_id": "FloorPlan201-g04",
+          "image_index": 4,
+          "object_id": "TVStand|-02.39|+00.01|+06.30",
+          "position": {
+            "x": -2.75,
+            "y": 0.9026571,
+            "z": 5.5
+          },
+          "scene": "FloorPlan201",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1052,
+        "directedEdgesTraversable": 870,
+        "landingPointsChecked": 263,
+        "points_sha256": "53fa342a33e56c358f3b1d0c010c2fc33dd71601d6546617e8f4101a4c0db202",
+        "reachableCells": 263,
+        "unstableLandings": 0
+      },
+      "scene_signature": "c77397561dc9ac16912d3bd7e7867aa39b3c9f21e1f0ea7e27f24ed2fd62858c"
+    },
+    "FloorPlan202": {
+      "archive_sha256": "662716d2b728b2b4b59424a0bd748c72f8d61c4b47db40fe1ea0759614782657",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan202-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.901046336,
+          "z": 1.0
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.05004679,
+          "z": 1.0
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan202-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.901046336,
+            "z": 1.0
+          },
+          "scene": "FloorPlan202",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 736,
+        "directedEdgesTraversable": 642,
+        "landingPointsChecked": 184,
+        "points_sha256": "6580a1d48bbff154a3f05813b6023a7980de308fcfab047735ea07cd83b56b74",
+        "reachableCells": 184,
+        "unstableLandings": 0
+      },
+      "scene_signature": "d942031a029184a9d3bfb33dd24f6af55984fa452cde8afb2841535f327afdc8"
+    },
+    "FloorPlan203": {
+      "archive_sha256": "9cfc7d48346fbdc0558b465fbca5893ef582ec57c10a008c689eb50b79e03b40",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan203-g00",
+        "native_position": {
+          "x": 1.0,
+          "y": 0.90705353,
+          "z": 1.75
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 1.0,
+          "y": 0.0560542233,
+          "z": 1.75
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan203-g00",
+          "image_index": 0,
+          "position": {
+            "x": 1.0,
+            "y": 0.90705353,
+            "z": 1.75
+          },
+          "scene": "FloorPlan203",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 2492,
+        "directedEdgesTraversable": 2224,
+        "landingPointsChecked": 624,
+        "points_sha256": "b51a2e6b4920491d66c4e1854d4c986b4eafdffbf3b67198d8b2a19aec617ddf",
+        "reachableCells": 623,
+        "unstableLandings": 1
+      },
+      "scene_signature": "8907db8b946d0daa0e6ef8061702a9de61083ff9072aa49fd3f9b54b962fcda3"
+    },
+    "FloorPlan204": {
+      "archive_sha256": "1926df288acd1622bba98ba8172b561ed696f2a47a78114cdd66829760973207",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan204-g00",
+        "native_position": {
+          "x": -2.75,
+          "y": 0.9023147,
+          "z": -2.75
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0513151176,
+          "z": -2.25
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 1.118033988749895
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan204-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.75,
+            "y": 0.9023147,
+            "z": -2.75
+          },
+          "scene": "FloorPlan204",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1056,
+        "directedEdgesTraversable": 826,
+        "landingPointsChecked": 265,
+        "points_sha256": "5c9525f2b0d53ed7868c044851a1d63176970c9a7faf544bb2a9a58476ca6eda",
+        "reachableCells": 264,
+        "unstableLandings": 1
+      },
+      "scene_signature": "326990bd668c85b94ce6c71733d0517e782f22e3c5d00e8a59f9c855ac0ebeb7"
+    },
+    "FloorPlan205": {
+      "archive_sha256": "95ffe1d8f5d7ca1586d35074ce151112c668144deec6422d2f505dccc99dde1b",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan205-g00",
+        "native_position": {
+          "x": -3.75,
+          "y": 0.9011255,
+          "z": 5.75
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -3.75,
+          "y": 0.0501261838,
+          "z": 5.75
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan205-g00",
+          "image_index": 0,
+          "position": {
+            "x": -3.75,
+            "y": 0.9011255,
+            "z": 5.75
+          },
+          "scene": "FloorPlan205",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1232,
+        "directedEdgesTraversable": 1074,
+        "landingPointsChecked": 308,
+        "points_sha256": "0c0b6b1a9b52334c97ab8a6127b4582f2c069870de2f84ea80c4c20c1d5b86aa",
+        "reachableCells": 308,
+        "unstableLandings": 0
+      },
+      "scene_signature": "b6936f7a68f1a7a117dbf4ba25c9365094972b8882cc56fbb1521a7270c99e06"
+    },
+    "FloorPlan206": {
+      "archive_sha256": "46808a8efbfa2c49f24da6a60853f6299af370ab6b2e010c7f8a2ad57250065e",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan206-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.9009996,
+          "z": -0.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.05,
+          "z": -0.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan206-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.9009996,
+            "z": -0.25
+          },
+          "scene": "FloorPlan206",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 596,
+        "directedEdgesTraversable": 490,
+        "landingPointsChecked": 149,
+        "points_sha256": "7d299ce8a18aab730df604a098164868af47391a9c4e6e061a2d0a473fb12579",
+        "reachableCells": 149,
+        "unstableLandings": 0
+      },
+      "scene_signature": "9030028c0858bb17ed024d93d99821b4a715f77e8f0396a91664062007ad2823"
+    },
+    "FloorPlan207": {
+      "archive_sha256": "6fbb4bd878e82670fff981b83ae20adeeeba7c5b46bc4d24b64aeb78257228c1",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan207-g00",
+        "native_position": {
+          "x": 1.0,
+          "y": 0.900999665,
+          "z": 2.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.05,
+          "z": 2.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan207-g00",
+          "image_index": 0,
+          "position": {
+            "x": 1.0,
+            "y": 0.900999665,
+            "z": 2.25
+          },
+          "scene": "FloorPlan207",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 820,
+        "directedEdgesTraversable": 684,
+        "landingPointsChecked": 205,
+        "points_sha256": "f9d9fc40643785f6994d2c3e77562bd04ab2f3e62bd093b4d2658b4a0269ebe0",
+        "reachableCells": 205,
+        "unstableLandings": 0
+      },
+      "scene_signature": "79950799a2608c1a5a66ae541aa7143d6af3df335c3956eba4c133acfd17bcc3"
+    },
+    "FloorPlan208": {
+      "archive_sha256": "2d46eb0286ca519dd978ef6df151752abd81051429e13bbdb1b5b5bf7692ed49",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan208-g00",
+        "native_position": {
+          "x": -2.0,
+          "y": 0.9009996,
+          "z": -3.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -2.0,
+          "y": 0.05,
+          "z": -3.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan208-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.0,
+            "y": 0.9009996,
+            "z": -3.5
+          },
+          "scene": "FloorPlan208",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1240,
+        "directedEdgesTraversable": 1044,
+        "landingPointsChecked": 310,
+        "points_sha256": "005707e6d8f6615628e83efe5d0c9bccb2fba421623f36b040a7d9efbce163c5",
+        "reachableCells": 310,
+        "unstableLandings": 0
+      },
+      "scene_signature": "0e86757efda71536146b3027c875f2e15d5eec5cfbc23edb3c93642b31c95ebd"
+    },
+    "FloorPlan209": {
+      "archive_sha256": "4c370e52c3c4eadc101a50973e385729b3932214729187fe46e0bf7db09ccaac",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan209-g00",
+        "native_position": {
+          "x": -6.5,
+          "y": 0.9027019,
+          "z": -4.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -6.5,
+          "y": 0.05170237,
+          "z": -4.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan209-g00",
+          "image_index": 0,
+          "position": {
+            "x": -6.5,
+            "y": 0.9027019,
+            "z": -4.25
+          },
+          "scene": "FloorPlan209",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1508,
+        "directedEdgesTraversable": 1334,
+        "landingPointsChecked": 377,
+        "points_sha256": "d8cd18d5c4da1a73db8e24f00feb7023a3b8e4f1d5e4b1d631b66c16157d9afe",
+        "reachableCells": 377,
+        "unstableLandings": 0
+      },
+      "scene_signature": "fa836f5a95c8c23025cc6beb2025527e21a6419b0882fc275524e636e5171d44"
+    },
+    "FloorPlan21": {
+      "archive_sha256": "a30bdbc9be7e3d3415631e033facda6d04aaaebe2db5bd763351ccf9d9a96c31",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan21-g00-s00",
+          "goal_id": "FloorPlan21-g00",
+          "seed": 3825425148
+        },
+        {
+          "episode_id": "FloorPlan21-g00-s01",
+          "goal_id": "FloorPlan21-g00",
+          "seed": 712167550
+        },
+        {
+          "episode_id": "FloorPlan21-g00-s02",
+          "goal_id": "FloorPlan21-g00",
+          "seed": 2784282591
+        },
+        {
+          "episode_id": "FloorPlan21-g00-s03",
+          "goal_id": "FloorPlan21-g00",
+          "seed": 763236906
+        },
+        {
+          "episode_id": "FloorPlan21-g00-s04",
+          "goal_id": "FloorPlan21-g00",
+          "seed": 1648495035
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan21-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.869696259,
+          "z": -2.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.0186970718,
+          "z": -2.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan21-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.869696259,
+            "z": -2.0
+          },
+          "scene": "FloorPlan21",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 488,
+        "directedEdgesTraversable": 422,
+        "landingPointsChecked": 122,
+        "points_sha256": "65b8b2d86a346f56de9bd6adac72a4e55acb9eee5f658ed34e3b2555ec930fe4",
+        "reachableCells": 122,
+        "unstableLandings": 0
+      },
+      "scene_signature": "7e561051681f63346aa32c8d5c4a9a14101d5fe7b6f38c309e31f091bc6d795b"
+    },
+    "FloorPlan210": {
+      "archive_sha256": "1fd6e21b87d7fb7003e836cd9fa6007c5a6b15dc2fa6ec8c8de249e4aac53255",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan210-g00",
+        "native_position": {
+          "x": -3.25,
+          "y": 0.9057546,
+          "z": 1.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -3.25,
+          "y": 0.05475523,
+          "z": 1.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan210-g00",
+          "image_index": 0,
+          "position": {
+            "x": -3.25,
+            "y": 0.9057546,
+            "z": 1.25
+          },
+          "scene": "FloorPlan210",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1248,
+        "directedEdgesTraversable": 1108,
+        "landingPointsChecked": 312,
+        "points_sha256": "9ceae65fe5a0ce619d3486e322006d7f3758f357def7ea5db713c7b4e894e636",
+        "reachableCells": 312,
+        "unstableLandings": 0
+      },
+      "scene_signature": "2ebfa0d9bf2e6db0db7cf30565e86de79fc902bc8986d71fc083d36f3502729f"
+    },
+    "FloorPlan211": {
+      "archive_sha256": "09c4e54b7cc0882a4ca157ddeea31082f6767ab36820ba96f32f08db90d7c0d2",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan211-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.9009996,
+          "z": -1.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.05,
+          "z": -1.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan211-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.9009996,
+            "z": -1.25
+          },
+          "scene": "FloorPlan211",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 760,
+        "directedEdgesTraversable": 636,
+        "landingPointsChecked": 190,
+        "points_sha256": "47866bfdca7a9e64f8e05fc4c46b724300134aaa07a810b984895a2a16566f57",
+        "reachableCells": 190,
+        "unstableLandings": 0
+      },
+      "scene_signature": "e8f646a5e4612b35e4235745f5cc4dd4612ded6c7d6eb26ed1d8977cd8840b74"
+    },
+    "FloorPlan212": {
+      "archive_sha256": "e470557d749feae1ece3e7681085df7ea30e1dd76c042ed9693029e0a4d96418",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan212-g00",
+        "native_position": {
+          "x": -1.0,
+          "y": 0.9009996,
+          "z": 1.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.0,
+          "y": 0.05,
+          "z": 1.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan212-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.0,
+            "y": 0.9009996,
+            "z": 1.25
+          },
+          "scene": "FloorPlan212",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 668,
+        "directedEdgesTraversable": 544,
+        "landingPointsChecked": 167,
+        "points_sha256": "bdc96930ffb8735bc438d7d3a777c46e984991d12d72ec9e21e5b6ae82560c7e",
+        "reachableCells": 167,
+        "unstableLandings": 0
+      },
+      "scene_signature": "4f7baedd95ae92d1bf864edc10bd1dc68db7e9884a17a08f830f32370638e79b"
+    },
+    "FloorPlan213": {
+      "archive_sha256": "1bc9264c46e27dab63b1b1fa2bd5fc780ab7a25901f44805fc97d4fd9bce145e",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan213-g00",
+        "native_position": {
+          "x": 9.25,
+          "y": 0.9028517,
+          "z": 0.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 9.25,
+          "y": 0.0518525131,
+          "z": 0.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan213-g00",
+          "image_index": 0,
+          "position": {
+            "x": 9.25,
+            "y": 0.9028517,
+            "z": 0.25
+          },
+          "scene": "FloorPlan213",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1384,
+        "directedEdgesTraversable": 1238,
+        "landingPointsChecked": 346,
+        "points_sha256": "eb5f1b8a01735e6bda680e34e0e8283c20315a0845fd389096ca1efd1c3f37c4",
+        "reachableCells": 346,
+        "unstableLandings": 0
+      },
+      "scene_signature": "51fecf95cc67ac90fc4011e8921ed592b4d47cb3336502ad54802b0568806a52"
+    },
+    "FloorPlan214": {
+      "archive_sha256": "ac8acef7a7bd3d20904129e68cb99ba9f341e93e3d2e8db187b5f13ca7f7631e",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan214-g00",
+        "native_position": {
+          "x": -1.5,
+          "y": 0.9204412,
+          "z": 6.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.06944113,
+          "z": 6.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan214-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.5,
+            "y": 0.9204412,
+            "z": 6.25
+          },
+          "scene": "FloorPlan214",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 924,
+        "directedEdgesTraversable": 812,
+        "landingPointsChecked": 231,
+        "points_sha256": "f301916d26890953aee716fedae000bdaec243f37d12be363fca190db9bcc93b",
+        "reachableCells": 231,
+        "unstableLandings": 0
+      },
+      "scene_signature": "c86d7543007d382527ef825ff4354be3cbcf651775db115ea090a127b393671e"
+    },
+    "FloorPlan215": {
+      "archive_sha256": "9293602478f794e70f4c93875347ee04ffce986461a729d5b5bef4030894e7a2",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan215-g00",
+        "native_position": {
+          "x": -5.25,
+          "y": 0.9109655,
+          "z": 4.25
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -5.25,
+          "y": 0.05996566,
+          "z": 4.25
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan215-g00",
+          "image_index": 0,
+          "position": {
+            "x": -5.25,
+            "y": 0.9109655,
+            "z": 4.25
+          },
+          "scene": "FloorPlan215",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1840,
+        "directedEdgesTraversable": 1648,
+        "landingPointsChecked": 460,
+        "points_sha256": "43c70b13b74804323de61cf3011d49b427cdffc10e2d609002edd0671f229d58",
+        "reachableCells": 460,
+        "unstableLandings": 0
+      },
+      "scene_signature": "d0e2ae1723bdc04a9c58ff3a5f0c5b0a8835ef62aa80a64c3d86f7407d4a5672"
+    },
+    "FloorPlan216": {
+      "archive_sha256": "ca9fdeb1378c061c008afff753062d7a8cd1a6d2ba17be18ab284e0923e64b93",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan216-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.9009996,
+          "z": -0.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.05,
+          "z": -0.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan216-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.9009996,
+            "z": -0.25
+          },
+          "scene": "FloorPlan216",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 788,
+        "directedEdgesTraversable": 686,
+        "landingPointsChecked": 197,
+        "points_sha256": "03f4f76f4f4014b3f11228489df9f42b2757d7e7dbb9bbaab5f4be28ae228ded",
+        "reachableCells": 197,
+        "unstableLandings": 0
+      },
+      "scene_signature": "9cef3ceff6fafb2a3673da194921485243ecd40a8e6420cb702772891e037d0f"
+    },
+    "FloorPlan217": {
+      "archive_sha256": "782c93ca7925cac7313872e843ae2794c2e07ca3d8c0a447c59292d13f1f9608",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan217-g00",
+        "native_position": {
+          "x": -1.5,
+          "y": 0.9011417,
+          "z": 1.75
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.0501421,
+          "z": 1.75
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan217-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.5,
+            "y": 0.9011417,
+            "z": 1.75
+          },
+          "scene": "FloorPlan217",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 652,
+        "directedEdgesTraversable": 552,
+        "landingPointsChecked": 163,
+        "points_sha256": "c94add3f4acc5da485e0c9e27d39229fc895263c2f4fb16f32fb69845f0833e8",
+        "reachableCells": 163,
+        "unstableLandings": 0
+      },
+      "scene_signature": "1071f6c77e2fbef832599a27adb604d270044ab9dcf046766d61f1bc44fa48fa"
+    },
+    "FloorPlan218": {
+      "archive_sha256": "1346642fa7dfd26a672f9d66d47a201d2d7718835721c901e36cf7d7b27f1273",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan218-g00",
+        "native_position": {
+          "x": -6.25,
+          "y": 0.900840342,
+          "z": 3.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -6.25,
+          "y": 0.04984044,
+          "z": 3.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan218-g00",
+          "image_index": 0,
+          "position": {
+            "x": -6.25,
+            "y": 0.900840342,
+            "z": 3.75
+          },
+          "scene": "FloorPlan218",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 2000,
+        "directedEdgesTraversable": 1788,
+        "landingPointsChecked": 500,
+        "points_sha256": "0566f928ddef89dc5af10ec14c7dc750f3c43adb8d8d8ed77e4397202d8e6d9d",
+        "reachableCells": 500,
+        "unstableLandings": 0
+      },
+      "scene_signature": "8412872ecfc8330329252731462fa5eb2be227dded27253f71854c061a05f798"
+    },
+    "FloorPlan219": {
+      "archive_sha256": "9442fb9bc2da6c527ea83e7256fb73b739a4e07221756096d976dc5008a6b8f1",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan219-g00",
+        "native_position": {
+          "x": -5.0,
+          "y": 0.9010568,
+          "z": 2.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -5.0,
+          "y": 0.05005746,
+          "z": 2.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan219-g00",
+          "image_index": 0,
+          "position": {
+            "x": -5.0,
+            "y": 0.9010568,
+            "z": 2.5
+          },
+          "scene": "FloorPlan219",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1008,
+        "directedEdgesTraversable": 938,
+        "landingPointsChecked": 252,
+        "points_sha256": "ab1e478c9773df8dd9ac5e87bcff905dfca4db86c500c85697cd6d46e1f9c854",
+        "reachableCells": 252,
+        "unstableLandings": 0
+      },
+      "scene_signature": "c11603e10d86ff00456762b3940121f68a989628622028c1b925b75b3ac3deb5"
+    },
+    "FloorPlan22": {
+      "archive_sha256": "0eca1a1d74bb175daa21e8572402a8cf1c665ddac1ab98b28664472588ba1d99",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan22-g00-s00",
+          "goal_id": "FloorPlan22-g00",
+          "seed": 3808401311
+        },
+        {
+          "episode_id": "FloorPlan22-g00-s01",
+          "goal_id": "FloorPlan22-g00",
+          "seed": 2345608272
+        },
+        {
+          "episode_id": "FloorPlan22-g00-s02",
+          "goal_id": "FloorPlan22-g00",
+          "seed": 2288133147
+        },
+        {
+          "episode_id": "FloorPlan22-g00-s03",
+          "goal_id": "FloorPlan22-g00",
+          "seed": 2535772161
+        },
+        {
+          "episode_id": "FloorPlan22-g00-s04",
+          "goal_id": "FloorPlan22-g00",
+          "seed": 2087354528
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan22-g00",
+        "native_position": {
+          "x": 0.0,
+          "y": 0.9009996,
+          "z": 0.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.0,
+          "y": 0.05,
+          "z": 0.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan22-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.0,
+            "y": 0.9009996,
+            "z": 0.25
+          },
+          "scene": "FloorPlan22",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 708,
+        "directedEdgesTraversable": 628,
+        "landingPointsChecked": 177,
+        "points_sha256": "251ec15255e399bf6272e7e4db505975f6ae1b8574d021afa1834a303ef70a7d",
+        "reachableCells": 177,
+        "unstableLandings": 0
+      },
+      "scene_signature": "ed7cd94a54f84b2d8911ddfaa3546a6a843db65928c03986ec55dcc6e75c9220"
+    },
+    "FloorPlan220": {
+      "archive_sha256": "15a7db8c544f4922533d54ed8a1cc6d8c02f59e9f6bde3090c77522dc446bfa4",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan220-g00",
+        "native_position": {
+          "x": -3.75,
+          "y": 0.909619868,
+          "z": 1.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -3.75,
+          "y": 0.0586205,
+          "z": 1.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan220-g00",
+          "image_index": 0,
+          "position": {
+            "x": -3.75,
+            "y": 0.909619868,
+            "z": 1.75
+          },
+          "scene": "FloorPlan220",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1056,
+        "directedEdgesTraversable": 942,
+        "landingPointsChecked": 264,
+        "points_sha256": "ac033c49eb2b517a44a572a06cf6193d971edac5f5d8215b450437a72c8b4115",
+        "reachableCells": 264,
+        "unstableLandings": 0
+      },
+      "scene_signature": "0337d3c681015905992c5c7b5e2ef91c11a8569aa9009eacd52e6f31bb1022a3"
+    },
+    "FloorPlan221": {
+      "archive_sha256": "5397f6cdd3f0ece10272a71984217485d8580e59c99f8df8bf73679704b48db9",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan221-g00-s00",
+          "goal_id": "FloorPlan221-g00",
+          "seed": 476271970
+        },
+        {
+          "episode_id": "FloorPlan221-g00-s01",
+          "goal_id": "FloorPlan221-g00",
+          "seed": 3661996002
+        },
+        {
+          "episode_id": "FloorPlan221-g00-s02",
+          "goal_id": "FloorPlan221-g00",
+          "seed": 4123535670
+        },
+        {
+          "episode_id": "FloorPlan221-g00-s03",
+          "goal_id": "FloorPlan221-g00",
+          "seed": 3829960100
+        },
+        {
+          "episode_id": "FloorPlan221-g00-s04",
+          "goal_id": "FloorPlan221-g00",
+          "seed": 839230950
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan221-g00",
+        "native_position": {
+          "x": -3.5,
+          "y": 0.9984918,
+          "z": -0.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -3.5,
+          "y": 0.147491977,
+          "z": -0.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan221-g00",
+          "image_index": 0,
+          "position": {
+            "x": -3.5,
+            "y": 0.9984918,
+            "z": -0.5
+          },
+          "scene": "FloorPlan221",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 620,
+        "directedEdgesTraversable": 512,
+        "landingPointsChecked": 155,
+        "points_sha256": "8b8c3d26fd8f8af886fe00ea070b12245eb859784624fcd58519fbdd769ebc99",
+        "reachableCells": 155,
+        "unstableLandings": 0
+      },
+      "scene_signature": "175b21a8ad7847b76045f46374296cc7347bdaf79104853d7ffeaa823355561d"
+    },
+    "FloorPlan222": {
+      "archive_sha256": "b5eb0f953ece2b43d233d51807e029154e31c94b2fcd2116dd11b4e64e8051a3",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan222-g00-s00",
+          "goal_id": "FloorPlan222-g00",
+          "seed": 3452209026
+        },
+        {
+          "episode_id": "FloorPlan222-g00-s01",
+          "goal_id": "FloorPlan222-g00",
+          "seed": 1085616719
+        },
+        {
+          "episode_id": "FloorPlan222-g00-s02",
+          "goal_id": "FloorPlan222-g00",
+          "seed": 2207352660
+        },
+        {
+          "episode_id": "FloorPlan222-g00-s03",
+          "goal_id": "FloorPlan222-g00",
+          "seed": 2830085843
+        },
+        {
+          "episode_id": "FloorPlan222-g00-s04",
+          "goal_id": "FloorPlan222-g00",
+          "seed": 2602278155
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan222-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.900999665,
+          "z": 0.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05,
+          "z": 0.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan222-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.900999665,
+            "z": 0.25
+          },
+          "scene": "FloorPlan222",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 460,
+        "directedEdgesTraversable": 380,
+        "landingPointsChecked": 115,
+        "points_sha256": "57bc7358ee3ab171f9e2c88ad0d39e1dfe3bf6c78a86e373a68f97df49ef9e99",
+        "reachableCells": 115,
+        "unstableLandings": 0
+      },
+      "scene_signature": "619a757f6a32652ff76b17865292b11a0e00331cee8374c4baf79c73e6b25017"
+    },
+    "FloorPlan223": {
+      "archive_sha256": "051a41e24c5fab87f2088e6e4e78990338de06b29697a035509dea1e8df9786d",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan223-g00-s00",
+          "goal_id": "FloorPlan223-g00",
+          "seed": 1293634814
+        },
+        {
+          "episode_id": "FloorPlan223-g00-s01",
+          "goal_id": "FloorPlan223-g00",
+          "seed": 1340174286
+        },
+        {
+          "episode_id": "FloorPlan223-g00-s02",
+          "goal_id": "FloorPlan223-g00",
+          "seed": 2545470163
+        },
+        {
+          "episode_id": "FloorPlan223-g00-s03",
+          "goal_id": "FloorPlan223-g00",
+          "seed": 936070263
+        },
+        {
+          "episode_id": "FloorPlan223-g00-s04",
+          "goal_id": "FloorPlan223-g00",
+          "seed": 512801294
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan223-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.9009996,
+          "z": 2.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.05,
+          "z": 2.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan223-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.9009996,
+            "z": 2.25
+          },
+          "scene": "FloorPlan223",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1244,
+        "directedEdgesTraversable": 1068,
+        "landingPointsChecked": 311,
+        "points_sha256": "10f896d71d85031855432ab21bcea478f302b5299473dd5eb5b6ad160081b743",
+        "reachableCells": 311,
+        "unstableLandings": 0
+      },
+      "scene_signature": "48444364a07b50b9a809393e909abae7c3e174ddc6f42bb6580b53adc26f1f7a"
+    },
+    "FloorPlan224": {
+      "archive_sha256": "f152fe3988b57c686fac3372528cf10502ec003b67f2b6e15192401ea04576e2",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan224-g00-s00",
+          "goal_id": "FloorPlan224-g00",
+          "seed": 2152928643
+        },
+        {
+          "episode_id": "FloorPlan224-g00-s01",
+          "goal_id": "FloorPlan224-g00",
+          "seed": 3284552245
+        },
+        {
+          "episode_id": "FloorPlan224-g00-s02",
+          "goal_id": "FloorPlan224-g00",
+          "seed": 3126766018
+        },
+        {
+          "episode_id": "FloorPlan224-g00-s03",
+          "goal_id": "FloorPlan224-g00",
+          "seed": 2624843404
+        },
+        {
+          "episode_id": "FloorPlan224-g00-s04",
+          "goal_id": "FloorPlan224-g00",
+          "seed": 2399003386
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan224-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.9283233,
+          "z": 1.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0773239061,
+          "z": 1.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan224-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.9283233,
+            "z": 1.0
+          },
+          "scene": "FloorPlan224",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1264,
+        "directedEdgesTraversable": 1138,
+        "landingPointsChecked": 316,
+        "points_sha256": "52f5afa847704b2a557465df2d6f8378e93ffe14680f2ab3114c46b944a90ec1",
+        "reachableCells": 316,
+        "unstableLandings": 0
+      },
+      "scene_signature": "5802dbe0bcb1693a6d9f4237840cc604d09ef299aeeaf3cac26ee1900310b05d"
+    },
+    "FloorPlan225": {
+      "archive_sha256": "30e2d9c5827c36643a37274383bb3a6ac4b70ffc79ce04ebfabb99771e764d06",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan225-g00-s00",
+          "goal_id": "FloorPlan225-g00",
+          "seed": 2518893466
+        },
+        {
+          "episode_id": "FloorPlan225-g00-s01",
+          "goal_id": "FloorPlan225-g00",
+          "seed": 2245916726
+        },
+        {
+          "episode_id": "FloorPlan225-g00-s02",
+          "goal_id": "FloorPlan225-g00",
+          "seed": 2908680698
+        },
+        {
+          "episode_id": "FloorPlan225-g00-s03",
+          "goal_id": "FloorPlan225-g00",
+          "seed": 938194574
+        },
+        {
+          "episode_id": "FloorPlan225-g00-s04",
+          "goal_id": "FloorPlan225-g00",
+          "seed": 1942691695
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan225-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.906818032,
+          "z": 3.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.05581819,
+          "z": 3.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan225-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.906818032,
+            "z": 3.5
+          },
+          "scene": "FloorPlan225",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 760,
+        "directedEdgesTraversable": 650,
+        "landingPointsChecked": 190,
+        "points_sha256": "52c7ba8459bbd722499e709c13c04d2798bed49b51ba42fe349d34556889c0af",
+        "reachableCells": 190,
+        "unstableLandings": 0
+      },
+      "scene_signature": "2317baa6b78ec1873768ca4e7d51381ed5ecca1aaa2a7cbd93c0da1a7fb688e4"
+    },
+    "FloorPlan226": {
+      "archive_sha256": "ce1f42d2e1c22c372ebb08c141cd85ac0f1ad46e0328595497e8dd388190830b",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan226-g00-s00",
+          "goal_id": "FloorPlan226-g00",
+          "seed": 3722961313
+        },
+        {
+          "episode_id": "FloorPlan226-g00-s01",
+          "goal_id": "FloorPlan226-g00",
+          "seed": 883813913
+        },
+        {
+          "episode_id": "FloorPlan226-g00-s02",
+          "goal_id": "FloorPlan226-g00",
+          "seed": 3318131682
+        },
+        {
+          "episode_id": "FloorPlan226-g00-s03",
+          "goal_id": "FloorPlan226-g00",
+          "seed": 2624990557
+        },
+        {
+          "episode_id": "FloorPlan226-g00-s04",
+          "goal_id": "FloorPlan226-g00",
+          "seed": 29857677
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan226-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.9009996,
+          "z": 0.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.05,
+          "z": 0.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan226-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.9009996,
+            "z": 0.5
+          },
+          "scene": "FloorPlan226",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 488,
+        "directedEdgesTraversable": 396,
+        "landingPointsChecked": 122,
+        "points_sha256": "efe4e21c2523ad266883d5d94f850623e0377f7497620d727f036ab3a7982f30",
+        "reachableCells": 122,
+        "unstableLandings": 0
+      },
+      "scene_signature": "25f2cea9df5cb61a7f4847b26fb971953f3a5109aede69bb582b431a82099b3c"
+    },
+    "FloorPlan227": {
+      "archive_sha256": "8db42b883516e5dfb99b3394065f6e06d39d04b1d9b15cfa1b780c2bbad9e5ce",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan227-g00-s00",
+          "goal_id": "FloorPlan227-g00",
+          "seed": 223968209
+        },
+        {
+          "episode_id": "FloorPlan227-g00-s01",
+          "goal_id": "FloorPlan227-g00",
+          "seed": 3903163332
+        },
+        {
+          "episode_id": "FloorPlan227-g00-s02",
+          "goal_id": "FloorPlan227-g00",
+          "seed": 4231529265
+        },
+        {
+          "episode_id": "FloorPlan227-g00-s03",
+          "goal_id": "FloorPlan227-g00",
+          "seed": 1661733910
+        },
+        {
+          "episode_id": "FloorPlan227-g00-s04",
+          "goal_id": "FloorPlan227-g00",
+          "seed": 1601301320
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan227-g00",
+        "native_position": {
+          "x": -3.5,
+          "y": 0.927053034,
+          "z": 1.75
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -3.5,
+          "y": 0.07605337,
+          "z": 1.75
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan227-g00",
+          "image_index": 0,
+          "position": {
+            "x": -3.5,
+            "y": 0.927053034,
+            "z": 1.75
+          },
+          "scene": "FloorPlan227",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1108,
+        "directedEdgesTraversable": 886,
+        "landingPointsChecked": 277,
+        "points_sha256": "86474cd12a47aa5bdada49f01a715e036673440bdc32be3a76267a1a475c2d44",
+        "reachableCells": 277,
+        "unstableLandings": 0
+      },
+      "scene_signature": "bf8db1d26de6d061b491d2990ca99a11acbff53d9d06234690be7fc7cfa7129b"
+    },
+    "FloorPlan228": {
+      "archive_sha256": "02d436dc80bede318c90115794d9237f4f382e133fcab4cbbb538fd4ea61f6a7",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan228-g00-s00",
+          "goal_id": "FloorPlan228-g00",
+          "seed": 1666141251
+        },
+        {
+          "episode_id": "FloorPlan228-g00-s01",
+          "goal_id": "FloorPlan228-g00",
+          "seed": 1689914930
+        },
+        {
+          "episode_id": "FloorPlan228-g00-s02",
+          "goal_id": "FloorPlan228-g00",
+          "seed": 2261948082
+        },
+        {
+          "episode_id": "FloorPlan228-g00-s03",
+          "goal_id": "FloorPlan228-g00",
+          "seed": 1921925831
+        },
+        {
+          "episode_id": "FloorPlan228-g00-s04",
+          "goal_id": "FloorPlan228-g00",
+          "seed": 348277878
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan228-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.8938642,
+          "z": 2.75
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.0428650863,
+          "z": 2.75
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan228-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.8938642,
+            "z": 2.75
+          },
+          "scene": "FloorPlan228",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 764,
+        "directedEdgesTraversable": 658,
+        "landingPointsChecked": 191,
+        "points_sha256": "51efde7b41c7c30f4020ed338144e2a4afd7323235b4cd347d6d1d8691075843",
+        "reachableCells": 191,
+        "unstableLandings": 0
+      },
+      "scene_signature": "8a0183252ca40210e5766daf6d06f23fe712da840b801c8fc624fa9baf140a4f"
+    },
+    "FloorPlan229": {
+      "archive_sha256": "70ae086e659da1ea7ae404ca9cc87bc22aafed25529802265ff19cb9d2ea886f",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan229-g00-s00",
+          "goal_id": "FloorPlan229-g00",
+          "seed": 2078833068
+        },
+        {
+          "episode_id": "FloorPlan229-g00-s01",
+          "goal_id": "FloorPlan229-g00",
+          "seed": 2043646640
+        },
+        {
+          "episode_id": "FloorPlan229-g00-s02",
+          "goal_id": "FloorPlan229-g00",
+          "seed": 3372325423
+        },
+        {
+          "episode_id": "FloorPlan229-g00-s03",
+          "goal_id": "FloorPlan229-g00",
+          "seed": 1765112244
+        },
+        {
+          "episode_id": "FloorPlan229-g00-s04",
+          "goal_id": "FloorPlan229-g00",
+          "seed": 851726105
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan229-g00",
+        "native_position": {
+          "x": -4.5,
+          "y": 0.922051966,
+          "z": 3.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -4.5,
+          "y": 0.071052365,
+          "z": 3.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan229-g00",
+          "image_index": 0,
+          "position": {
+            "x": -4.5,
+            "y": 0.922051966,
+            "z": 3.5
+          },
+          "scene": "FloorPlan229",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 956,
+        "directedEdgesTraversable": 794,
+        "landingPointsChecked": 239,
+        "points_sha256": "12dc91728078690ca23bffea954df5bd52a1a58902e8d35aa962b60fa584bad8",
+        "reachableCells": 239,
+        "unstableLandings": 0
+      },
+      "scene_signature": "9fef5752095aacec09d76964686c358b4903b9f3dbb2448eabf84474b0c8e79b"
+    },
+    "FloorPlan23": {
+      "archive_sha256": "f29ed789aae1ac8e1b03d4f54b021134d86b3e760557f92f524a39258404ff2e",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan23-g00-s00",
+          "goal_id": "FloorPlan23-g00",
+          "seed": 714537459
+        },
+        {
+          "episode_id": "FloorPlan23-g00-s01",
+          "goal_id": "FloorPlan23-g00",
+          "seed": 1494674436
+        },
+        {
+          "episode_id": "FloorPlan23-g00-s02",
+          "goal_id": "FloorPlan23-g00",
+          "seed": 4200787559
+        },
+        {
+          "episode_id": "FloorPlan23-g00-s03",
+          "goal_id": "FloorPlan23-g00",
+          "seed": 3146376843
+        },
+        {
+          "episode_id": "FloorPlan23-g00-s04",
+          "goal_id": "FloorPlan23-g00",
+          "seed": 3134260336
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan23-g00",
+        "native_position": {
+          "x": -4.0,
+          "y": 0.9009995,
+          "z": -2.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -4.0,
+          "y": 0.05,
+          "z": -2.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan23-g00",
+          "image_index": 0,
+          "position": {
+            "x": -4.0,
+            "y": 0.9009995,
+            "z": -2.5
+          },
+          "scene": "FloorPlan23",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 588,
+        "directedEdgesTraversable": 492,
+        "landingPointsChecked": 147,
+        "points_sha256": "162d5f59614c4984088b35e105d7496c916ced94a338579a1d1a843b4ade7913",
+        "reachableCells": 147,
+        "unstableLandings": 0
+      },
+      "scene_signature": "b1ae77faf42f6bc30af20c7208ec2472a6a8cc7c565354e494de7a8edefd6ffd"
+    },
+    "FloorPlan230": {
+      "archive_sha256": "a3a12078d67ee6ef0bf3949e6bca7b3c48e04775f7bcd9548a0616379be5e8d8",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan230-g00-s00",
+          "goal_id": "FloorPlan230-g00",
+          "seed": 1478734827
+        },
+        {
+          "episode_id": "FloorPlan230-g00-s01",
+          "goal_id": "FloorPlan230-g00",
+          "seed": 1836321983
+        },
+        {
+          "episode_id": "FloorPlan230-g00-s02",
+          "goal_id": "FloorPlan230-g00",
+          "seed": 1605272049
+        },
+        {
+          "episode_id": "FloorPlan230-g00-s03",
+          "goal_id": "FloorPlan230-g00",
+          "seed": 3850501482
+        },
+        {
+          "episode_id": "FloorPlan230-g00-s04",
+          "goal_id": "FloorPlan230-g00",
+          "seed": 1526899434
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan230-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.9082561,
+          "z": 4.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.05725688,
+          "z": 4.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan230-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.9082561,
+            "z": 4.75
+          },
+          "scene": "FloorPlan230",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1960,
+        "directedEdgesTraversable": 1692,
+        "landingPointsChecked": 490,
+        "points_sha256": "81a52b5188f40ed7796894e36e216f627b7981a8f4dd9d0824808a86064e3892",
+        "reachableCells": 490,
+        "unstableLandings": 0
+      },
+      "scene_signature": "a8ab175cb7cc8ed7cee72061f17108b6b93100fe608dcea3d17a618326af9dc1"
+    },
+    "FloorPlan24": {
+      "archive_sha256": "c077b55f67fe3daf4eaf913e6c5ea4cd6d666836f1400307438df4fc03e77480",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan24-g00-s00",
+          "goal_id": "FloorPlan24-g00",
+          "seed": 1753078898
+        },
+        {
+          "episode_id": "FloorPlan24-g00-s01",
+          "goal_id": "FloorPlan24-g00",
+          "seed": 757245446
+        },
+        {
+          "episode_id": "FloorPlan24-g00-s02",
+          "goal_id": "FloorPlan24-g00",
+          "seed": 15743904
+        },
+        {
+          "episode_id": "FloorPlan24-g00-s03",
+          "goal_id": "FloorPlan24-g00",
+          "seed": 3037522038
+        },
+        {
+          "episode_id": "FloorPlan24-g00-s04",
+          "goal_id": "FloorPlan24-g00",
+          "seed": 3204980817
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan24-g00",
+        "native_position": {
+          "x": 0.75,
+          "y": 0.900999665,
+          "z": 3.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.05000012,
+          "z": 3.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan24-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.75,
+            "y": 0.900999665,
+            "z": 3.5
+          },
+          "scene": "FloorPlan24",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 380,
+        "directedEdgesTraversable": 324,
+        "landingPointsChecked": 95,
+        "points_sha256": "b6c261270958bc82fe9e91a37c22e2c08297ac612607c8b65738970081059911",
+        "reachableCells": 95,
+        "unstableLandings": 0
+      },
+      "scene_signature": "419b7a74f443383534b1fd62496c2c6c980c53b7ec6c69a7b2873b4eaff4c8b6"
+    },
+    "FloorPlan25": {
+      "archive_sha256": "8fb1aeafe11d8cb0b7c3a160105467f593b9d9a292be72a8879a9c33833de40b",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan25-g00-s00",
+          "goal_id": "FloorPlan25-g00",
+          "seed": 3526144184
+        },
+        {
+          "episode_id": "FloorPlan25-g00-s01",
+          "goal_id": "FloorPlan25-g00",
+          "seed": 351408003
+        },
+        {
+          "episode_id": "FloorPlan25-g00-s02",
+          "goal_id": "FloorPlan25-g00",
+          "seed": 1172982641
+        },
+        {
+          "episode_id": "FloorPlan25-g00-s03",
+          "goal_id": "FloorPlan25-g00",
+          "seed": 724986542
+        },
+        {
+          "episode_id": "FloorPlan25-g00-s04",
+          "goal_id": "FloorPlan25-g00",
+          "seed": 3812425880
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan25-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.900999665,
+          "z": 1.25
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.0500000156,
+          "z": 1.25
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan25-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.900999665,
+            "z": 1.25
+          },
+          "scene": "FloorPlan25",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 172,
+        "directedEdgesTraversable": 134,
+        "landingPointsChecked": 43,
+        "points_sha256": "4ba5b7b602c7e2fad760f988b8e033a580ed77136d43888d4ed43e60451b86c4",
+        "reachableCells": 43,
+        "unstableLandings": 0
+      },
+      "scene_signature": "0d3635785f8469f6c3a0dd4b938923e4d92b104cdcf7eb8521999e8812a45b22"
+    },
+    "FloorPlan26": {
+      "archive_sha256": "7d5b3d7b8aaaf7eec5abce8f38f2066991ce1cbbb485da2b61c73fee894cfecd",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan26-g00-s00",
+          "goal_id": "FloorPlan26-g00",
+          "seed": 767242473
+        },
+        {
+          "episode_id": "FloorPlan26-g00-s01",
+          "goal_id": "FloorPlan26-g00",
+          "seed": 3832695641
+        },
+        {
+          "episode_id": "FloorPlan26-g00-s02",
+          "goal_id": "FloorPlan26-g00",
+          "seed": 1554139623
+        },
+        {
+          "episode_id": "FloorPlan26-g00-s03",
+          "goal_id": "FloorPlan26-g00",
+          "seed": 2319674021
+        },
+        {
+          "episode_id": "FloorPlan26-g00-s04",
+          "goal_id": "FloorPlan26-g00",
+          "seed": 4002215647
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan26-g00",
+        "native_position": {
+          "x": -2.0,
+          "y": 0.901590943,
+          "z": 1.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -2.0,
+          "y": 0.0505911857,
+          "z": 1.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan26-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.0,
+            "y": 0.901590943,
+            "z": 1.5
+          },
+          "scene": "FloorPlan26",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 388,
+        "directedEdgesTraversable": 336,
+        "landingPointsChecked": 102,
+        "points_sha256": "df839fb63ac1621104a88a0e0e6ccf2954079e9420f2432f76636a1ec36a3fa0",
+        "reachableCells": 97,
+        "unstableLandings": 5
+      },
+      "scene_signature": "56f7251bffcf563823d3046adafe39ba8c1e97114c56c075108eaa1334f14dda"
+    },
+    "FloorPlan27": {
+      "archive_sha256": "e5448c2fb3b4ec12fa64e4d4abc046fc51137f701d89f697e70b9493263daf97",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan27-g00-s00",
+          "goal_id": "FloorPlan27-g00",
+          "seed": 3810172878
+        },
+        {
+          "episode_id": "FloorPlan27-g00-s01",
+          "goal_id": "FloorPlan27-g00",
+          "seed": 993240956
+        },
+        {
+          "episode_id": "FloorPlan27-g00-s02",
+          "goal_id": "FloorPlan27-g00",
+          "seed": 2472291021
+        },
+        {
+          "episode_id": "FloorPlan27-g00-s03",
+          "goal_id": "FloorPlan27-g00",
+          "seed": 4096579425
+        },
+        {
+          "episode_id": "FloorPlan27-g00-s04",
+          "goal_id": "FloorPlan27-g00",
+          "seed": 3710036579
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan27-g00",
+        "native_position": {
+          "x": 0.5,
+          "y": 0.901000142,
+          "z": 0.75
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05000024,
+          "z": 0.75
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.75
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan27-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.5,
+            "y": 0.901000142,
+            "z": 0.75
+          },
+          "scene": "FloorPlan27",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 240,
+        "directedEdgesTraversable": 200,
+        "landingPointsChecked": 60,
+        "points_sha256": "7a54907462aeed1f84b04ead6ff3d9aee6dc682aad5f20d13f8697be0a8d9f8c",
+        "reachableCells": 60,
+        "unstableLandings": 0
+      },
+      "scene_signature": "a8ee852b1c746e8d6e156a56a73aef71c6b60ac1bfa17d5234ce936f913525ac"
+    },
+    "FloorPlan28": {
+      "archive_sha256": "e51968b564ebc6ebfcd3be096ce1df56e688ef6462e8be8db39528c6e8eda336",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan28-g00-s00",
+          "goal_id": "FloorPlan28-g00",
+          "seed": 4243645175
+        },
+        {
+          "episode_id": "FloorPlan28-g00-s01",
+          "goal_id": "FloorPlan28-g00",
+          "seed": 301741067
+        },
+        {
+          "episode_id": "FloorPlan28-g00-s02",
+          "goal_id": "FloorPlan28-g00",
+          "seed": 340065619
+        },
+        {
+          "episode_id": "FloorPlan28-g00-s03",
+          "goal_id": "FloorPlan28-g00",
+          "seed": 1257735661
+        },
+        {
+          "episode_id": "FloorPlan28-g00-s04",
+          "goal_id": "FloorPlan28-g00",
+          "seed": 3697519839
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan28-g00",
+        "native_position": {
+          "x": -3.5,
+          "y": 0.900998652,
+          "z": -2.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -3.5,
+          "y": 0.04999921,
+          "z": -2.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan28-g00",
+          "image_index": 0,
+          "position": {
+            "x": -3.5,
+            "y": 0.900998652,
+            "z": -2.25
+          },
+          "scene": "FloorPlan28",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 476,
+        "directedEdgesTraversable": 422,
+        "landingPointsChecked": 119,
+        "points_sha256": "76a4347b7c2631ad0bffa5dc7a108c79067ba09f03f56e391ccdb2e469fc28fe",
+        "reachableCells": 119,
+        "unstableLandings": 0
+      },
+      "scene_signature": "23d00b22d7dce5b3bd5cbe32c12524d4feb67f96b54317f3c0cbf15771f221de"
+    },
+    "FloorPlan29": {
+      "archive_sha256": "6df91eb6e918d833b5c42f207b2e2a8230102507c3a5074d4803e682663571bb",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan29-g00-s00",
+          "goal_id": "FloorPlan29-g00",
+          "seed": 1255329617
+        },
+        {
+          "episode_id": "FloorPlan29-g00-s01",
+          "goal_id": "FloorPlan29-g00",
+          "seed": 403724785
+        },
+        {
+          "episode_id": "FloorPlan29-g00-s02",
+          "goal_id": "FloorPlan29-g00",
+          "seed": 3201077770
+        },
+        {
+          "episode_id": "FloorPlan29-g00-s03",
+          "goal_id": "FloorPlan29-g00",
+          "seed": 2598108645
+        },
+        {
+          "episode_id": "FloorPlan29-g00-s04",
+          "goal_id": "FloorPlan29-g00",
+          "seed": 2940183189
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan29-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.9317985,
+          "z": 1.0
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.08079877,
+          "z": 1.0
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan29-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.9317985,
+            "z": 1.0
+          },
+          "scene": "FloorPlan29",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 400,
+        "directedEdgesTraversable": 328,
+        "landingPointsChecked": 100,
+        "points_sha256": "8d94bf5c4c3ca3581982d44c0d55cb88444459b504948cc40e7601dac219396a",
+        "reachableCells": 100,
+        "unstableLandings": 0
+      },
+      "scene_signature": "04876038c36f5669c0777f21870049b5fc1a699e77f4fb3abd4aba345a39de1e"
+    },
+    "FloorPlan3": {
+      "archive_sha256": "d97ec8c29c6abb042e4bf065d9a364eb12c76b92bb0f83d9edd80e5bc7867bcf",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan3-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 1.12320542,
+          "z": 0.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 0.5,
+          "y": 0.272206426,
+          "z": 0.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan3-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 1.12320542,
+            "z": 0.5
+          },
+          "scene": "FloorPlan3",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 560,
+        "directedEdgesTraversable": 492,
+        "landingPointsChecked": 140,
+        "points_sha256": "6ea58c132244162bdde8c600a8c7519343afb8b938d84bb78d804a9119e9ffcf",
+        "reachableCells": 140,
+        "unstableLandings": 0
+      },
+      "scene_signature": "fc711c6fe1e554077771eacb2670415394b8da720ecf61f8eb083ca8ff2c58cf"
+    },
+    "FloorPlan30": {
+      "archive_sha256": "9d90f28d809dc425d1b5b05d62c8e6279e0ba507c97009e6dc4c53fc6fffa5cd",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan30-g00-s00",
+          "goal_id": "FloorPlan30-g00",
+          "seed": 422699309
+        },
+        {
+          "episode_id": "FloorPlan30-g00-s01",
+          "goal_id": "FloorPlan30-g00",
+          "seed": 731121693
+        },
+        {
+          "episode_id": "FloorPlan30-g00-s02",
+          "goal_id": "FloorPlan30-g00",
+          "seed": 441696699
+        },
+        {
+          "episode_id": "FloorPlan30-g00-s03",
+          "goal_id": "FloorPlan30-g00",
+          "seed": 74699006
+        },
+        {
+          "episode_id": "FloorPlan30-g00-s04",
+          "goal_id": "FloorPlan30-g00",
+          "seed": 3054952481
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan30-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.927788734,
+          "z": 1.25
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.0767889544,
+          "z": 1.25
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan30-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.927788734,
+            "z": 1.25
+          },
+          "scene": "FloorPlan30",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 412,
+        "directedEdgesTraversable": 330,
+        "landingPointsChecked": 103,
+        "points_sha256": "38ae30bc5447316d901e42c1a82b62d6de3464f923214386f66aa590c4a02c43",
+        "reachableCells": 103,
+        "unstableLandings": 0
+      },
+      "scene_signature": "4f00f25bc71c8baae814026d5c19d5edc268bda89a6f39795f838ea13a8de8bc"
+    },
+    "FloorPlan301": {
+      "archive_sha256": "60fa41d4fe3798e0f7dba3845a3a8b93f175257a1145e779390508313ef2690c",
+      "episodes": [],
+      "goal_migration": null,
+      "goals": [
+        {
+          "category": "Bed",
+          "goal_id": "FloorPlan301-g00",
+          "image_index": 0,
+          "object_id": "Bed|-00.64|+00.01|+00.87",
+          "position": {
+            "x": 1.5,
+            "y": 0.9104162,
+            "z": 1.5
+          },
+          "scene": "FloorPlan301",
+          "yaw": 270
+        },
+        {
+          "category": "Box",
+          "goal_id": "FloorPlan301-g01",
+          "image_index": 1,
+          "object_id": "Box|+02.73|+00.20|+00.89",
+          "position": {
+            "x": 2.25,
+            "y": 0.9104162,
+            "z": 0.75
+          },
+          "scene": "FloorPlan301",
+          "yaw": 90
+        },
+        {
+          "category": "Desk",
+          "goal_id": "FloorPlan301-g02",
+          "image_index": 2,
+          "object_id": "Desk|+02.21|+00.01|-01.26",
+          "position": {
+            "x": 1.5,
+            "y": 0.9104162,
+            "z": -0.75
+          },
+          "scene": "FloorPlan301",
+          "yaw": 180
+        },
+        {
+          "category": "DogBed",
+          "goal_id": "FloorPlan301-g03",
+          "image_index": 3,
+          "object_id": "DogBed|+00.92|+00.01|-01.04",
+          "position": {
+            "x": 0.75,
+            "y": 0.9104162,
+            "z": -0.25
+          },
+          "scene": "FloorPlan301",
+          "yaw": 180
+        },
+        {
+          "category": "Dresser",
+          "goal_id": "FloorPlan301-g04",
+          "image_index": 4,
+          "object_id": "Dresser|-01.33|+00.01|-00.75",
+          "position": {
+            "x": -0.75,
+            "y": 0.9104162,
+            "z": -0.5
+          },
+          "scene": "FloorPlan301",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 428,
+        "directedEdgesTraversable": 364,
+        "landingPointsChecked": 107,
+        "points_sha256": "5350f25f87fa5eaa9444e0469971e2637080c251b63546060680580783d01d81",
+        "reachableCells": 107,
+        "unstableLandings": 0
+      },
+      "scene_signature": "6218032db3e708071a287cbc34d433fcad0fa98c27d88da53fee24dd90627ce0"
+    },
+    "FloorPlan302": {
+      "archive_sha256": "45a66513f151c5d8abf3cb9124530a3627c957be759a866840ff259548c2b9e3",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan302-g00",
+        "native_position": {
+          "x": 0.0,
+          "y": 0.9009996,
+          "z": -0.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 0.0,
+          "y": 0.05,
+          "z": -0.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan302-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.0,
+            "y": 0.9009996,
+            "z": -0.25
+          },
+          "scene": "FloorPlan302",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 220,
+        "directedEdgesTraversable": 178,
+        "landingPointsChecked": 55,
+        "points_sha256": "a202dcab358eac936cb4b1a4d6e728d5ba54bd1aa28b813a74ce3d10762daa23",
+        "reachableCells": 55,
+        "unstableLandings": 0
+      },
+      "scene_signature": "07784e6487197ae672d184d1aa25a0388ead2b1bec05b7c0d6b5dc9c77da5f20"
+    },
+    "FloorPlan303": {
+      "archive_sha256": "ecf03b7e7bda09e79142b1b1d03797ea1f28b6dabdb0d9176d0d63f9ee49f07e",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan303-g00",
+        "native_position": {
+          "x": 0.75,
+          "y": 0.901000559,
+          "z": -1.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.0500005372,
+          "z": -1.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan303-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.75,
+            "y": 0.901000559,
+            "z": -1.5
+          },
+          "scene": "FloorPlan303",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 352,
+        "directedEdgesTraversable": 300,
+        "landingPointsChecked": 88,
+        "points_sha256": "7b0bd85f6c5cebe42722bb31109e25865ebc9d4c0e35aebba353137a74e2ea6f",
+        "reachableCells": 88,
+        "unstableLandings": 0
+      },
+      "scene_signature": "86f9a9fad3a98fe29be50fa3c0b5364db2fdfe132b8d0ce77de44f69832c49d2"
+    },
+    "FloorPlan304": {
+      "archive_sha256": "0236230b396fedc85cc733e99eba27b5b28c6b0d62c3756d65f47d3c4316e245",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan304-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.9070001,
+          "z": 2.0
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.05600022,
+          "z": 2.0
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 1.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan304-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.9070001,
+            "z": 2.0
+          },
+          "scene": "FloorPlan304",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 552,
+        "directedEdgesTraversable": 492,
+        "landingPointsChecked": 138,
+        "points_sha256": "6f501f5a81bcf2a734370e0a1fd3ffefef43c81046c13f5937f0baf530118057",
+        "reachableCells": 138,
+        "unstableLandings": 0
+      },
+      "scene_signature": "c68fb5cfcab17feacca11fd850a4b18e530cba1662a9f2554ed47647d7f74492"
+    },
+    "FloorPlan305": {
+      "archive_sha256": "cbcc8dbdb871344036e20a9837ee6d3544f0bd62447aa02cdf7dc2c49bc4db2d",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan305-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.9009996,
+          "z": -1.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.05000036,
+          "z": -1.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan305-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.9009996,
+            "z": -1.25
+          },
+          "scene": "FloorPlan305",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 396,
+        "directedEdgesTraversable": 344,
+        "landingPointsChecked": 99,
+        "points_sha256": "b5eaa4f5064c445dcba9c6bc3a48be97aeeccebf3ad2515e8b959f2bba1b76bf",
+        "reachableCells": 99,
+        "unstableLandings": 0
+      },
+      "scene_signature": "78276b91b1d981b97dc6d439b73ab60e0b717bbfb7b7469b0216119310eb3bda"
+    },
+    "FloorPlan306": {
+      "archive_sha256": "9326f81f084ea700d5e40c1f67726ed4d34138c449a3484c430bf3a7ba2df764",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan306-g00",
+        "native_position": {
+          "x": 2.0,
+          "y": 0.9009996,
+          "z": -0.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 2.0,
+          "y": 0.05000039,
+          "z": -1.0
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.75
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan306-g00",
+          "image_index": 0,
+          "position": {
+            "x": 2.0,
+            "y": 0.9009996,
+            "z": -0.25
+          },
+          "scene": "FloorPlan306",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 476,
+        "directedEdgesTraversable": 414,
+        "landingPointsChecked": 119,
+        "points_sha256": "c5e216f4cb8a618aca9b8bc277549e7ee7c8e2f9fd1d6ddb9b955ddea9a75e2b",
+        "reachableCells": 119,
+        "unstableLandings": 0
+      },
+      "scene_signature": "021efb556ceb2ad4882f357dc67ae954521046c42b7529bdf2e122417cca8499"
+    },
+    "FloorPlan307": {
+      "archive_sha256": "8f8b9d5cdb8b34e88b30c05c89c7945d20d007ae961868d0ce0854e3917bff33",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan307-g00",
+        "native_position": {
+          "x": 0.5,
+          "y": 0.9009995,
+          "z": 0.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 0.5,
+          "y": 0.0500004776,
+          "z": 1.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 1.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan307-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.5,
+            "y": 0.9009995,
+            "z": 0.25
+          },
+          "scene": "FloorPlan307",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 436,
+        "directedEdgesTraversable": 378,
+        "landingPointsChecked": 109,
+        "points_sha256": "1adc5aab71498a8d03ff14eaf8d3aa6fdb9099266ffbb8f932c40ad112cdacd3",
+        "reachableCells": 109,
+        "unstableLandings": 0
+      },
+      "scene_signature": "7d9903a29430ea082e0b1b4008c9a2a921402aef7ca706d406f1f5db331a224b"
+    },
+    "FloorPlan308": {
+      "archive_sha256": "cd60149a3ca7e8b445b7a848f445f926a82752c4127c0e80d21da9a0d4c9b7b2",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan308-g00",
+        "native_position": {
+          "x": 0.0,
+          "y": 0.9009996,
+          "z": 1.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 1.25,
+          "y": 0.05000039,
+          "z": 1.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 1.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan308-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.0,
+            "y": 0.9009996,
+            "z": 1.25
+          },
+          "scene": "FloorPlan308",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 504,
+        "directedEdgesTraversable": 434,
+        "landingPointsChecked": 126,
+        "points_sha256": "7679cbfdd9d9dd8a5c33b07c92d61d413ea69191b4feb914889e110efb222ec7",
+        "reachableCells": 126,
+        "unstableLandings": 0
+      },
+      "scene_signature": "5e8cd00d6b718efadec2b2f6cd97f4aa3575dcd32194c7ffffba22f429313052"
+    },
+    "FloorPlan309": {
+      "archive_sha256": "9f0fccacaa86d5cc8acd0aba4c5505b3a7f9012535f7890053695cf20ff16d2f",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan309-g00",
+        "native_position": {
+          "x": -1.5,
+          "y": 0.9469276,
+          "z": -2.0
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.0959280059,
+          "z": -2.0
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan309-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.5,
+            "y": 0.9469276,
+            "z": -2.0
+          },
+          "scene": "FloorPlan309",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1604,
+        "directedEdgesTraversable": 1488,
+        "landingPointsChecked": 401,
+        "points_sha256": "1183914517560313684043f6bd86d2ac35232429c19f328867d3ae4ab188036a",
+        "reachableCells": 401,
+        "unstableLandings": 0
+      },
+      "scene_signature": "46a54282db02050fa1ed5ac2e06871d827a4d164571719586a704dea19de49ae"
+    },
+    "FloorPlan310": {
+      "archive_sha256": "832e0dbfd04b8c7aca6d8207c14d7ba698ff8705265b3ed20c61156ce4a49ac4",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan310-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.900999665,
+          "z": -0.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.0500004776,
+          "z": -0.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan310-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.900999665,
+            "z": -0.5
+          },
+          "scene": "FloorPlan310",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 356,
+        "directedEdgesTraversable": 294,
+        "landingPointsChecked": 89,
+        "points_sha256": "5c657609a5a54ba0cf7b0492fae323800188093b6263ca240dedfc042e163b8e",
+        "reachableCells": 89,
+        "unstableLandings": 0
+      },
+      "scene_signature": "4ff0e94611e299c5190b95509dec2b6192a837d9d513a9d58b5f25a178787b81"
+    },
+    "FloorPlan311": {
+      "archive_sha256": "29e77df5009f54243159caa99f6537eaee3538b4bed9d48ed870f5625c16e34e",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan311-g00",
+        "native_position": {
+          "x": 1.0,
+          "y": 0.910120547,
+          "z": 4.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 1.0,
+          "y": 0.0591208823,
+          "z": 4.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan311-g00",
+          "image_index": 0,
+          "position": {
+            "x": 1.0,
+            "y": 0.910120547,
+            "z": 4.25
+          },
+          "scene": "FloorPlan311",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1092,
+        "directedEdgesTraversable": 966,
+        "landingPointsChecked": 273,
+        "points_sha256": "f9efcbc4193556f602de2cb2f59e12627a041b84aba21ab1f1478ca79000e4fe",
+        "reachableCells": 273,
+        "unstableLandings": 0
+      },
+      "scene_signature": "8ac99794a93f86f77a9eaf01022b43045a55c502f41d7cbe2cb18d426cf4ec0d"
+    },
+    "FloorPlan312": {
+      "archive_sha256": "21776c7e5f178a764690872318608bedca662531556a682649455f410374c39a",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan312-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.900999665,
+          "z": 1.25
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.05000036,
+          "z": 1.25
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan312-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.900999665,
+            "z": 1.25
+          },
+          "scene": "FloorPlan312",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 456,
+        "directedEdgesTraversable": 394,
+        "landingPointsChecked": 114,
+        "points_sha256": "3ec224643c037ce5d3db77b9d0093f253c95060dd8679aa0b50bcd2a938673e5",
+        "reachableCells": 114,
+        "unstableLandings": 0
+      },
+      "scene_signature": "3c3c8a3091ea8166691068de48b95b1a956bd91e494275e5bf7ffc30efb66f00"
+    },
+    "FloorPlan313": {
+      "archive_sha256": "bdde88a31ab14257486507b5f6480fd117bb69309cecfa46427af50ab9d864c7",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan313-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.9009996,
+          "z": -0.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.05000027,
+          "z": -0.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan313-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.9009996,
+            "z": -0.75
+          },
+          "scene": "FloorPlan313",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 248,
+        "directedEdgesTraversable": 202,
+        "landingPointsChecked": 62,
+        "points_sha256": "76b89196ee8bc1e9271f13613f6b42c29552d19ef07fd68cdc0dbf5a9688fa22",
+        "reachableCells": 62,
+        "unstableLandings": 0
+      },
+      "scene_signature": "a29e5d78140c26cc1f2619202faddd37e290a98a695d8bee33c8530821e0886d"
+    },
+    "FloorPlan314": {
+      "archive_sha256": "41c779ebd8b1779775995ee95d9f8b61122927ae66e94ad035f9e7bb1f267b71",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan314-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.9009996,
+          "z": 0.0
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.05000036,
+          "z": 1.0
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 1.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan314-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.9009996,
+            "z": 0.0
+          },
+          "scene": "FloorPlan314",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 380,
+        "directedEdgesTraversable": 322,
+        "landingPointsChecked": 95,
+        "points_sha256": "fea7f6ccf83671868453f73f334bca07a796f71a99570a239defbfe7a9b45e80",
+        "reachableCells": 95,
+        "unstableLandings": 0
+      },
+      "scene_signature": "7ee4d89380b9d078ce89977810e3dbd610a5c7722819c5ea5464f333cf7b0d79"
+    },
+    "FloorPlan315": {
+      "archive_sha256": "33776fd83f5ccab25c672d70ef0e3f54a94ec2db9de0f050e59050aee24051ff",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan315-g00",
+        "native_position": {
+          "x": -1.0,
+          "y": 0.9092899,
+          "z": -1.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.0,
+          "y": 0.05828998,
+          "z": -1.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan315-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.0,
+            "y": 0.9092899,
+            "z": -1.5
+          },
+          "scene": "FloorPlan315",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 492,
+        "directedEdgesTraversable": 434,
+        "landingPointsChecked": 123,
+        "points_sha256": "6634e0fb1357eeb0161e3278c997da5bc8629da6e5a943bbc1eb81bc5c5ceb00",
+        "reachableCells": 123,
+        "unstableLandings": 0
+      },
+      "scene_signature": "13ef9a74aa6627b13a798305234f51f416cbb5383331cd4b2f5b73332bb8ed31"
+    },
+    "FloorPlan316": {
+      "archive_sha256": "5c6bd965a0e5e4ff96f8bf80907b108dc2028ca04863f74a0c98e4284798c5d4",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan316-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.901933253,
+          "z": -1.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.05093353,
+          "z": -2.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 1.118033988749895
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan316-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.901933253,
+            "z": -1.75
+          },
+          "scene": "FloorPlan316",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 268,
+        "directedEdgesTraversable": 228,
+        "landingPointsChecked": 67,
+        "points_sha256": "41429d746d8a7906a15c9f271716403283260b51594ead7efbc0570afebfb637",
+        "reachableCells": 67,
+        "unstableLandings": 0
+      },
+      "scene_signature": "75f22781867fa713215283decc1c9947e8971950440d25b9d9f8f05f3b8e2a01"
+    },
+    "FloorPlan317": {
+      "archive_sha256": "fd4b366ab020b53af1cadde145de350732757366b00baf01d16bf73f082c57c1",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan317-g00",
+        "native_position": {
+          "x": 2.0,
+          "y": 0.9019266,
+          "z": -1.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 2.25,
+          "y": 0.0509266146,
+          "z": -1.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan317-g00",
+          "image_index": 0,
+          "position": {
+            "x": 2.0,
+            "y": 0.9019266,
+            "z": -1.5
+          },
+          "scene": "FloorPlan317",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 608,
+        "directedEdgesTraversable": 522,
+        "landingPointsChecked": 152,
+        "points_sha256": "4a35df3d279d99e838793007e0d36154e7d3ddca838296b1baf01e273d16317e",
+        "reachableCells": 152,
+        "unstableLandings": 0
+      },
+      "scene_signature": "b3ff35f768aa63fabe76966ec0a3f359e4055c2793a35de96296747cd7793949"
+    },
+    "FloorPlan318": {
+      "archive_sha256": "3eb2609edd74035df8582ad27c0e6dc7adc954e316db59fac39b276952c720d2",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan318-g00",
+        "native_position": {
+          "x": 0.75,
+          "y": 0.901760638,
+          "z": 0.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.0507606454,
+          "z": 0.5
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan318-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.75,
+            "y": 0.901760638,
+            "z": 0.5
+          },
+          "scene": "FloorPlan318",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 568,
+        "directedEdgesTraversable": 478,
+        "landingPointsChecked": 142,
+        "points_sha256": "8a681994091df09893481043610058f0a18d3f2a02e929e2273bdba9b0cebc00",
+        "reachableCells": 142,
+        "unstableLandings": 0
+      },
+      "scene_signature": "5d262fc501ad7cc6c2e616cbe6071809a0766de434994d8bc0a189e4bf871026"
+    },
+    "FloorPlan319": {
+      "archive_sha256": "6ab8ee302e2dc330aef7cd76dc1599079324dfc5733e871f14cad9146819334d",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan319-g00",
+        "native_position": {
+          "x": 0.0,
+          "y": 0.9020019,
+          "z": -0.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 0.0,
+          "y": 0.05100264,
+          "z": 0.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 1.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan319-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.0,
+            "y": 0.9020019,
+            "z": -0.5
+          },
+          "scene": "FloorPlan319",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 484,
+        "directedEdgesTraversable": 416,
+        "landingPointsChecked": 121,
+        "points_sha256": "a280f814086c6f62647ef7d368e2b78ab2d3420e2342ace266adda9a67c94ca1",
+        "reachableCells": 121,
+        "unstableLandings": 0
+      },
+      "scene_signature": "8cbaa7cedd31eb69f5af645543b001b71fdd97bd6211dcbf1747336ddfacbb84"
+    },
+    "FloorPlan320": {
+      "archive_sha256": "e7724996e9df0755ab953f9b54ef8be5aed6036663474884cc7c3abdaa354df8",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan320-g00",
+        "native_position": {
+          "x": 0.75,
+          "y": 0.901760638,
+          "z": -0.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.0507606156,
+          "z": -0.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan320-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.75,
+            "y": 0.901760638,
+            "z": -0.75
+          },
+          "scene": "FloorPlan320",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 308,
+        "directedEdgesTraversable": 252,
+        "landingPointsChecked": 77,
+        "points_sha256": "4c670b8f95e462ce9d49c95b8b711310b3f13d7314be5c04d2d4d18d895fb687",
+        "reachableCells": 77,
+        "unstableLandings": 0
+      },
+      "scene_signature": "26af95e38387da51f2a962812812d1d00a54b05c275b321d7dbf231a36c2b57e"
+    },
+    "FloorPlan321": {
+      "archive_sha256": "34976c8b65206c237d9e421d462c87f2bc0d5b91d4ca12a81960a495090d3485",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan321-g00-s00",
+          "goal_id": "FloorPlan321-g00",
+          "seed": 4281305851
+        },
+        {
+          "episode_id": "FloorPlan321-g00-s01",
+          "goal_id": "FloorPlan321-g00",
+          "seed": 28499117
+        },
+        {
+          "episode_id": "FloorPlan321-g00-s02",
+          "goal_id": "FloorPlan321-g00",
+          "seed": 795463795
+        },
+        {
+          "episode_id": "FloorPlan321-g00-s03",
+          "goal_id": "FloorPlan321-g00",
+          "seed": 1281474368
+        },
+        {
+          "episode_id": "FloorPlan321-g00-s04",
+          "goal_id": "FloorPlan321-g00",
+          "seed": 1716487270
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan321-g00",
+        "native_position": {
+          "x": 0.75,
+          "y": 0.9009996,
+          "z": -1.0
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 0.5,
+          "y": 0.05,
+          "z": -1.0
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan321-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.75,
+            "y": 0.9009996,
+            "z": -1.0
+          },
+          "scene": "FloorPlan321",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 448,
+        "directedEdgesTraversable": 368,
+        "landingPointsChecked": 112,
+        "points_sha256": "cd91d8ae08d6198f00abeb46952f2e6f0ff620b9f5659a4e74c42cf79904598f",
+        "reachableCells": 112,
+        "unstableLandings": 0
+      },
+      "scene_signature": "a087eaca7d80e0a0199bf38187988292047fd7b3b5091a3454424c929bfbc087"
+    },
+    "FloorPlan322": {
+      "archive_sha256": "cbaded2344eb8119d373eac33d35d86dfd2eebb34333ca34985ef267ca4193b9",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan322-g00-s00",
+          "goal_id": "FloorPlan322-g00",
+          "seed": 792036327
+        },
+        {
+          "episode_id": "FloorPlan322-g00-s01",
+          "goal_id": "FloorPlan322-g00",
+          "seed": 34881292
+        },
+        {
+          "episode_id": "FloorPlan322-g00-s02",
+          "goal_id": "FloorPlan322-g00",
+          "seed": 2763010649
+        },
+        {
+          "episode_id": "FloorPlan322-g00-s03",
+          "goal_id": "FloorPlan322-g00",
+          "seed": 1165236650
+        },
+        {
+          "episode_id": "FloorPlan322-g00-s04",
+          "goal_id": "FloorPlan322-g00",
+          "seed": 2018228311
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan322-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.9017607,
+          "z": 1.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.0507606156,
+          "z": 1.0
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan322-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.9017607,
+            "z": 1.25
+          },
+          "scene": "FloorPlan322",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 540,
+        "directedEdgesTraversable": 458,
+        "landingPointsChecked": 135,
+        "points_sha256": "c76f68e2d1536e0170760f15b8d20dd607af82366cff58f078a713aff7868024",
+        "reachableCells": 135,
+        "unstableLandings": 0
+      },
+      "scene_signature": "fec612974503d9ee082974947ad605021ddc57509d8e16b29b0077ff49135fb1"
+    },
+    "FloorPlan323": {
+      "archive_sha256": "552d3d392c6b5457167ccda85a704b0924781a2b73086de0dd9c56f7376595f2",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan323-g00-s00",
+          "goal_id": "FloorPlan323-g00",
+          "seed": 1491050968
+        },
+        {
+          "episode_id": "FloorPlan323-g00-s01",
+          "goal_id": "FloorPlan323-g00",
+          "seed": 2062728665
+        },
+        {
+          "episode_id": "FloorPlan323-g00-s02",
+          "goal_id": "FloorPlan323-g00",
+          "seed": 4273920321
+        },
+        {
+          "episode_id": "FloorPlan323-g00-s03",
+          "goal_id": "FloorPlan323-g00",
+          "seed": 963224786
+        },
+        {
+          "episode_id": "FloorPlan323-g00-s04",
+          "goal_id": "FloorPlan323-g00",
+          "seed": 2908611683
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan323-g00",
+        "native_position": {
+          "x": 1.0,
+          "y": 0.9009996,
+          "z": -1.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 1.0,
+          "y": 0.050000418,
+          "z": -1.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan323-g00",
+          "image_index": 0,
+          "position": {
+            "x": 1.0,
+            "y": 0.9009996,
+            "z": -1.25
+          },
+          "scene": "FloorPlan323",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 956,
+        "directedEdgesTraversable": 852,
+        "landingPointsChecked": 239,
+        "points_sha256": "b65436f9c262af234e9cc6d6375f501c7b9029e4c184d4288c358a5912a56123",
+        "reachableCells": 239,
+        "unstableLandings": 0
+      },
+      "scene_signature": "453a4bf7a743d21df55d9073bcb73d8becb4984f604d04ccb7409ee9759a4ed4"
+    },
+    "FloorPlan324": {
+      "archive_sha256": "189f2a816991596ae2f5acc70e44f3550db9b07a056ff6a1d73daf59004d683b",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan324-g00-s00",
+          "goal_id": "FloorPlan324-g00",
+          "seed": 693055278
+        },
+        {
+          "episode_id": "FloorPlan324-g00-s01",
+          "goal_id": "FloorPlan324-g00",
+          "seed": 520845895
+        },
+        {
+          "episode_id": "FloorPlan324-g00-s02",
+          "goal_id": "FloorPlan324-g00",
+          "seed": 3872447019
+        },
+        {
+          "episode_id": "FloorPlan324-g00-s03",
+          "goal_id": "FloorPlan324-g00",
+          "seed": 168734747
+        },
+        {
+          "episode_id": "FloorPlan324-g00-s04",
+          "goal_id": "FloorPlan324-g00",
+          "seed": 3498354756
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan324-g00",
+        "native_position": {
+          "x": 0.5,
+          "y": 0.9020038,
+          "z": 0.25
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.051004637,
+          "z": 0.25
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan324-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.5,
+            "y": 0.9020038,
+            "z": 0.25
+          },
+          "scene": "FloorPlan324",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 528,
+        "directedEdgesTraversable": 444,
+        "landingPointsChecked": 132,
+        "points_sha256": "67ebedd6443811d52abea95ae68075eaf523c34143f7b329ca50368e4be6abb1",
+        "reachableCells": 132,
+        "unstableLandings": 0
+      },
+      "scene_signature": "4c78a1a453b2be3b2876a361b7e121e54733f274307d62d0864e6e5029af9795"
+    },
+    "FloorPlan325": {
+      "archive_sha256": "e07879c625c59087b5101785aeb9a5497b8743227dcafb1f9006d11e8402fa14",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan325-g00-s00",
+          "goal_id": "FloorPlan325-g00",
+          "seed": 1235034037
+        },
+        {
+          "episode_id": "FloorPlan325-g00-s01",
+          "goal_id": "FloorPlan325-g00",
+          "seed": 3609557310
+        },
+        {
+          "episode_id": "FloorPlan325-g00-s02",
+          "goal_id": "FloorPlan325-g00",
+          "seed": 357281297
+        },
+        {
+          "episode_id": "FloorPlan325-g00-s03",
+          "goal_id": "FloorPlan325-g00",
+          "seed": 809640303
+        },
+        {
+          "episode_id": "FloorPlan325-g00-s04",
+          "goal_id": "FloorPlan325-g00",
+          "seed": 2753034725
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan325-g00",
+        "native_position": {
+          "x": 0.5,
+          "y": 0.949744761,
+          "z": 0.0
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 0.5,
+          "y": 0.0987454,
+          "z": 0.0
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan325-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.5,
+            "y": 0.949744761,
+            "z": 0.0
+          },
+          "scene": "FloorPlan325",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1008,
+        "directedEdgesTraversable": 876,
+        "landingPointsChecked": 252,
+        "points_sha256": "9592b4b07973f0d18659e4bfbaea2038bbe5a608f97718a46c1d25ea4d54060e",
+        "reachableCells": 252,
+        "unstableLandings": 0
+      },
+      "scene_signature": "06321c3c83bbf0c1f0c411d651cd62d09ea745701bfa3fa9e6f77821f0387992"
+    },
+    "FloorPlan326": {
+      "archive_sha256": "55075d2a87c501e917661dc11d56a34a01d50b6adc3572b222eaff9243105e30",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan326-g00-s00",
+          "goal_id": "FloorPlan326-g00",
+          "seed": 1397107666
+        },
+        {
+          "episode_id": "FloorPlan326-g00-s01",
+          "goal_id": "FloorPlan326-g00",
+          "seed": 2359226099
+        },
+        {
+          "episode_id": "FloorPlan326-g00-s02",
+          "goal_id": "FloorPlan326-g00",
+          "seed": 1367202080
+        },
+        {
+          "episode_id": "FloorPlan326-g00-s03",
+          "goal_id": "FloorPlan326-g00",
+          "seed": 3783966621
+        },
+        {
+          "episode_id": "FloorPlan326-g00-s04",
+          "goal_id": "FloorPlan326-g00",
+          "seed": 1187952178
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan326-g00",
+        "native_position": {
+          "x": 1.25,
+          "y": 0.899458468,
+          "z": -1.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 1.25,
+          "y": 0.0484585054,
+          "z": -1.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan326-g00",
+          "image_index": 0,
+          "position": {
+            "x": 1.25,
+            "y": 0.899458468,
+            "z": -1.0
+          },
+          "scene": "FloorPlan326",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 616,
+        "directedEdgesTraversable": 502,
+        "landingPointsChecked": 154,
+        "points_sha256": "9e9f3ba96d030d50df71ef355bad9aef6f4388e6b5bb0957b42fb795d9177899",
+        "reachableCells": 154,
+        "unstableLandings": 0
+      },
+      "scene_signature": "ecc3b8717b3f6f4c7797fabb55fd67a813bcd83b1462e6ac94038867acea0c3c"
+    },
+    "FloorPlan327": {
+      "archive_sha256": "3a2474ae31da3d40a8a59b09952e1d7ca330a8dc11b828933922e9900b22e242",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan327-g00-s00",
+          "goal_id": "FloorPlan327-g00",
+          "seed": 3619056260
+        },
+        {
+          "episode_id": "FloorPlan327-g00-s01",
+          "goal_id": "FloorPlan327-g00",
+          "seed": 2577843372
+        },
+        {
+          "episode_id": "FloorPlan327-g00-s02",
+          "goal_id": "FloorPlan327-g00",
+          "seed": 3836787932
+        },
+        {
+          "episode_id": "FloorPlan327-g00-s03",
+          "goal_id": "FloorPlan327-g00",
+          "seed": 1876027478
+        },
+        {
+          "episode_id": "FloorPlan327-g00-s04",
+          "goal_id": "FloorPlan327-g00",
+          "seed": 2733677585
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan327-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.900999665,
+          "z": 1.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.05,
+          "z": 1.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan327-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.900999665,
+            "z": 1.25
+          },
+          "scene": "FloorPlan327",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 432,
+        "directedEdgesTraversable": 364,
+        "landingPointsChecked": 108,
+        "points_sha256": "e4dc15366ea4aae8d2ade1441c9f1abd8e5211033cea76cdfda60abd34da2ab8",
+        "reachableCells": 108,
+        "unstableLandings": 0
+      },
+      "scene_signature": "00f96f0c957fb344fecfa11874832d4f8475a8d7eb914c8281dbaf7ff03d9091"
+    },
+    "FloorPlan328": {
+      "archive_sha256": "d8ffd92d643070d01a4cffaa9888ab8f6476b09496eda00bc1d3dcf9b74de688",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan328-g00-s00",
+          "goal_id": "FloorPlan328-g00",
+          "seed": 835671911
+        },
+        {
+          "episode_id": "FloorPlan328-g00-s01",
+          "goal_id": "FloorPlan328-g00",
+          "seed": 3456904656
+        },
+        {
+          "episode_id": "FloorPlan328-g00-s02",
+          "goal_id": "FloorPlan328-g00",
+          "seed": 2458669072
+        },
+        {
+          "episode_id": "FloorPlan328-g00-s03",
+          "goal_id": "FloorPlan328-g00",
+          "seed": 4205415013
+        },
+        {
+          "episode_id": "FloorPlan328-g00-s04",
+          "goal_id": "FloorPlan328-g00",
+          "seed": 3547545903
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan328-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.9009996,
+          "z": 0.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05,
+          "z": 0.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan328-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.9009996,
+            "z": 0.25
+          },
+          "scene": "FloorPlan328",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 336,
+        "directedEdgesTraversable": 284,
+        "landingPointsChecked": 84,
+        "points_sha256": "bc5e5c51f60cabfa64a820c5e25c2e2e2808afacf80f388d3aef4d95306eed53",
+        "reachableCells": 84,
+        "unstableLandings": 0
+      },
+      "scene_signature": "4c9b410a8620ec8b586ff6dacc5d36c994c19fe5c8a856556694329d8924273f"
+    },
+    "FloorPlan329": {
+      "archive_sha256": "eab00b658fd09ea1ca46cbfbce159f4686bc3f0c27a23939165f7761d0315969",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan329-g00-s00",
+          "goal_id": "FloorPlan329-g00",
+          "seed": 1196085761
+        },
+        {
+          "episode_id": "FloorPlan329-g00-s01",
+          "goal_id": "FloorPlan329-g00",
+          "seed": 789494924
+        },
+        {
+          "episode_id": "FloorPlan329-g00-s02",
+          "goal_id": "FloorPlan329-g00",
+          "seed": 3051236271
+        },
+        {
+          "episode_id": "FloorPlan329-g00-s03",
+          "goal_id": "FloorPlan329-g00",
+          "seed": 2188350191
+        },
+        {
+          "episode_id": "FloorPlan329-g00-s04",
+          "goal_id": "FloorPlan329-g00",
+          "seed": 3103870532
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan329-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.9009996,
+          "z": -0.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.05,
+          "z": -1.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.75
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan329-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.9009996,
+            "z": -0.5
+          },
+          "scene": "FloorPlan329",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 476,
+        "directedEdgesTraversable": 402,
+        "landingPointsChecked": 119,
+        "points_sha256": "34f55d897059667a70d5d016bb88a962e89be9f3c0ce7362b95634c088d01d1a",
+        "reachableCells": 119,
+        "unstableLandings": 0
+      },
+      "scene_signature": "199201cd523620408b7ad64cc40205c3acfa8c36d498817a3ae35a86c901bd44"
+    },
+    "FloorPlan330": {
+      "archive_sha256": "7d43655c28fb1b77465f9e98c0a59e5bf495fd919721cb9c104e66134ab4e5cf",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan330-g00-s00",
+          "goal_id": "FloorPlan330-g00",
+          "seed": 950602428
+        },
+        {
+          "episode_id": "FloorPlan330-g00-s01",
+          "goal_id": "FloorPlan330-g00",
+          "seed": 3085649731
+        },
+        {
+          "episode_id": "FloorPlan330-g00-s02",
+          "goal_id": "FloorPlan330-g00",
+          "seed": 4152073051
+        },
+        {
+          "episode_id": "FloorPlan330-g00-s03",
+          "goal_id": "FloorPlan330-g00",
+          "seed": 3850459855
+        },
+        {
+          "episode_id": "FloorPlan330-g00-s04",
+          "goal_id": "FloorPlan330-g00",
+          "seed": 1174673513
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan330-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.9009996,
+          "z": -1.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.05,
+          "z": -1.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 1.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan330-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.9009996,
+            "z": -1.0
+          },
+          "scene": "FloorPlan330",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 752,
+        "directedEdgesTraversable": 644,
+        "landingPointsChecked": 188,
+        "points_sha256": "07bde9d5f876b346cea91f4ec3720c7a1eb7c79763279f52d58c76166cecb6f4",
+        "reachableCells": 188,
+        "unstableLandings": 0
+      },
+      "scene_signature": "101258e07cc43151b96f90ac2b3d890bbd0005c4731af58e23cd444193308f84"
+    },
+    "FloorPlan4": {
+      "archive_sha256": "6e0ae48bb1dce8f5611f7c720bf52157cfe6669829fd8e62d015d4b2b0feb72f",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan4-g00",
+        "native_position": {
+          "x": -1.0,
+          "y": 0.900999844,
+          "z": 2.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.0,
+          "y": 0.05000023,
+          "z": 2.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan4-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.0,
+            "y": 0.900999844,
+            "z": 2.5
+          },
+          "scene": "FloorPlan4",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 456,
+        "directedEdgesTraversable": 396,
+        "landingPointsChecked": 114,
+        "points_sha256": "f618b9d1ee185ac761dc36c25f699cee0b7ed96f3ed33cf99492876d31151e7a",
+        "reachableCells": 114,
+        "unstableLandings": 0
+      },
+      "scene_signature": "ba2eb04343ce239fd1317b8b2a10e40b41a398dffa6b345965dc51610500cb72"
+    },
+    "FloorPlan401": {
+      "archive_sha256": "35d0d59bab5c007e4aa77d4773ae48a67d6fed47763f6e02f4d54492e2bde21e",
+      "episodes": [],
+      "goal_migration": null,
+      "goals": [
+        {
+          "category": "ShowerCurtain",
+          "goal_id": "FloorPlan401-g00",
+          "image_index": 0,
+          "object_id": "ShowerCurtain|-00.79|+02.22|-00.24",
+          "position": {
+            "x": -1.5,
+            "y": 0.9016167,
+            "z": 0.25
+          },
+          "scene": "FloorPlan401",
+          "yaw": 90
+        },
+        {
+          "category": "SideTable",
+          "goal_id": "FloorPlan401-g01",
+          "image_index": 1,
+          "object_id": "SideTable|-03.17|+00.00|+00.17",
+          "position": {
+            "x": -2.5,
+            "y": 0.9016167,
+            "z": 0.25
+          },
+          "scene": "FloorPlan401",
+          "yaw": 270
+        },
+        {
+          "category": "Sink",
+          "goal_id": "FloorPlan401-g02",
+          "image_index": 2,
+          "object_id": "Sink|-03.12|-00.01|+01.53",
+          "position": {
+            "x": -3.0,
+            "y": 0.9016167,
+            "z": 2.0
+          },
+          "scene": "FloorPlan401",
+          "yaw": 180
+        },
+        {
+          "category": "Toilet",
+          "goal_id": "FloorPlan401-g03",
+          "image_index": 3,
+          "object_id": "Toilet|+00.06|+00.00|+03.10",
+          "position": {
+            "x": -0.75,
+            "y": 0.9016167,
+            "z": 2.75
+          },
+          "scene": "FloorPlan401",
+          "yaw": 90
+        },
+        {
+          "category": "Towel",
+          "goal_id": "FloorPlan401-g04",
+          "image_index": 4,
+          "object_id": "Towel|-01.30|+01.06|-00.18",
+          "position": {
+            "x": -1.25,
+            "y": 0.9016167,
+            "z": 0.75
+          },
+          "scene": "FloorPlan401",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 548,
+        "directedEdgesTraversable": 486,
+        "landingPointsChecked": 137,
+        "points_sha256": "7da86505bbb31a0fca11e2e9be5fc62e4fcbc66ecbc257dfebd23af31a903dde",
+        "reachableCells": 137,
+        "unstableLandings": 0
+      },
+      "scene_signature": "2ee0e7c3a90884a8a96ce557f7dde02165417fbf640f23a045e1937d247cf051"
+    },
+    "FloorPlan402": {
+      "archive_sha256": "5d542702da99c6a54c2690e24f6ccd9dea99663df8963354a6d0c70bd76d5f68",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan402-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.9006706,
+          "z": 3.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.049671445,
+          "z": 3.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan402-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.9006706,
+            "z": 3.25
+          },
+          "scene": "FloorPlan402",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 392,
+        "directedEdgesTraversable": 328,
+        "landingPointsChecked": 98,
+        "points_sha256": "a1d6536f5c89db8f5367ea523667eb038b7d551d79986012eeec2267c8e48b60",
+        "reachableCells": 98,
+        "unstableLandings": 0
+      },
+      "scene_signature": "c81a80f02d272006c650de0629ad0cd6fb36327fc7ead88e941b46ade9a9a3ec"
+    },
+    "FloorPlan403": {
+      "archive_sha256": "ae9d5da3456920987e9d52ec64dc1022997d62037c6f61bdfe971feab367c8f6",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan403-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.9093824,
+          "z": 1.5
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.05838262,
+          "z": 1.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan403-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.9093824,
+            "z": 1.5
+          },
+          "scene": "FloorPlan403",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 356,
+        "directedEdgesTraversable": 306,
+        "landingPointsChecked": 89,
+        "points_sha256": "92b5050bf33b513d38045264d6dc08fcaee81387bcb6743f90bc361ebd5750c7",
+        "reachableCells": 89,
+        "unstableLandings": 0
+      },
+      "scene_signature": "085cf9ba655250af528850603ca1a1f2794ca8a8cd81eb40bedad8974848ee42"
+    },
+    "FloorPlan404": {
+      "archive_sha256": "494b3167cfcfce66d490bc53e75138f3997da3f5b5a66cb9c9cc17e2f1776ea7",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan404-g00",
+        "native_position": {
+          "x": -2.5,
+          "y": 0.9031616,
+          "z": 0.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -2.5,
+          "y": 0.05216195,
+          "z": 0.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan404-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.5,
+            "y": 0.9031616,
+            "z": 0.25
+          },
+          "scene": "FloorPlan404",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 280,
+        "directedEdgesTraversable": 240,
+        "landingPointsChecked": 70,
+        "points_sha256": "7c59a4043f7a0ee39322747058a9b7591fc6605f09fe13f057784323832a0d3c",
+        "reachableCells": 70,
+        "unstableLandings": 0
+      },
+      "scene_signature": "194280cf815ca8afa51265867ade9946063876c15b7fb3274148464fc900313f"
+    },
+    "FloorPlan405": {
+      "archive_sha256": "2331cbe8d59b928dd4dd4e61fdcb94b831370ba847fa8403ec29363ed07c8bb8",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan405-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.9048515,
+          "z": 0.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0538522936,
+          "z": 0.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan405-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.9048515,
+            "z": 0.5
+          },
+          "scene": "FloorPlan405",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 160,
+        "directedEdgesTraversable": 130,
+        "landingPointsChecked": 42,
+        "points_sha256": "3021e048a34e47eeab846c71afc2e6d9ade4391e30220fd708be61cf4e793663",
+        "reachableCells": 40,
+        "unstableLandings": 2
+      },
+      "scene_signature": "c8a79f5936bf805d3b6cbc1c647c4e2770eedfaa943e4823ff7e8e1cde5ee5ab"
+    },
+    "FloorPlan406": {
+      "archive_sha256": "99a074d85931de59c7adf80e881b71da688f6a68001584f63eb982972ee11c33",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan406-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.9034267,
+          "z": 3.75
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.0524272956,
+          "z": 3.75
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan406-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.9034267,
+            "z": 3.75
+          },
+          "scene": "FloorPlan406",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 476,
+        "directedEdgesTraversable": 430,
+        "landingPointsChecked": 119,
+        "points_sha256": "1dcdf791acc6fd5550f6c2b0c0f03b33a7c91bcb8f7698a4855f0e6f6ab3f87c",
+        "reachableCells": 119,
+        "unstableLandings": 0
+      },
+      "scene_signature": "d37a7c639da7c89a097e88945a38b527f3a4b0e6716c9bea4523d4c8a21cae0a"
+    },
+    "FloorPlan407": {
+      "archive_sha256": "bcddc06cfa106706911328d20bcbeceb9355f88922340dcc84fada06d65a90b6",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan407-g00",
+        "native_position": {
+          "x": -0.75,
+          "y": 0.900456,
+          "z": 0.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -0.75,
+          "y": 0.04945605,
+          "z": 0.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan407-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.75,
+            "y": 0.900456,
+            "z": 0.25
+          },
+          "scene": "FloorPlan407",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 188,
+        "directedEdgesTraversable": 156,
+        "landingPointsChecked": 47,
+        "points_sha256": "dac50078f2c281c85d847598a6e792dea536555c573eed264ca09a57a2012113",
+        "reachableCells": 47,
+        "unstableLandings": 0
+      },
+      "scene_signature": "75ae2530c3b9b4d6ce3487502c12b0aa51128ab27abcf1e1db0d4467ce721bed"
+    },
+    "FloorPlan408": {
+      "archive_sha256": "55d5123b948ff6fb9bfc14dbfb483600e99b793201bedc01bc61a58f50762098",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan408-g00",
+        "native_position": {
+          "x": -1.0,
+          "y": 0.902047753,
+          "z": -0.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.0,
+          "y": 0.05104797,
+          "z": -0.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan408-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.0,
+            "y": 0.902047753,
+            "z": -0.75
+          },
+          "scene": "FloorPlan408",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 232,
+        "directedEdgesTraversable": 190,
+        "landingPointsChecked": 58,
+        "points_sha256": "19a0004fefe287fc9dc50ec9638a6f2333299185f3142dc3da3603e6ff15abbb",
+        "reachableCells": 58,
+        "unstableLandings": 0
+      },
+      "scene_signature": "fab997704aeafe3722304433f289f5908c6e29a0e4035d42b10ddb10f4a28562"
+    },
+    "FloorPlan409": {
+      "archive_sha256": "cb638e798de87d8170f13aa477ef617a13d68a3d2f97b5ac6236e2ffe76391b6",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan409-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.901165545,
+          "z": 2.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05016609,
+          "z": 2.5
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan409-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.901165545,
+            "z": 2.5
+          },
+          "scene": "FloorPlan409",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 264,
+        "directedEdgesTraversable": 230,
+        "landingPointsChecked": 66,
+        "points_sha256": "79556942625ec17345e2b7d6a77473cbf78841d69471af66c97f8a66ed8b4df3",
+        "reachableCells": 66,
+        "unstableLandings": 0
+      },
+      "scene_signature": "1a1383d50b5eeea299dce526e077d1e0bc1dfe7470bb7454a3294549e975e192"
+    },
+    "FloorPlan410": {
+      "archive_sha256": "c93d58206c684119272041e66122e13b9f0c70b27891d6bea5d24c4a27f84c8f",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan410-g00",
+        "native_position": {
+          "x": -2.25,
+          "y": 0.900395,
+          "z": 2.5
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -2.25,
+          "y": 0.0493951924,
+          "z": 2.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.25
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan410-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.900395,
+            "z": 2.5
+          },
+          "scene": "FloorPlan410",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 428,
+        "directedEdgesTraversable": 380,
+        "landingPointsChecked": 107,
+        "points_sha256": "41535c70671a89a40a629c782366f650b8f4681f0e2c6786351719dbf9d487ed",
+        "reachableCells": 107,
+        "unstableLandings": 0
+      },
+      "scene_signature": "91f35dc826fea1b0682248f9979f41789a3b003ad95311458ce7b8b898ec9929"
+    },
+    "FloorPlan411": {
+      "archive_sha256": "9e477a18a7fff2a21ccf281e9b2ac95d912df0b2b02812ba48e158c06782b147",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan411-g00",
+        "native_position": {
+          "x": -1.5,
+          "y": 0.9023252,
+          "z": 1.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.0513255633,
+          "z": 1.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan411-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.5,
+            "y": 0.9023252,
+            "z": 1.5
+          },
+          "scene": "FloorPlan411",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 364,
+        "directedEdgesTraversable": 314,
+        "landingPointsChecked": 91,
+        "points_sha256": "9e1e359a50476a056286de08cfb030ff7f2990f8fb92464f940cd455b360e037",
+        "reachableCells": 91,
+        "unstableLandings": 0
+      },
+      "scene_signature": "79f24a4148a71cb1de3a00694ae9a142265d160f8d599af585393121b77b937c"
+    },
+    "FloorPlan412": {
+      "archive_sha256": "b8bfe0ff1a6cce5dd4e2a8e3dba614e6d7a9df51d0589e4257f4f2800cb072c7",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan412-g00",
+        "native_position": {
+          "x": -2.5,
+          "y": 0.8999249,
+          "z": 0.0
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -2.5,
+          "y": 0.04892542,
+          "z": 0.0
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan412-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.5,
+            "y": 0.8999249,
+            "z": 0.0
+          },
+          "scene": "FloorPlan412",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 312,
+        "directedEdgesTraversable": 256,
+        "landingPointsChecked": 78,
+        "points_sha256": "c64488227443f89193ed4964949db4c33dca8dc9d69cad0cdb82e9be37868151",
+        "reachableCells": 78,
+        "unstableLandings": 0
+      },
+      "scene_signature": "69298bd2dd87c46cbe84e54d165a570257c2c62e7a956c251945628990d768de"
+    },
+    "FloorPlan413": {
+      "archive_sha256": "e8aa425e731eaeeec2aa5e08bcee6992845f6a5be8822fb043c813bccd50d63b",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan413-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.900691569,
+          "z": 3.0
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.0496917255,
+          "z": 3.0
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan413-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.900691569,
+            "z": 3.0
+          },
+          "scene": "FloorPlan413",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 372,
+        "directedEdgesTraversable": 320,
+        "landingPointsChecked": 93,
+        "points_sha256": "90d1c76613fc5cc1d23117a17d2070d4a3a6ef74e0ef5b708b5b73cd6d958891",
+        "reachableCells": 93,
+        "unstableLandings": 0
+      },
+      "scene_signature": "70ec038c7249acb296264953747e3d9abb34bfa420352c40340a8ebe2dce34cf"
+    },
+    "FloorPlan414": {
+      "archive_sha256": "b418c5f3542ee617a4360c8bd67cbaab505c829370553260afb9f5a6e0885213",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan414-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.902752459,
+          "z": 0.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0517530926,
+          "z": 0.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan414-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.902752459,
+            "z": 0.5
+          },
+          "scene": "FloorPlan414",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 268,
+        "directedEdgesTraversable": 220,
+        "landingPointsChecked": 67,
+        "points_sha256": "d936984fc75b874200b71dec499582faf752e0f61c6de6d78783a7c15a5d59a7",
+        "reachableCells": 67,
+        "unstableLandings": 0
+      },
+      "scene_signature": "395c58bf014340f68d656ff353769d41d19d4efdf6c8c88e1b7ae0afad3c1b97"
+    },
+    "FloorPlan415": {
+      "archive_sha256": "06f82fb5047637ccc0b6ef21c2f6fa09de85a3f05f5cc23b94502570bafbae9b",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan415-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.900724053,
+          "z": -2.0
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0497243442,
+          "z": -2.0
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan415-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.900724053,
+            "z": -2.0
+          },
+          "scene": "FloorPlan415",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 320,
+        "directedEdgesTraversable": 274,
+        "landingPointsChecked": 80,
+        "points_sha256": "02a5d7431891ae536c340c0fdac3e2ce655045b1684512ae56d5dda1f16a4890",
+        "reachableCells": 80,
+        "unstableLandings": 0
+      },
+      "scene_signature": "443f0c257d3f4c8e2c463239a30ae5e90204deb7a7bf9f7847719e9c22f9d10f"
+    },
+    "FloorPlan416": {
+      "archive_sha256": "d642c51e96654f7b4050483b6d0e46082ea6b893b3c75e3efb3157abdcef78b2",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan416-g00",
+        "native_position": {
+          "x": 0.25,
+          "y": 0.90193516,
+          "z": 2.0
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 0.25,
+          "y": 0.0509356745,
+          "z": 2.0
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan416-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.25,
+            "y": 0.90193516,
+            "z": 2.0
+          },
+          "scene": "FloorPlan416",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 420,
+        "directedEdgesTraversable": 366,
+        "landingPointsChecked": 105,
+        "points_sha256": "b74b2b07a170227846bcf677c6fc0eea852ca1f02d2d85c75c757b7dade13bcb",
+        "reachableCells": 105,
+        "unstableLandings": 0
+      },
+      "scene_signature": "b6cad25bdc7f64555463472f3d10608f897c374f47f5ce9577a510a9ba51a1c4"
+    },
+    "FloorPlan417": {
+      "archive_sha256": "9686f0192aca6c60fa3340208fb740cbf1cde37d358a08d5399aa2e3b24be962",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan417-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.901668131,
+          "z": -0.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.05066899,
+          "z": -0.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan417-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.901668131,
+            "z": -0.5
+          },
+          "scene": "FloorPlan417",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 352,
+        "directedEdgesTraversable": 310,
+        "landingPointsChecked": 88,
+        "points_sha256": "5e9e02a50e53f839d84fcfc3244e9c45dc899496f5d4eed3da973ee4cddf3bd2",
+        "reachableCells": 88,
+        "unstableLandings": 0
+      },
+      "scene_signature": "d17d21128f95bde8f3b8b74d06edda20c33d348fcb486f3cea6c7f61edec3c00"
+    },
+    "FloorPlan418": {
+      "archive_sha256": "12da933f44a80fb49eb4806a5f0d5ea569f657bba5ff6a1d2515215993aa7cc5",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan418-g00",
+        "native_position": {
+          "x": -1.5,
+          "y": 0.9016424,
+          "z": -0.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.05064315,
+          "z": -0.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan418-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.5,
+            "y": 0.9016424,
+            "z": -0.5
+          },
+          "scene": "FloorPlan418",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 324,
+        "directedEdgesTraversable": 270,
+        "landingPointsChecked": 81,
+        "points_sha256": "4a7f9168f4af05af1d8222e7f543dde7bfe5b12aa4e5dbc2f8a40803e68e7173",
+        "reachableCells": 81,
+        "unstableLandings": 0
+      },
+      "scene_signature": "079fa864650ae8250db43ef64795377b4480abb773c6717174216307fec04e12"
+    },
+    "FloorPlan419": {
+      "archive_sha256": "0567571438d9ca461ca5fc7eed9742249f5b2b30c186d0d5c7815f2e95a7e445",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan419-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.902556,
+          "z": -0.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05155613,
+          "z": -0.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan419-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.902556,
+            "z": -0.5
+          },
+          "scene": "FloorPlan419",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 184,
+        "directedEdgesTraversable": 150,
+        "landingPointsChecked": 47,
+        "points_sha256": "81dc2c940374218b1ae632f14d67225bd8fc6338634c8989ebffcf91b67b389c",
+        "reachableCells": 46,
+        "unstableLandings": 1
+      },
+      "scene_signature": "3846c883d3468323ec61acd76198992e345e0ebb01e7bdff8a21ed1a2f682f0b"
+    },
+    "FloorPlan420": {
+      "archive_sha256": "aa9713a399b41476a453aee30260f9764fba4d0bdd15fd03c785ed8e9594d0b7",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan420-g00",
+        "native_position": {
+          "x": -1.0,
+          "y": 0.901492655,
+          "z": -1.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.0,
+          "y": 0.0504935123,
+          "z": -1.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan420-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.0,
+            "y": 0.901492655,
+            "z": -1.0
+          },
+          "scene": "FloorPlan420",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 140,
+        "directedEdgesTraversable": 112,
+        "landingPointsChecked": 35,
+        "points_sha256": "eac2810e13df10a3386ebc1b3706c2d9bc9746ab0a40a11b018da5a990965856",
+        "reachableCells": 35,
+        "unstableLandings": 0
+      },
+      "scene_signature": "c978a41c52d1dbb0800bb3b32bfe03271b1e6192841104e700d3412b3cee602f"
+    },
+    "FloorPlan421": {
+      "archive_sha256": "4ce8c500b21569252132e5844cbfd519ebdaecc22ad9cadf61f7bd146ef6a64e",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan421-g00-s00",
+          "goal_id": "FloorPlan421-g00",
+          "seed": 2705940343
+        },
+        {
+          "episode_id": "FloorPlan421-g00-s01",
+          "goal_id": "FloorPlan421-g00",
+          "seed": 3352929419
+        },
+        {
+          "episode_id": "FloorPlan421-g00-s02",
+          "goal_id": "FloorPlan421-g00",
+          "seed": 991779308
+        },
+        {
+          "episode_id": "FloorPlan421-g00-s03",
+          "goal_id": "FloorPlan421-g00",
+          "seed": 3196588211
+        },
+        {
+          "episode_id": "FloorPlan421-g00-s04",
+          "goal_id": "FloorPlan421-g00",
+          "seed": 967729729
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan421-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.900826037,
+          "z": 2.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.04982682,
+          "z": 2.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan421-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.900826037,
+            "z": 2.75
+          },
+          "scene": "FloorPlan421",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 204,
+        "directedEdgesTraversable": 172,
+        "landingPointsChecked": 51,
+        "points_sha256": "5fa6af421724434cfcdc622789b4dc4c96a205728d124096cfd042e92ad227c6",
+        "reachableCells": 51,
+        "unstableLandings": 0
+      },
+      "scene_signature": "442c460d7e4782096633248c79de97d62230ef2440f505636ab09f72cdaceb05"
+    },
+    "FloorPlan422": {
+      "archive_sha256": "f0c13cc48eb19d127d5ab70e1f4be3d020b9cce2abe20bccba1206799a10c5e0",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan422-g00-s00",
+          "goal_id": "FloorPlan422-g00",
+          "seed": 1817112669
+        },
+        {
+          "episode_id": "FloorPlan422-g00-s01",
+          "goal_id": "FloorPlan422-g00",
+          "seed": 2625769755
+        },
+        {
+          "episode_id": "FloorPlan422-g00-s02",
+          "goal_id": "FloorPlan422-g00",
+          "seed": 2879409431
+        },
+        {
+          "episode_id": "FloorPlan422-g00-s03",
+          "goal_id": "FloorPlan422-g00",
+          "seed": 3695483403
+        },
+        {
+          "episode_id": "FloorPlan422-g00-s04",
+          "goal_id": "FloorPlan422-g00",
+          "seed": 3403362326
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan422-g00",
+        "native_position": {
+          "x": -2.75,
+          "y": 0.9008356,
+          "z": 1.0
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -2.75,
+          "y": 0.04983567,
+          "z": 1.0
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan422-g00",
+          "image_index": 0,
+          "position": {
+            "x": -2.75,
+            "y": 0.9008356,
+            "z": 1.0
+          },
+          "scene": "FloorPlan422",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 260,
+        "directedEdgesTraversable": 214,
+        "landingPointsChecked": 66,
+        "points_sha256": "f0175e9eabbab12c2d830fc3291b2b55a6af914c4a9d170712d8d19cb45c8f41",
+        "reachableCells": 65,
+        "unstableLandings": 1
+      },
+      "scene_signature": "5df09414632ce0440fa1cfb8e51bd20b50915acfcf6c05428348221b734da08f"
+    },
+    "FloorPlan423": {
+      "archive_sha256": "1a1c637dc7b5e7bb5a1b9afbffe13e4aa732517f061fd85df3b6982d352edbb9",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan423-g00-s00",
+          "goal_id": "FloorPlan423-g00",
+          "seed": 1040866924
+        },
+        {
+          "episode_id": "FloorPlan423-g00-s01",
+          "goal_id": "FloorPlan423-g00",
+          "seed": 3995139267
+        },
+        {
+          "episode_id": "FloorPlan423-g00-s02",
+          "goal_id": "FloorPlan423-g00",
+          "seed": 626472149
+        },
+        {
+          "episode_id": "FloorPlan423-g00-s03",
+          "goal_id": "FloorPlan423-g00",
+          "seed": 2706551528
+        },
+        {
+          "episode_id": "FloorPlan423-g00-s04",
+          "goal_id": "FloorPlan423-g00",
+          "seed": 3483466959
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan423-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.9019857,
+          "z": 2.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0509859063,
+          "z": 2.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan423-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.9019857,
+            "z": 2.25
+          },
+          "scene": "FloorPlan423",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 328,
+        "directedEdgesTraversable": 286,
+        "landingPointsChecked": 82,
+        "points_sha256": "a9e991e3d8c0d95627d43d48f8ded621663a2b3994b57580198dab7bacbfa9f6",
+        "reachableCells": 82,
+        "unstableLandings": 0
+      },
+      "scene_signature": "a5e8b9d4e4e752e47ddf321da5f7aff1e04a93cf92b65ab739a9e4c029922ce6"
+    },
+    "FloorPlan424": {
+      "archive_sha256": "407d9a6c190f2ddf6065fb177cf65cf48acc6a1d1b6853013e55b545cab8067a",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan424-g00-s00",
+          "goal_id": "FloorPlan424-g00",
+          "seed": 421124102
+        },
+        {
+          "episode_id": "FloorPlan424-g00-s01",
+          "goal_id": "FloorPlan424-g00",
+          "seed": 3955604741
+        },
+        {
+          "episode_id": "FloorPlan424-g00-s02",
+          "goal_id": "FloorPlan424-g00",
+          "seed": 1494518655
+        },
+        {
+          "episode_id": "FloorPlan424-g00-s03",
+          "goal_id": "FloorPlan424-g00",
+          "seed": 1085812035
+        },
+        {
+          "episode_id": "FloorPlan424-g00-s04",
+          "goal_id": "FloorPlan424-g00",
+          "seed": 299198660
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan424-g00",
+        "native_position": {
+          "x": -1.5,
+          "y": 0.901031137,
+          "z": 2.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.5,
+          "y": 0.0500311144,
+          "z": 2.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan424-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.5,
+            "y": 0.901031137,
+            "z": 2.5
+          },
+          "scene": "FloorPlan424",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 212,
+        "directedEdgesTraversable": 180,
+        "landingPointsChecked": 53,
+        "points_sha256": "62e243b45dc85051b92cdc3bec6f61a7f232f2201c4b98250ffa40ef3227e108",
+        "reachableCells": 53,
+        "unstableLandings": 0
+      },
+      "scene_signature": "5d58356c3f1cf054b779eb2d9d25fa9bfbe39ce71f3a731ac29a0bc11a282d7f"
+    },
+    "FloorPlan425": {
+      "archive_sha256": "4d0cc937af6994afba02e8d97adbe1cdd900b699eccb9aed8685cea81b6e1a13",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan425-g00-s00",
+          "goal_id": "FloorPlan425-g00",
+          "seed": 791646944
+        },
+        {
+          "episode_id": "FloorPlan425-g00-s01",
+          "goal_id": "FloorPlan425-g00",
+          "seed": 4008585683
+        },
+        {
+          "episode_id": "FloorPlan425-g00-s02",
+          "goal_id": "FloorPlan425-g00",
+          "seed": 1209469562
+        },
+        {
+          "episode_id": "FloorPlan425-g00-s03",
+          "goal_id": "FloorPlan425-g00",
+          "seed": 1675503678
+        },
+        {
+          "episode_id": "FloorPlan425-g00-s04",
+          "goal_id": "FloorPlan425-g00",
+          "seed": 1354725930
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan425-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.9019676,
+          "z": 2.75
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.05096795,
+          "z": 2.75
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan425-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.9019676,
+            "z": 2.75
+          },
+          "scene": "FloorPlan425",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 160,
+        "directedEdgesTraversable": 124,
+        "landingPointsChecked": 40,
+        "points_sha256": "aa394897586f63c670658b724d01747c9f8fae1f63541cb4fdefc94137c14c23",
+        "reachableCells": 40,
+        "unstableLandings": 0
+      },
+      "scene_signature": "474cab7f3cee80ec80ace4f57582c0f44d2f7a5d94a3feac44517c0127b9bdf3"
+    },
+    "FloorPlan426": {
+      "archive_sha256": "e1d14cd55fc7d0fb09e3ea5943d1c8eaa56857daad450bfb038179ed2fdbde2e",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan426-g00-s00",
+          "goal_id": "FloorPlan426-g00",
+          "seed": 2038506340
+        },
+        {
+          "episode_id": "FloorPlan426-g00-s01",
+          "goal_id": "FloorPlan426-g00",
+          "seed": 2589625834
+        },
+        {
+          "episode_id": "FloorPlan426-g00-s02",
+          "goal_id": "FloorPlan426-g00",
+          "seed": 3961826704
+        },
+        {
+          "episode_id": "FloorPlan426-g00-s03",
+          "goal_id": "FloorPlan426-g00",
+          "seed": 3818867906
+        },
+        {
+          "episode_id": "FloorPlan426-g00-s04",
+          "goal_id": "FloorPlan426-g00",
+          "seed": 2276393801
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan426-g00",
+        "native_position": {
+          "x": -1.25,
+          "y": 0.901863635,
+          "z": 1.0
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": -1.25,
+          "y": 0.05086379,
+          "z": 1.0
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan426-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.25,
+            "y": 0.901863635,
+            "z": 1.0
+          },
+          "scene": "FloorPlan426",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 292,
+        "directedEdgesTraversable": 244,
+        "landingPointsChecked": 73,
+        "points_sha256": "51f7341548d6c53ac256a181be15ccb9e7ec7312246c5948b419d077ba851d86",
+        "reachableCells": 73,
+        "unstableLandings": 0
+      },
+      "scene_signature": "467c5c1be371ce48c3300d1e95dd1d47fa9dcab83c4a0f41f33916539fb5f1a5"
+    },
+    "FloorPlan427": {
+      "archive_sha256": "4b9685e09ba7942c79694aec6168b2ec99ec48ae23e65bff63e04598813c0320",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan427-g00-s00",
+          "goal_id": "FloorPlan427-g00",
+          "seed": 4059586959
+        },
+        {
+          "episode_id": "FloorPlan427-g00-s01",
+          "goal_id": "FloorPlan427-g00",
+          "seed": 3241836349
+        },
+        {
+          "episode_id": "FloorPlan427-g00-s02",
+          "goal_id": "FloorPlan427-g00",
+          "seed": 777096011
+        },
+        {
+          "episode_id": "FloorPlan427-g00-s03",
+          "goal_id": "FloorPlan427-g00",
+          "seed": 2405635624
+        },
+        {
+          "episode_id": "FloorPlan427-g00-s04",
+          "goal_id": "FloorPlan427-g00",
+          "seed": 2061821378
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan427-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.902042031,
+          "z": 0.25
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.0510419942,
+          "z": 0.25
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan427-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.902042031,
+            "z": 0.25
+          },
+          "scene": "FloorPlan427",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 288,
+        "directedEdgesTraversable": 248,
+        "landingPointsChecked": 72,
+        "points_sha256": "6591845bb7c91f0bd7a2821d5d9dc4539572dede560527d31bb08e496e67f543",
+        "reachableCells": 72,
+        "unstableLandings": 0
+      },
+      "scene_signature": "ccafea7e4d535bceccd103b24fc76a96ac3c939c1e625c777e54abe35f464bda"
+    },
+    "FloorPlan428": {
+      "archive_sha256": "8709e05fbe86680045e05eb9ea2324da72cce833f5a1990ec947a56815195db2",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan428-g00-s00",
+          "goal_id": "FloorPlan428-g00",
+          "seed": 2534473713
+        },
+        {
+          "episode_id": "FloorPlan428-g00-s01",
+          "goal_id": "FloorPlan428-g00",
+          "seed": 3607981139
+        },
+        {
+          "episode_id": "FloorPlan428-g00-s02",
+          "goal_id": "FloorPlan428-g00",
+          "seed": 3959741990
+        },
+        {
+          "episode_id": "FloorPlan428-g00-s03",
+          "goal_id": "FloorPlan428-g00",
+          "seed": 1988115093
+        },
+        {
+          "episode_id": "FloorPlan428-g00-s04",
+          "goal_id": "FloorPlan428-g00",
+          "seed": 1329849490
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan428-g00",
+        "native_position": {
+          "x": -1.0,
+          "y": 0.901492655,
+          "z": 3.5
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.0,
+          "y": 0.05049317,
+          "z": 3.5
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan428-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.0,
+            "y": 0.901492655,
+            "z": 3.5
+          },
+          "scene": "FloorPlan428",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 316,
+        "directedEdgesTraversable": 272,
+        "landingPointsChecked": 79,
+        "points_sha256": "43f8fa6410d7bde26a2062b8db99a3dd7bacf38b08cb5906d0c7debb24e5739b",
+        "reachableCells": 79,
+        "unstableLandings": 0
+      },
+      "scene_signature": "281b7d726b12c6b36fbedf8dcfd862a7ba813903543555b6ea50dc17fa66636b"
+    },
+    "FloorPlan429": {
+      "archive_sha256": "13680c8f99bd5ac5f051092c6a9b4aed47ce890581873ae1a75c39deea9e731d",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan429-g00-s00",
+          "goal_id": "FloorPlan429-g00",
+          "seed": 4247485140
+        },
+        {
+          "episode_id": "FloorPlan429-g00-s01",
+          "goal_id": "FloorPlan429-g00",
+          "seed": 1252007540
+        },
+        {
+          "episode_id": "FloorPlan429-g00-s02",
+          "goal_id": "FloorPlan429-g00",
+          "seed": 141589177
+        },
+        {
+          "episode_id": "FloorPlan429-g00-s03",
+          "goal_id": "FloorPlan429-g00",
+          "seed": 2547426397
+        },
+        {
+          "episode_id": "FloorPlan429-g00-s04",
+          "goal_id": "FloorPlan429-g00",
+          "seed": 952669899
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan429-g00",
+        "native_position": {
+          "x": -0.5,
+          "y": 0.9004198,
+          "z": -1.75
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -0.5,
+          "y": 0.04941972,
+          "z": -1.75
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan429-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.5,
+            "y": 0.9004198,
+            "z": -1.75
+          },
+          "scene": "FloorPlan429",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 356,
+        "directedEdgesTraversable": 302,
+        "landingPointsChecked": 89,
+        "points_sha256": "8f99f93a42e25a2861e3c34ead60f683f3148276f524db10e6013d8270064327",
+        "reachableCells": 89,
+        "unstableLandings": 0
+      },
+      "scene_signature": "0d6c1ab6678864c83e7174767cbda3334144b529c56ebfdec3f4f49924bb83f6"
+    },
+    "FloorPlan430": {
+      "archive_sha256": "9bc86cf8691a2f3d35f58feb37a751e5374dca3ee799584ded9959c98c605e7f",
+      "episodes": [
+        {
+          "episode_id": "FloorPlan430-g00-s00",
+          "goal_id": "FloorPlan430-g00",
+          "seed": 2114703194
+        },
+        {
+          "episode_id": "FloorPlan430-g00-s01",
+          "goal_id": "FloorPlan430-g00",
+          "seed": 3931028995
+        },
+        {
+          "episode_id": "FloorPlan430-g00-s02",
+          "goal_id": "FloorPlan430-g00",
+          "seed": 3717319564
+        },
+        {
+          "episode_id": "FloorPlan430-g00-s03",
+          "goal_id": "FloorPlan430-g00",
+          "seed": 905529572
+        },
+        {
+          "episode_id": "FloorPlan430-g00-s04",
+          "goal_id": "FloorPlan430-g00",
+          "seed": 1503207871
+        }
+      ],
+      "goal_migration": {
+        "goal_id": "FloorPlan430-g00",
+        "native_position": {
+          "x": -0.25,
+          "y": 0.913039744,
+          "z": -1.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -0.25,
+          "y": 0.06203981,
+          "z": -1.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan430-g00",
+          "image_index": 0,
+          "position": {
+            "x": -0.25,
+            "y": 0.913039744,
+            "z": -1.0
+          },
+          "scene": "FloorPlan430",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 524,
+        "directedEdgesTraversable": 464,
+        "landingPointsChecked": 131,
+        "points_sha256": "4ddaaccebe275ddc7cfe499946e908e159dbafd980a11d86fde3b9eef0aadc28",
+        "reachableCells": 131,
+        "unstableLandings": 0
+      },
+      "scene_signature": "8e4eb8b5678966427625608094a3f6f916614ef9712a81a17b4735abc2461f54"
+    },
+    "FloorPlan5": {
+      "archive_sha256": "81a98485502a30a0d3fb179cd4cf8992a1b8fca728f8d45902be21d43ab61a99",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan5-g00",
+        "native_position": {
+          "x": 1.0,
+          "y": 0.9009996,
+          "z": -1.25
+        },
+        "native_yaw": 90,
+        "old_position": {
+          "x": 1.0,
+          "y": 0.05,
+          "z": -1.25
+        },
+        "old_yaw": 90,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan5-g00",
+          "image_index": 0,
+          "position": {
+            "x": 1.0,
+            "y": 0.9009996,
+            "z": -1.25
+          },
+          "scene": "FloorPlan5",
+          "yaw": 90
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 544,
+        "directedEdgesTraversable": 468,
+        "landingPointsChecked": 136,
+        "points_sha256": "2c381127fc47271757236c7b6af8104b5efe2e351ff8d6bbbfd8e74522a484eb",
+        "reachableCells": 136,
+        "unstableLandings": 0
+      },
+      "scene_signature": "727537a801f865935fab60adf8edb8529d0af4e79b78f367254c2cfb94f0331e"
+    },
+    "FloorPlan6": {
+      "archive_sha256": "1f7790ace828189b6a2db6a8555a20c4448a8ea2fe6281f03626f88dccb6c593",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan6-g00",
+        "native_position": {
+          "x": 0.75,
+          "y": 0.9009996,
+          "z": -0.5
+        },
+        "native_yaw": 270,
+        "old_position": {
+          "x": 0.75,
+          "y": 0.05,
+          "z": -0.5
+        },
+        "old_yaw": 270,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan6-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.75,
+            "y": 0.9009996,
+            "z": -0.5
+          },
+          "scene": "FloorPlan6",
+          "yaw": 270
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 708,
+        "directedEdgesTraversable": 606,
+        "landingPointsChecked": 177,
+        "points_sha256": "1309f4ca4f0d813d6148fac1bf30a6e124ab6b2978c4c8c63887fcb9c0e4b376",
+        "reachableCells": 177,
+        "unstableLandings": 0
+      },
+      "scene_signature": "e54de995b084def0c7bfb10fe361a456e8618e848222e57fa5e33d9c4b6b3bd4"
+    },
+    "FloorPlan7": {
+      "archive_sha256": "7a7f21f25e211cd56356d2f19ae612d743a0c62b5b955e27f28890ffe5ec7bc9",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan7-g00",
+        "native_position": {
+          "x": 0.0,
+          "y": 0.9009996,
+          "z": -0.75
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 0.0,
+          "y": 0.05,
+          "z": -0.75
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan7-g00",
+          "image_index": 0,
+          "position": {
+            "x": 0.0,
+            "y": 0.9009996,
+            "z": -0.75
+          },
+          "scene": "FloorPlan7",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 1376,
+        "directedEdgesTraversable": 1246,
+        "landingPointsChecked": 344,
+        "points_sha256": "fded5d64fc934cf00685b2af0e8c8280f730115a0206f17c96553df4822618de",
+        "reachableCells": 344,
+        "unstableLandings": 0
+      },
+      "scene_signature": "033fe4fc359cb22035ebe31e7dfcad2395d01d081a0e9da78fd55f92d211fe2a"
+    },
+    "FloorPlan8": {
+      "archive_sha256": "6776c082ba9d997de6550959f4274fb716d5812466cb3fae5d586eff78d7427e",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan8-g00",
+        "native_position": {
+          "x": -1.75,
+          "y": 0.9009996,
+          "z": 2.0
+        },
+        "native_yaw": 0,
+        "old_position": {
+          "x": -1.75,
+          "y": 0.05,
+          "z": 2.0
+        },
+        "old_yaw": 0,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan8-g00",
+          "image_index": 0,
+          "position": {
+            "x": -1.75,
+            "y": 0.9009996,
+            "z": 2.0
+          },
+          "scene": "FloorPlan8",
+          "yaw": 0
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 916,
+        "directedEdgesTraversable": 830,
+        "landingPointsChecked": 229,
+        "points_sha256": "fabd896eddc8e6819b77e6fefad419abf7e96c89ccd7d39c16220a00dea9ecd5",
+        "reachableCells": 229,
+        "unstableLandings": 0
+      },
+      "scene_signature": "bb402307bdb635f33625f02280918f60b536397f6db32c78942a07d37401d5f1"
+    },
+    "FloorPlan9": {
+      "archive_sha256": "1db239a366e9ec7aced80e852850c5cae7035180e8b0f15acde1ede526232a80",
+      "episodes": [],
+      "goal_migration": {
+        "goal_id": "FloorPlan9-g00",
+        "native_position": {
+          "x": 2.0,
+          "y": 0.9009996,
+          "z": 0.25
+        },
+        "native_yaw": 180,
+        "old_position": {
+          "x": 2.0,
+          "y": 0.05,
+          "z": 0.25
+        },
+        "old_yaw": 180,
+        "xz_shift_m": 0.0
+      },
+      "goals": [
+        {
+          "goal_id": "FloorPlan9-g00",
+          "image_index": 0,
+          "position": {
+            "x": 2.0,
+            "y": 0.9009996,
+            "z": 0.25
+          },
+          "scene": "FloorPlan9",
+          "yaw": 180
+        }
+      ],
+      "grid": {
+        "directedEdgesChecked": 424,
+        "directedEdgesTraversable": 356,
+        "landingPointsChecked": 106,
+        "points_sha256": "8759eb00df1e743bf466092fbc04638df7d5484e6f7eb2417110f39a3f578749",
+        "reachableCells": 106,
+        "unstableLandings": 0
+      },
+      "scene_signature": "d2d06692f8448257f7102cc7d3c1a48c24b6b01ec35571decf1b3b5324e7bd0b"
+    }
+  },
+  "schema": 2,
+  "splits": {
+    "paper_train": [
+      "FloorPlan1",
+      "FloorPlan201",
+      "FloorPlan301",
+      "FloorPlan401"
+    ],
+    "test": [
+      "FloorPlan26",
+      "FloorPlan27",
+      "FloorPlan28",
+      "FloorPlan29",
+      "FloorPlan30",
+      "FloorPlan226",
+      "FloorPlan227",
+      "FloorPlan228",
+      "FloorPlan229",
+      "FloorPlan230",
+      "FloorPlan326",
+      "FloorPlan327",
+      "FloorPlan328",
+      "FloorPlan329",
+      "FloorPlan330",
+      "FloorPlan426",
+      "FloorPlan427",
+      "FloorPlan428",
+      "FloorPlan429",
+      "FloorPlan430"
+    ],
+    "train": [
+      "FloorPlan1",
+      "FloorPlan2",
+      "FloorPlan3",
+      "FloorPlan4",
+      "FloorPlan5",
+      "FloorPlan6",
+      "FloorPlan7",
+      "FloorPlan8",
+      "FloorPlan9",
+      "FloorPlan10",
+      "FloorPlan11",
+      "FloorPlan12",
+      "FloorPlan13",
+      "FloorPlan14",
+      "FloorPlan15",
+      "FloorPlan16",
+      "FloorPlan17",
+      "FloorPlan18",
+      "FloorPlan19",
+      "FloorPlan20",
+      "FloorPlan201",
+      "FloorPlan202",
+      "FloorPlan203",
+      "FloorPlan204",
+      "FloorPlan205",
+      "FloorPlan206",
+      "FloorPlan207",
+      "FloorPlan208",
+      "FloorPlan209",
+      "FloorPlan210",
+      "FloorPlan211",
+      "FloorPlan212",
+      "FloorPlan213",
+      "FloorPlan214",
+      "FloorPlan215",
+      "FloorPlan216",
+      "FloorPlan217",
+      "FloorPlan218",
+      "FloorPlan219",
+      "FloorPlan220",
+      "FloorPlan301",
+      "FloorPlan302",
+      "FloorPlan303",
+      "FloorPlan304",
+      "FloorPlan305",
+      "FloorPlan306",
+      "FloorPlan307",
+      "FloorPlan308",
+      "FloorPlan309",
+      "FloorPlan310",
+      "FloorPlan311",
+      "FloorPlan312",
+      "FloorPlan313",
+      "FloorPlan314",
+      "FloorPlan315",
+      "FloorPlan316",
+      "FloorPlan317",
+      "FloorPlan318",
+      "FloorPlan319",
+      "FloorPlan320",
+      "FloorPlan401",
+      "FloorPlan402",
+      "FloorPlan403",
+      "FloorPlan404",
+      "FloorPlan405",
+      "FloorPlan406",
+      "FloorPlan407",
+      "FloorPlan408",
+      "FloorPlan409",
+      "FloorPlan410",
+      "FloorPlan411",
+      "FloorPlan412",
+      "FloorPlan413",
+      "FloorPlan414",
+      "FloorPlan415",
+      "FloorPlan416",
+      "FloorPlan417",
+      "FloorPlan418",
+      "FloorPlan419",
+      "FloorPlan420"
+    ],
+    "validation": [
+      "FloorPlan21",
+      "FloorPlan22",
+      "FloorPlan23",
+      "FloorPlan24",
+      "FloorPlan25",
+      "FloorPlan221",
+      "FloorPlan222",
+      "FloorPlan223",
+      "FloorPlan224",
+      "FloorPlan225",
+      "FloorPlan321",
+      "FloorPlan322",
+      "FloorPlan323",
+      "FloorPlan324",
+      "FloorPlan325",
+      "FloorPlan421",
+      "FloorPlan422",
+      "FloorPlan423",
+      "FloorPlan424",
+      "FloorPlan425"
+    ]
+  }
+}

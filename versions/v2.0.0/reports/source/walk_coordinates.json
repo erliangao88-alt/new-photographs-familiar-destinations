@@ -1,0 +1,10 @@
+{
+  "scene": "FloorPlan401",
+  "source": "FloorPlan401.field.npz",
+  "origin_xz_m": [
+    -3.25,
+    0.75
+  ],
+  "cell_size_m": 0.025,
+  "field_sha256": "7900914daf3262045453684c4c5c18027720ed8186a223674f8c008edb6c27f6"
+}

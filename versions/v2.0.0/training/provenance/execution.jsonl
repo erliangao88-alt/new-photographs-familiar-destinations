@@ -1,0 +1,2 @@
+{"time": "2026-12-02T23:56:31", "pid": 8832, "resume_from": "latest.pt", "rooms_per_wave": 2, "native_players": 2, "waves": [["FloorPlan1", "FloorPlan201"], ["FloorPlan301", "FloorPlan401"]]}
+{"time": "2026-12-03T00:16:32", "pid": 13580, "resume_from": "latest.pt", "rooms_per_wave": 4, "resume_checkpoint_round": 12, "native_players": 4, "waves": [["FloorPlan1", "FloorPlan201", "FloorPlan301", "FloorPlan401"]]}

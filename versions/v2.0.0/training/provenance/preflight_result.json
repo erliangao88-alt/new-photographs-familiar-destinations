@@ -1,0 +1,46 @@
+{
+  "source_files": 73,
+  "checkpoint_round": 1959,
+  "model_sha256": "b138f2be9f5f8bc225033d301ccca20d3b7d5e1ade20bf73cf9405e069ed1974",
+  "trainable_architecture_parameters": 6822917,
+  "logits_shape": [
+    1,
+    5
+  ],
+  "configured_rooms": [
+    "FloorPlan1",
+    "FloorPlan201",
+    "FloorPlan301",
+    "FloorPlan401"
+  ],
+  "configured_goals": 20,
+  "cuda_available": true,
+  "verified_external_files": 234,
+  "room_anchors": {
+    "FloorPlan1": {
+      "positions": 170,
+      "goals": 5,
+      "rgb_mae": 6.64328231292517e-06,
+      "fraction_pixels_with_channel_delta_over_8": 0.0
+    },
+    "FloorPlan201": {
+      "positions": 263,
+      "goals": 5,
+      "rgb_mae": 0.0,
+      "fraction_pixels_with_channel_delta_over_8": 0.0
+    },
+    "FloorPlan301": {
+      "positions": 107,
+      "goals": 5,
+      "rgb_mae": 0.0002258715986394558,
+      "fraction_pixels_with_channel_delta_over_8": 0.0
+    },
+    "FloorPlan401": {
+      "positions": 137,
+      "goals": 5,
+      "rgb_mae": 0.0004450999149659864,
+      "fraction_pixels_with_channel_delta_over_8": 0.0
+    }
+  }
+}
+

@@ -1,0 +1,1415 @@
+{
+  "defaults": {
+    "vision": "C:\\Users\\Public\\Robotics\\VUSFA\\assets\\vision\\candidate_keras_v02_notop.h5",
+    "thor": "C:\\Users\\Public\\Robotics\\AI2THOR",
+    "window": "C:\\Users\\Public\\Robotics\\VUSFA\\experiments\\kitchen_multigoal\\window1218_assets"
+  },
+  "files": [
+    {
+      "root": "vision",
+      "path": ".",
+      "bytes": 94653016,
+      "sha256": "751baea102ae63f0990607883ff819cfe18276d5116605673c5ff7e42e34e945"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.rgb.npy",
+      "bytes": 614154368,
+      "sha256": "2a591de48ee8d1df3c4f01cc7fbd2d3c4f3a358b9558809d17f31a0b198d7516"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.poses.npy",
+      "bytes": 65408,
+      "sha256": "48e771cc69210b4315e462b17593067032d4ad09e7c933386a640a8741f654b7"
+    },
+    {
+      "root": "window",
+      "path": "cardinal/FloorPlan1.npz",
+      "bytes": 51511559,
+      "sha256": "b54f3b954f296886dc3ad0e7ed77d08da7f212c079df8d1ad438880dbd83bb7d"
+    },
+    {
+      "root": "window",
+      "path": "anchors/distance_manifest.json",
+      "bytes": 586,
+      "sha256": "3b6e88aa7f013289b024bdcba7ead47401e4a7a8fcd5c9633217ace18270f4e3"
+    },
+    {
+      "root": "window",
+      "path": "anchors/distance_audit.json",
+      "bytes": 3087,
+      "sha256": "3ee0f07d65ec0c31b5188917336c352365b0f61577e8be2990bed302f43c670b"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.json",
+      "bytes": 1300,
+      "sha256": "68886c67f29f906dd877f5e3106f2a564403c84921ac48f2a89481f99d749753"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.survey.npz",
+      "bytes": 43475,
+      "sha256": "132373148eb5a58b1d54a68eaba4036b14924adc6d846250309ae2f93b1225c1"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.field.npz",
+      "bytes": 16207,
+      "sha256": "f4b07e848c3bf3eb4c2bd2bb6e6ed28248a8d337485589d77bf92629fd498637"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.distances.npz",
+      "bytes": 4175,
+      "sha256": "e0fa2d726908c9e1a488c98ab6677c865aad9e82304417fd2cea97a947931b08"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.barriers.json",
+      "bytes": 307,
+      "sha256": "17d7d3186fca3cb9cf24491de1ad36debdd996c43792871baa9caaead7a2accb"
+    },
+    {
+      "root": "window",
+      "path": "anchors/FloorPlan1.boundary.npz",
+      "bytes": 11843,
+      "sha256": "4454c8204f41b4ec93a85e63ce5622c79a08ed0ab133c86f289ca5a30951a972"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.rgb.npy",
+      "bytes": 950132864,
+      "sha256": "5ffbcb10d0bd6ce383836a2e03827b18bdb5649e343658323fd4cbc80a0f66ca"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.poses.npy",
+      "bytes": 101120,
+      "sha256": "f3e426cf88300aa4eef252b6288e6ef81a7ed40cb0d752bdbbd7eb0f5fed362b"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms/FloorPlan201.npz",
+      "bytes": 77002606,
+      "sha256": "62523b7fb17ccaad49c5e4347b9d3d8dabf224c03c4a63fc0859feec397b159a"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/distance_manifest.json",
+      "bytes": 2076,
+      "sha256": "a0cbca5793fe13f8cb62851822552c0113a733eb7e79da0b5c08d33be0ba25ea"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/distance_audit.json",
+      "bytes": 9177,
+      "sha256": "481c09ff7f12c1155c54e50b40dc1f3e839f1aebfc7bcb07c17ae88c034a4985"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.json",
+      "bytes": 1299,
+      "sha256": "2a60886bca92598c1bdb84c37db74c62d74f547b84fb8bdc2c728331a5e72b66"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.survey.npz",
+      "bytes": 65778,
+      "sha256": "54a9dcacb378646479216192a4d16f7462d406f71181836a2ca276d35b84cb63"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.field.npz",
+      "bytes": 61268,
+      "sha256": "498813582c35bc55442a01e89ccdd174462a20109bb8c163a6a7f7aef5ae4e5f"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.distances.npz",
+      "bytes": 5915,
+      "sha256": "140821408cb6e2f362d1321a63af547c679e000ffe0e5c9afcd1429ca0fc27ae"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan201.barriers.json",
+      "bytes": 309,
+      "sha256": "4dabfd4395a99196bcb92aeb9c74494119419bf8ebcc481143466bf7ed9248e4"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan301.rgb.npy",
+      "bytes": 386556032,
+      "sha256": "92d51aecfdcaa843212ce7240e2cfe35797a039189e998c183a4c4e1d40fb1cc"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan301.poses.npy",
+      "bytes": 41216,
+      "sha256": "42d3deae06073fd07987b11bb828bf65bab32f8233b765104faf93f16432e7b7"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms/FloorPlan301.npz",
+      "bytes": 29676386,
+      "sha256": "a0f4fa46309a758be2fb7038d26c8c0045524f99f0c88caef03a221250b5fe2d"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan301.json",
+      "bytes": 1296,
+      "sha256": "61c5c8ac3e2ffdd92cc0d09dab5d01b0bea73f6aedb5f0e8a70dc032ff586f2c"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan301.survey.npz",
+      "bytes": 20688,
+      "sha256": "0987ecde684c30ea33fbe96401183dd81e2ff05f77d7884b47ff0c0a90832053"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan301.field.npz",
+      "bytes": 14072,
+      "sha256": "5352bbf40437f970adc970a86ef72e9254adf37ee0a1c665a20973ab2f8eee8a"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan301.distances.npz",
+      "bytes": 3038,
+      "sha256": "29cce333fa5a72ba3d7eb6467b564a9f4fb2114e1cf8f314fdf618113b6cdfda"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan401.rgb.npy",
+      "bytes": 494936192,
+      "sha256": "031e111a9007c44361be92f53431811a8e6d2c21950b09f78217ad45652d66bf"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan401.poses.npy",
+      "bytes": 52736,
+      "sha256": "30e56ea2787aa1db1f75e398a393657aab6a95c0dc13078752c8dea31192037c"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms/FloorPlan401.npz",
+      "bytes": 41945186,
+      "sha256": "ca47663441fb7eab7dfa71ed810b93b9cf449f80dbc4615c984b5811788025ac"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan401.json",
+      "bytes": 1294,
+      "sha256": "26bad26ec0dfd7f57af7b91997386957878ee61f34288bc6f7a7efaeb865a601"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan401.survey.npz",
+      "bytes": 30985,
+      "sha256": "9e65ff575d5a169c2d00d587533630b1f2fe4bd8ed61b06e954ba7a287cf9d9e"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan401.field.npz",
+      "bytes": 9581,
+      "sha256": "7900914daf3262045453684c4c5c18027720ed8186a223674f8c008edb6c27f6"
+    },
+    {
+      "root": "thor",
+      "path": "pdusf/locobot_vector_rooms_15/FloorPlan401.distances.npz",
+      "bytes": 3192,
+      "sha256": "70b35f65b55720cd4acdedd42f27ebd0407f77eee5396b338b79fd1a27632f68"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR.exe",
+      "bytes": 653824,
+      "sha256": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/app.info",
+      "bytes": 52,
+      "sha256": "8084f439383df67eaa59c1ff80323860a27bd642fa625bf7e343a442485eff54"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/boot.config",
+      "bytes": 49,
+      "sha256": "c92f81ae694ceb6d2f59ad7b35f14fb34f491afbfd18ed40c5c8b34044b2808c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/data.unity3d",
+      "bytes": 507375424,
+      "sha256": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Accessibility.dll",
+      "bytes": 12288,
+      "sha256": "c36813bdf03fbad922e6558756c3cc2956e6f74457003947fa4e91952445e19f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/AI2-THOR-Base.dll",
+      "bytes": 638976,
+      "sha256": "b165e53a6dcea6d5685bd5b45c1f7206f74a7f5e73e41244d096d1f56d92c8eb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Assembly-CSharp-firstpass.dll",
+      "bytes": 5120,
+      "sha256": "14a8ca8fd31a1ea79b2b1c18d3fe0c971182aa90bcf40b75241d2abf96e1f7aa"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Assembly-CSharp.dll",
+      "bytes": 13824,
+      "sha256": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/ClippingPlane.dll",
+      "bytes": 4096,
+      "sha256": "6eb7e00950049763b9600e77e21b26394b06bdfa69d834d5a55782c98a19b53e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/com.unity.multiplayer-hlapi.Runtime.dll",
+      "bytes": 232448,
+      "sha256": "7f9f8aee3767b6d3cb8368fa22a06332570a28c52701328072bc2c95742cb126"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/EasyButtons.dll",
+      "bytes": 4608,
+      "sha256": "94f90cbd9289d78df882b43433dfbff7b2e14d5633d99c2227f0cb184ab33ac8"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/I360Render.dll",
+      "bytes": 17920,
+      "sha256": "6e0d58d7c59f6bf1cb8dbc00e6344e70a67f24169424b2a79cb49a58236108bf"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/MessagePack.Annotations.dll",
+      "bytes": 5632,
+      "sha256": "979b661214bb4eab4268bea2c1e3866c3faa3c909ead71d8bc408076d96c6e9b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/MessagePack.dll",
+      "bytes": 291840,
+      "sha256": "43d088509b317002c04628432a9dc66d323ea5941524a955b31e12ebe5f649d9"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/MIConvexHull.dll",
+      "bytes": 38400,
+      "sha256": "e1eb397fe60ab4f749396c67edbf2d398d64de6b6771ff165b8eaa960531cf22"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Mono.Data.Sqlite.dll",
+      "bytes": 166912,
+      "sha256": "5cfd7d5e444ec8d53755d4d82220524aa455f34b87a6f740b984d50465d76d4b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Mono.Posix.dll",
+      "bytes": 212480,
+      "sha256": "a33abceffeaa6b6d5dbd2cf77210daddfe331ed40eeae4cea3c5efb0c0db2cc0"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Mono.Security.dll",
+      "bytes": 309248,
+      "sha256": "2b7651b398dc63af0dbc0038758981c29238a495681a7ed487357a464ad4de15"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Mono.WebBrowser.dll",
+      "bytes": 166912,
+      "sha256": "7d2eb49a5120d9b1f3eb3c6501d4eed6cacf81f921fbf5c248aab5f0d093f2ee"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/mscorlib.dll",
+      "bytes": 4073472,
+      "sha256": "a3118a7db8073014a66cda8076882473e21dc7aed711dd3efc8ad193bb6b9a0b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/NavMeshComponents.dll",
+      "bytes": 16896,
+      "sha256": "88657f729bce97b18eb22018d55e2727c25083aa6906e32a36eceee72f718724"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/netstandard.dll",
+      "bytes": 84992,
+      "sha256": "fada723de68eca78dc6e4279ebf1c886810dcd7b4a970290cb7ac068ef04b766"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Newtonsoft.Json.dll",
+      "bytes": 657408,
+      "sha256": "9aeb8e96474d51871d412918ed7401ec13bde312254dab81229e18305e128116"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Novell.Directory.Ldap.dll",
+      "bytes": 247296,
+      "sha256": "c1f304fdfd658594fc353dc6cfb5593cef32c0623fbfb6f26acc5e0d40877552"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/PriorityQueue.dll",
+      "bytes": 22528,
+      "sha256": "edb02bd2f61a202c41915c3c544f035fdca9cd7dba288a139b1362aa9f36aeeb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Buffers.dll",
+      "bytes": 27992,
+      "sha256": "9444b5a41a816b193c033bec199d74cdfc8298ed8300a3c39a4e953dec137494"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.ComponentModel.Composition.dll",
+      "bytes": 256512,
+      "sha256": "9bdc792fab55d5820bc9157258c322e447b103e4078dbcb3849ffe0a17e54f17"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.ComponentModel.DataAnnotations.dll",
+      "bytes": 84480,
+      "sha256": "4b2b8f7b2eebff970ef247ec94d271d6664514dee62a0a97f03b03dbe589f357"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Configuration.dll",
+      "bytes": 124928,
+      "sha256": "cd5793957604e1448443da0d703f29a31100d4a7030c140121c7ddf6b2027d94"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Core.dll",
+      "bytes": 1046016,
+      "sha256": "d982f54622edc2ed4637fe547b70907f589a2ae4de4b6d604c54ee35f97dca03"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Data.dll",
+      "bytes": 2081280,
+      "sha256": "5d846f404b74488136627e4df414bff9fc24457735373b6184746b69900d00be"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Design.dll",
+      "bytes": 282112,
+      "sha256": "97cd25614c48832b2c655b30ed3d93c3d4b2336514235a5c010a5e64017a6ee7"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Diagnostics.StackTrace.dll",
+      "bytes": 6656,
+      "sha256": "926d996abd199c8b3a51b837095251d98a3f539a8a678ca37cf8c14f46a279fb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.DirectoryServices.dll",
+      "bytes": 93184,
+      "sha256": "33acfaa5891c91fc3bc3e4f8429a205a417f74fab67c052473c3a98f3b3b9396"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.dll",
+      "bytes": 2750976,
+      "sha256": "49d2f95dbab6f851d620e96475d8443c904259516eda4bd5d3a77055c0bf96f3"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Drawing.Design.dll",
+      "bytes": 29696,
+      "sha256": "314ab8e4bb900f2fa02303b0bcb557627c6dc668dd3e6cc6b735a6c1c943968d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Drawing.dll",
+      "bytes": 481280,
+      "sha256": "a90e6dde6bb97560564adb30f084194bade099f202a115cca16d740f216371ee"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.EnterpriseServices.dll",
+      "bytes": 44544,
+      "sha256": "aa83ea4a85632d8c10c0cddc44771fb06339198a05c96bb516101cf5d7584e36"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Globalization.Extensions.dll",
+      "bytes": 6144,
+      "sha256": "c4f15bbff3e54178a8b2f10d7ff85a8827c37ebbc47b6794cf3fbde9f89ff483"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.IO.Compression.dll",
+      "bytes": 98816,
+      "sha256": "c457ab509c57506c08c52d23ff0581ba677f2af930efc882c8ce8b03e1eb46ec"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "bytes": 23040,
+      "sha256": "fc1595f8e0164010c2ac441266bc532f39e914f4f894d09fdfcfcf262c48e4b9"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Memory.dll",
+      "bytes": 148760,
+      "sha256": "41b5e1a4c59abdb1ce1467f58c3d9fd06d39dff4fc61d500a2410fece8037f4b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Net.Http.dll",
+      "bytes": 114688,
+      "sha256": "c1eec94d4a639bcab151b974dada46daab3db836c4eb7853d3efca5177e74a82"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Numerics.dll",
+      "bytes": 114176,
+      "sha256": "8633ce312516585bd70dd5b4213363cb1e581a75a76cf7a4ea3bfdb4f4bca85d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Numerics.Vectors.dll",
+      "bytes": 102912,
+      "sha256": "337375b94a6aec8ac2471a16321d898221361946bbf0f1936fba73f7284ac831"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+      "bytes": 23600,
+      "sha256": "1ad2dd7225d5162a0fd3a3b337a1949448520e3130a4bc8e010ec02f76097500"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Runtime.dll",
+      "bytes": 12800,
+      "sha256": "cb904ffd053b8b673afd2c1e6cfc8c39a4ff5078a05447c9bf7fd6eda5ef6695"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Runtime.Serialization.dll",
+      "bytes": 928256,
+      "sha256": "c5998c329e93930241728eef8370496d60a44a3945589320402db0223c6ef527"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Runtime.Serialization.Formatters.Soap.dll",
+      "bytes": 38400,
+      "sha256": "3001400f6799cfb47f0eb098b13c96c8ec4f5d46626f91d6035953f80367286e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Runtime.Serialization.Xml.dll",
+      "bytes": 7168,
+      "sha256": "8b4739ee253bd0af984ad069ce2fce0f8f69a0051e501ade202bd7c96ca7aadd"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Security.dll",
+      "bytes": 184320,
+      "sha256": "c931417eb4690730438d7c93d1cf6e1864695d8d90a5833fe83298802a84ee58"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.ServiceModel.Internals.dll",
+      "bytes": 214528,
+      "sha256": "44ba40965149ae2cc0021100ca6f5157346d8df8a88fdaf76489b208f163e933"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Threading.Tasks.Extensions.dll",
+      "bytes": 33048,
+      "sha256": "1f54718bbab6e7a649e460f5097ed444f33452b1451841f67e2e194641d5fccd"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Transactions.dll",
+      "bytes": 34304,
+      "sha256": "b77cde418aed34056fbf0b5f8593857335200c64ce2142ffc17f6b7426f81833"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Web.ApplicationServices.dll",
+      "bytes": 33792,
+      "sha256": "7bbfd2c7d4c33b4ff969c5ce6ab27ed3d91e85bd0f181d9263bcab37c98051d8"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Web.dll",
+      "bytes": 3154944,
+      "sha256": "0a8e8068e7e7d53ed418f1a61c490ac6d1dfd162b213f72026818fea76446226"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Web.Services.dll",
+      "bytes": 727040,
+      "sha256": "e6da8dd0b4c174093dbb86005c881f36d3a4594b1e8868b28b08ac838eac01cb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Windows.Forms.dll",
+      "bytes": 2879488,
+      "sha256": "e92fb95c51684a122842227a9cb4dfa39561527860712a67099325c3ff476498"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Xml.dll",
+      "bytes": 3137536,
+      "sha256": "340ef89526404ea0a8161efcea85216efaae956f09fe28a01f565d40de38e683"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Xml.Linq.dll",
+      "bytes": 119296,
+      "sha256": "5fa26c37af7ed3c73c2909c95406f91dad5bd366bff822a640142b9c556020c8"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/System.Xml.XPath.XDocument.dll",
+      "bytes": 5120,
+      "sha256": "da7398fd5892e2288997968e82892dbd776f96f5e0ee38d7b8b5205f335ade08"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Unity.Analytics.DataPrivacy.dll",
+      "bytes": 7680,
+      "sha256": "cda827cf1b25f9da8041cdbe513862e389f36af183db0da36d4f19223d0ca896"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Unity.Analytics.StandardEvents.dll",
+      "bytes": 32256,
+      "sha256": "dac3ee3e3cfb4b42ba276f4871d831e89ecea4acc893d8fe9b64d92503fd4eba"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Unity.Analytics.Tracker.dll",
+      "bytes": 18944,
+      "sha256": "053f618172aaa43fa32a914b20a6a78cc5fbfc091d2f53b8b5fb9e72be93220d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Unity.Postprocessing.Runtime.dll",
+      "bytes": 148992,
+      "sha256": "c2956b83afac01a0f743e33726e5dea69a004dc179672c8c1d00ec819db1c878"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Unity.Simulation.Capture.dll",
+      "bytes": 92160,
+      "sha256": "2a4805c0f0e73720426da4f68d120b8b98e097fd4e0a40b270c193157b8542b2"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/Unity.Timeline.dll",
+      "bytes": 116224,
+      "sha256": "7cceb07212fae2aaf344d660189121eb01105939cd78f447725b6d32d8c61839"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "bytes": 12800,
+      "sha256": "b13cc8c6ce75859f68c17e574f95fa84ea944a916c7079b32e466383e2f3e0f8"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AIModule.dll",
+      "bytes": 45568,
+      "sha256": "a9250faab0e0963c0b17abc456fa80970188255835a0b063c4fd66606e04725c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "bytes": 68096,
+      "sha256": "4f0179f5f44ba044998513a4d652ea6f008bad5b24e8eac7f82e15fea2cfa75e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AnimationModule.dll",
+      "bytes": 150016,
+      "sha256": "94fd3e406b57528d5783f035724c0e555319b3e63a0a5150f19a6fe0ec5ba066"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ARModule.dll",
+      "bytes": 10240,
+      "sha256": "279c70a37c323ebff2311ae2182e50f4f00a05920b41d4e247ba9b82c978d85a"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "bytes": 23040,
+      "sha256": "18e76a8f25ea2e424e6ad4edd202bd6b6279278735bd9cdceed932fc12371678"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AudioModule.dll",
+      "bytes": 59392,
+      "sha256": "a655f88e24ee1bdbcc58420a2d3a34441860cac86193e2456356111f55378c74"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.AutoStreamingModule.dll",
+      "bytes": 9728,
+      "sha256": "9ff237569f8432afc1e55f619c4334223a68dcab95362903bfbcd3f618d03491"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ClothModule.dll",
+      "bytes": 15360,
+      "sha256": "bf5d82e5fa414bb00fe2e2244046451ef4fd797dfdaf782286c3d863629e902d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.CloudFoundationModule.dll",
+      "bytes": 10752,
+      "sha256": "13b3846a5118dc86f1765bbad592145580b1ac41a76d7eb37fd92c0a5cb6c202"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "bytes": 10752,
+      "sha256": "048171b5b8937b3fc115bb18ce0bcf61f2b6cdee70a25b080c9e326d202d5327"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "bytes": 11776,
+      "sha256": "ff8e663b013d94219aefbe934b5cff354c3dd9062088c9c7b2ce6fb642ca4dfb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.CoreModule.dll",
+      "bytes": 1148416,
+      "sha256": "4aac793e71b10c7ffc974875072d51ef88f09e86ab3f8a1d1b12095599111959"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "bytes": 10240,
+      "sha256": "a8c142270038336e6319d37e69ccdd1d172e7868255c5424cd0838724fe3dc72"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.DirectorModule.dll",
+      "bytes": 13824,
+      "sha256": "2804672ad12a9a43c890dcdd5453eab5b3c62359e2c1175764ca693c226c88b2"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.dll",
+      "bytes": 93184,
+      "sha256": "e32d6787b977e6c23e679f56895c082696ffe888477cccd6affd1cc40a7ce503"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "bytes": 18432,
+      "sha256": "a8d80a46baef384fa9bad5badf098e6449bb7983744b9f5b45fc449923836f63"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "bytes": 28160,
+      "sha256": "c00ad610f6dfacec4d18960bcd1a89c58de53263dc5477b91062435933e53d48"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.GIModule.dll",
+      "bytes": 9216,
+      "sha256": "be1a4da81ee6dee953d784295c9a3cbe8c1edffe2b627160fae1a8a3d952d050"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.GridModule.dll",
+      "bytes": 14336,
+      "sha256": "340658f9adb64b791913248f5dca22cc1ed01fdb200c80824860764cfea2fb66"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "bytes": 9216,
+      "sha256": "a4460e44c285586fb3848bb06802ec4cd3322a4912f0102f38e60b68d3cfc777"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "bytes": 13824,
+      "sha256": "0aa3a98cbacce45331705f774261341602b0056dcea2d662c05a291a3aef88e6"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "bytes": 160768,
+      "sha256": "519999118f5bb54c73f91b99991aa49373aea881a198e4e041ba92cffe749c7a"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "bytes": 26112,
+      "sha256": "af5d0799e21b8b6f7db8c16cda863328cd9dba64cea3d6486a9e00759354c0cd"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.InputModule.dll",
+      "bytes": 12800,
+      "sha256": "7f053785931ff78a044abb2fe5e7e3433ceb8d5ffadf32026d94888faa5e905c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "bytes": 11264,
+      "sha256": "277db3345adb32cf610c25af3866790f6c4f41a27fb7cf0aa1bf6fb3c531676f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "bytes": 10240,
+      "sha256": "9a075cb169c260d27cf969ee39bc4b350a57ebdb879bbdde24e2d3feeca55cc3"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "bytes": 142848,
+      "sha256": "e5477771c5ddac711d45040ce1a5ee5bf6d54b8c0d49ebc147145f136a7680a6"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "bytes": 9728,
+      "sha256": "7ae737049dcd3d4412712ae07c2be4d1eab605dde764fd63afe517e2d96b4789"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "bytes": 107520,
+      "sha256": "f00a69f12fd3de86b08df47bd84e6a149003d34947bc21f55c2f47df4c2471e9"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "bytes": 96768,
+      "sha256": "ad3eee84ae24edc40f536093adc52574cc56e2cc620f76413f5b6dd3f5bb050d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ProfilerModule.dll",
+      "bytes": 9216,
+      "sha256": "0ad0325453fd99555639d1615a2b837ef5057710bc76dd06e062643bae62a5e2"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "bytes": 9216,
+      "sha256": "c5d7aa290080cbc142a310243e9802aa87344b88a6d7bbe0e0eae20504899784"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "bytes": 10240,
+      "sha256": "e766d36627625f79342f08f01fc2d970ecc6f0294ee76453e8afa837e9fe1c2c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+      "bytes": 21504,
+      "sha256": "25c72cb9d8fa0a9005d67451e49051c61abc174ad2dbec31204dca15de2b3866"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "bytes": 10752,
+      "sha256": "4d3071236d0058310355b4b8d77f948da66e69c3e6b46f6b84168662440ec054"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "bytes": 14848,
+      "sha256": "91a1ee9523705aebf79e0df3fa4cd865419481e7af826a4a8be4ae589b64d67d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.StreamingModule.dll",
+      "bytes": 10240,
+      "sha256": "c4175132d6d07e6c8a3d1ffcdfc26bff94258668113f7c22cde4d414bd8e3657"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "bytes": 14336,
+      "sha256": "d9232217ee83b5c7c43d90949e347f0e8d4e582c6075dc4bcabaa499b9d2fb9a"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "bytes": 24064,
+      "sha256": "0eeae9eefd3bd2d76ff3bb0e4a666515baf543090f7e3d14b0a41aa174003e32"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.TerrainModule.dll",
+      "bytes": 82432,
+      "sha256": "c4da726de08516b02f3de953a32f2c7f73a75e918f10a300cf7f6061c89eba6d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "bytes": 10240,
+      "sha256": "7b5eb73a0b4413c5d4ccf624b7c7d84af42e959c6eaa5e034b9ee6d9c46a9d51"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.TextCoreModule.dll",
+      "bytes": 186880,
+      "sha256": "3cf0d370689498974096afc0b12c6e9a71117f9b91daaba79a5d648505889a1c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "bytes": 28160,
+      "sha256": "a08c0a111a05fd0edd8971f96b9b1d607c9af7024dab91bfbd293b8aabd9862f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.TilemapModule.dll",
+      "bytes": 26624,
+      "sha256": "4878eeed6a65ab4b151a69975d81fca1b8b2b8b5c18154539a10443e75329289"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.TLSModule.dll",
+      "bytes": 15872,
+      "sha256": "c31ccf7f0288a00076da63f6331082b4d35ef91da3eb0e2612c19c6538401713"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UI.dll",
+      "bytes": 230912,
+      "sha256": "287ffe6464ff0e89db0b048f85f78cbb4301940c226ba5835876e1cd8c821d02"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "bytes": 799744,
+      "sha256": "cd53633ced73277cc41d668b1daca5e69df8e4615cd87f3e0d9fd799f35bc315"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UIElementsNativeModule.dll",
+      "bytes": 47616,
+      "sha256": "8e62941b9733e21288e90d5a0458c6154fdb260ff39512c8fed613b17d9808ad"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UIModule.dll",
+      "bytes": 24064,
+      "sha256": "fa6ff0e53b613929b0f5721a6453ba9735419bfe2595117a236bf3922b336865"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UmbraModule.dll",
+      "bytes": 9216,
+      "sha256": "c30e1917e8f221f1fac01df7a4fccc2c792dc45ed8a018bb47510b32f90d1e2e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UNETModule.dll",
+      "bytes": 78848,
+      "sha256": "d0725388d5914b094c369f6fb830a6d2dbf2f4c9a08e03600942c042cb978e68"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "bytes": 33792,
+      "sha256": "39a9704131a2c19574b101ec85c3b3715844f5dd6db6c91386b80cdd0282133e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "bytes": 11264,
+      "sha256": "c5068ce484850f33c7bea1b0fd422f08d53ab0ace5a7eb80a86dea81e0748e1f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "bytes": 11264,
+      "sha256": "774ac70ddff2ce08ac59f67d4111bdf87c71c069234ca1531dca6a5e9ab977f5"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityTestProtocolModule.dll",
+      "bytes": 9216,
+      "sha256": "81782f1fc779200ec7de54dfab430c72e50e4dec380d71ae7d37ae498d4b7d5f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "bytes": 12288,
+      "sha256": "5be5dc2439bb722bc3cde3b509695cb4625aa81bffea2b43436c73de077f3f1e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "bytes": 11776,
+      "sha256": "51f16f9700d8bda98061e762bc57155f85f52ea4c89ae6eb813c8323f85ccc58"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "bytes": 44544,
+      "sha256": "2263a38b4ed6b15bf4636fbebd181ad926e1f754969eb322add9ecc53dbf6fd3"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "bytes": 11264,
+      "sha256": "35dbc2ef2e331bdfaaa0a3d50e027fe09be2525bfbf21293d14d653ba759128e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "bytes": 20992,
+      "sha256": "52a9bc9e229d948b4a086dbce2ab0563659ce8070ae7757cc29d0b616f2601b5"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "bytes": 13312,
+      "sha256": "d03f795892b08e086a54bf2b7a379ce49f37de1f61c66da8f118dd44972b4d73"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.VFXModule.dll",
+      "bytes": 39936,
+      "sha256": "9a39652451f1b44f07282459a1a7f750f422afbb20db78d088ee437eecbd35de"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.VideoModule.dll",
+      "bytes": 29696,
+      "sha256": "95850145b6340f3f9c03a4c6a157fa6d048adc3f93eb6133260a81a67be6fdfe"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "bytes": 23552,
+      "sha256": "a572867d720905ccd35cb321de34ea095864c2945a416a940f71594031a2ea6b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.VRModule.dll",
+      "bytes": 15360,
+      "sha256": "522f7841f1dd15bc5e5ec731a6dfc4c690e511fb6b75198f1f051b2014a48d0f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.WindModule.dll",
+      "bytes": 10240,
+      "sha256": "43787899f99ff4226dc762f70f07289f84f0bfd158d8b2dff2d6836f72d51a02"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityEngine.XRModule.dll",
+      "bytes": 56320,
+      "sha256": "aac9011cf3056231f958c1f45994c02c5a3f5b52940356b069d4c5b09da5067f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Managed/UnityStandardAssets.dll",
+      "bytes": 115712,
+      "sha256": "e8c012df059b8d72af01c04f62c42cf8140096f5b6b883593a5bca28ee57f35d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Plugins/x86_64/jpeg.dll",
+      "bytes": 537600,
+      "sha256": "1aa98a75632d9a9291b70d418ea8f3c3dad7eac9d2034ed9154bcc7a9dab7b9b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Plugins/x86_64/libturbojpeg.dll",
+      "bytes": 750592,
+      "sha256": "7ae8eb5f7aa292d9d47f29e7b7d87e4ea06f14a0da942f59161e3d6b30e727bb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Plugins/x86_64/pngslz.dll",
+      "bytes": 261632,
+      "sha256": "3e117e50829841763ec41df3c792137bbd7bc9ebea14eb6099d54217ba22825f"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/Resources/unity default resources",
+      "bytes": 4845928,
+      "sha256": "ca34e9022b55d489c50f0b2d22d3e7b4fba6d1d5e27784ca8c3697dbf65f0c01"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/RuntimeInitializeOnLoads.json",
+      "bytes": 1342,
+      "sha256": "4b47fa87a4a7e38b60aa3d98196dbf300d804db1094dc1c844106e6ae6134fc3"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/AI2THOR_Data/ScriptingAssemblies.json",
+      "bytes": 3253,
+      "sha256": "82df164fc96d3630cb558f3f78fb38fc985c0c30fb8b7cef16592b4ad72a851b"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "bytes": 4979288,
+      "sha256": "fa65326a549c53506f8bfc4afe75dc6ce2b2e396b6c7183e961ca939d73e3a73"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+      "bytes": 780288,
+      "sha256": "20e411c2760bc9dc98abf08e1ad9346149a5e97637ca5706036503ff72883245"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "bytes": 29116,
+      "sha256": "edc5bcf685d930a607bc097927260a3f9ac7f52dd809db68158298bfd934b7ce"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "bytes": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/2.0/web.config",
+      "bytes": 11686,
+      "sha256": "3c1a76a5849074b437d297656a208a3bef6d84b982153542b9c797046c601dfc"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "bytes": 33648,
+      "sha256": "6919d5af506aae0d93e91bd83418a81895a5554b9f54cf94aad20d025a4db664"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.0/web.config",
+      "bytes": 18848,
+      "sha256": "f1a6416eeedd9d040387fd85dcf7d6e074b6644c6829d08be220ff9fc32efb31"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "bytes": 34106,
+      "sha256": "ef9b9387168fd1dd6c996f96c134d9c44f8eb06f9587004bf997252a520182d6"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/4.5/web.config",
+      "bytes": 18857,
+      "sha256": "15a2c7a9242bf54d3ccb3e07fa6d8f84ba8b303d8877243787a1103009941bdb"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/browscap.ini",
+      "bytes": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/config",
+      "bytes": 3276,
+      "sha256": "60099cf91bb1a5717fc1f2d23cf36a61d3bfb70d9489fbb6f4bae98c560bf3d5"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "bytes": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/UnityCrashHandler64.exe",
+      "bytes": 1231448,
+      "sha256": "e15335f113b5ad582163cd444b7603f629a2270288eee8accb90820db2bd9f4c"
+    },
+    {
+      "root": "thor",
+      "path": "builds/ithor_locobot_v2/UnityPlayer.dll",
+      "bytes": 28358232,
+      "sha256": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/__init__.py",
+      "bytes": 167,
+      "sha256": "84c390a0b2c38140a90caef05a03241837ba7f773820d5a8b048640a82f0c608"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/_quality_settings.py",
+      "bytes": 231,
+      "sha256": "83f308597f085fe51516d058f56f284ab51181354c58a23aae93128a3c340ea2"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/build.py",
+      "bytes": 7323,
+      "sha256": "ba9e2c83af0bef1e40efc70a8978bb6edd76c18a29ef91ce886ecd383c4dd17b"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/camera.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/controller.py",
+      "bytes": 72540,
+      "sha256": "9336159adc3585c0d55c28b738f6d49dcea90c9efc94ff229bca2b886122267a"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/docker.py",
+      "bytes": 4277,
+      "sha256": "0059b0bd520a8cc75723940d163ecb6cb568c2498abd06081d5e3bd781d01f2e"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/downloader.py",
+      "bytes": 1323,
+      "sha256": "ecd78f3fb4bd53cfa9fca52dff22d3861fdaab3687b8d16961249dfb299036b7"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/exceptions.py",
+      "bytes": 98,
+      "sha256": "17a83d5cc3d28047aa48bf7389c52409e4f72316fefd4e3d6f6492d64188cf27"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/fifo_server.py",
+      "bytes": 9953,
+      "sha256": "591308bdfb686de7ecce9452042cd11cbf6dfa6af09c3b28d22249f4174fc1d2"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/interact.py",
+      "bytes": 12112,
+      "sha256": "125ba43b8af9d6f8fd55548b03116e8607a8026681e6f855c20a951b8c2d4008"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/mock_real_server.py",
+      "bytes": 2176,
+      "sha256": "0484ef3ce1520f650814a21f439262b24d4d65549d28aa4e79385a3601bf3b2a"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/offline_controller.py",
+      "bytes": 8416,
+      "sha256": "fb5b0a7dbb176e183b17d39b288becb0f641012d9807804b2b3109826379f345"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/platform.py",
+      "bytes": 7630,
+      "sha256": "27f58a70f8026081e0c2e320b57cf42109ca8f5f55bb186e26a09ea25e4b4b41"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/robot_controller.py",
+      "bytes": 7522,
+      "sha256": "3a979bc688d8bef1608cf66e8ab41ddbeff1a709380baf63cbde020ff5f0458f"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/server.py",
+      "bytes": 31433,
+      "sha256": "129f9c3ef64e3b13dd977968ba02c89af7608921a73a5dc38a5644eb8d425a61"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/constants.py",
+      "bytes": 187,
+      "sha256": "1e89e1cc8e4250399df1d566c30d6039a5374b5c9d9e05e442ffb18123eba5a5"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/fifo_client.py",
+      "bytes": 2190,
+      "sha256": "7e9b0b74395abfec31272e7e0ad716e00bb198af83a1d49a6a886f0a956f0fc1"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/test_controller.py",
+      "bytes": 18867,
+      "sha256": "586106f7b2e13ea63a309639f7ccddbc35d0c6b22545dd77f140a050eb3a6c56"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/test_event.py",
+      "bytes": 136196,
+      "sha256": "10987187520b95f5504bbe2f81376ac9999e80ab393d351beee32b5856c75d8a"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/test_fifo_server.py",
+      "bytes": 2751,
+      "sha256": "acbb20720af76166842ead967c7513754ed852bf0286916367366fa78e619f9c"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/test_server.py",
+      "bytes": 5523,
+      "sha256": "ba95cf87f21018878be8f918d75b9dde5af86bc0cb94165be7d084b25bdb46bf"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/test_unity.py",
+      "bytes": 85592,
+      "sha256": "0346d6ceab2d3b06f336b902b4f3ad2706c88b27ca8b8b13fe21a86550d43618"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/tests/test_unity_procedural.py",
+      "bytes": 6197,
+      "sha256": "77061e7eae934c54ef5243e36d7f4b7ba2713920a26686156dcac7ee90a9afa4"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/__init__.py",
+      "bytes": 381,
+      "sha256": "ca8b913a7bc217cc4c10870884a1c604e92cafe92f43fd00338ce09962b8cecb"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/depth.py",
+      "bytes": 2388,
+      "sha256": "ab9d7aa4ee1ae458da65bebf4a58bdaf72585ab8a63014f009e31b281abd8918"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/lock.py",
+      "bytes": 1520,
+      "sha256": "4e48e792c7c9353622064b5d27453c5b89d972286b22986698285a3b250065dc"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/metrics.py",
+      "bytes": 8724,
+      "sha256": "13bcdf701000c1d3c246dcaa918e76666356867211048a415d482bb630c24c65"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/scene_utils.py",
+      "bytes": 349,
+      "sha256": "dcb945ffdfeeecdf290aa046d52229aaf39d41e1a5590bac4dd4c59416f4674b"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/scene_yaml_edit.py",
+      "bytes": 2212,
+      "sha256": "a2f61fea483915e4571f699ad01a8dfaa439686a5759a5af16e40cf0be223513"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/transforms.py",
+      "bytes": 718,
+      "sha256": "42a0151e4cce080199aa42f4548be6f54c4a157e9be5a2b9645997b1737f7451"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/util/trials.py",
+      "bytes": 2543,
+      "sha256": "9e2d1924007345cfc0f0107e4960c780df37a42ec67c59941d66f07b987a48b1"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/video_controller.py",
+      "bytes": 15009,
+      "sha256": "83db5842a454540f3c8baeb637fd91a9295051632fd307dccd564e764934b800"
+    },
+    {
+      "root": "thor",
+      "path": "source/ai2thor/wsgi_server.py",
+      "bytes": 10365,
+      "sha256": "5e71b0d70278e0a115cce5abb3f7148b6698aeec2d0eebf2b0063b553d18a415"
+    }
+  ],
+  "model_sha256": "b138f2be9f5f8bc225033d301ccca20d3b7d5e1ade20bf73cf9405e069ed1974",
+  "recovery_sha256": "3d864ff24dc2fed48937d4babaaed56f6b6b09b72e48e0d6b0ab5820edc96c84"
+}

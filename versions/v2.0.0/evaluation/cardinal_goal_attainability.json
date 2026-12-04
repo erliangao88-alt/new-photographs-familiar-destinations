@@ -1,0 +1,162 @@
+{
+  "rooms": {
+    "FloorPlan1": {
+      "known_targets": {
+        "1740": {
+          "heading": 180.0,
+          "eligible_graph_poses": 27,
+          "episodes": 50,
+          "reach": 15,
+          "correct_stop": 13
+        },
+        "1218": {
+          "heading": 270.0,
+          "eligible_graph_poses": 23,
+          "episodes": 50,
+          "reach": 31,
+          "correct_stop": 26
+        },
+        "1122": {
+          "heading": 270.0,
+          "eligible_graph_poses": 30,
+          "episodes": 50,
+          "reach": 22,
+          "correct_stop": 22
+        },
+        "3324": {
+          "heading": 180.0,
+          "eligible_graph_poses": 28,
+          "episodes": 50,
+          "reach": 18,
+          "correct_stop": 18
+        },
+        "2610": {
+          "heading": 270.0,
+          "eligible_graph_poses": 29,
+          "episodes": 50,
+          "reach": 27,
+          "correct_stop": 27
+        }
+      },
+      "heldout_graph_goals_without_eligible_pose": 0
+    },
+    "FloorPlan201": {
+      "known_targets": {
+        "1944": {
+          "heading": 0.0,
+          "eligible_graph_poses": 35,
+          "episodes": 50,
+          "reach": 21,
+          "correct_stop": 19
+        },
+        "2268": {
+          "heading": 180.0,
+          "eligible_graph_poses": 33,
+          "episodes": 50,
+          "reach": 28,
+          "correct_stop": 28
+        },
+        "3372": {
+          "heading": 180.0,
+          "eligible_graph_poses": 27,
+          "episodes": 50,
+          "reach": 10,
+          "correct_stop": 7
+        },
+        "3576": {
+          "heading": 0.0,
+          "eligible_graph_poses": 22,
+          "episodes": 50,
+          "reach": 9,
+          "correct_stop": 8
+        }
+      },
+      "heldout_graph_goals_without_eligible_pose": 0
+    },
+    "FloorPlan301": {
+      "known_targets": {
+        "1624": {
+          "heading": 240.0,
+          "eligible_graph_poses": 0,
+          "episodes": 50,
+          "reach": 0,
+          "correct_stop": 0
+        },
+        "1248": {
+          "heading": 0.0,
+          "eligible_graph_poses": 39,
+          "episodes": 50,
+          "reach": 38,
+          "correct_stop": 34
+        },
+        "1884": {
+          "heading": 180.0,
+          "eligible_graph_poses": 19,
+          "episodes": 50,
+          "reach": 26,
+          "correct_stop": 24
+        },
+        "396": {
+          "heading": 180.0,
+          "eligible_graph_poses": 19,
+          "episodes": 50,
+          "reach": 25,
+          "correct_stop": 25
+        },
+        "330": {
+          "heading": 270.0,
+          "eligible_graph_poses": 18,
+          "episodes": 50,
+          "reach": 2,
+          "correct_stop": 2
+        }
+      },
+      "heldout_graph_goals_without_eligible_pose": 0
+    },
+    "FloorPlan401": {
+      "known_targets": {
+        "2238": {
+          "heading": 90.0,
+          "eligible_graph_poses": 22,
+          "episodes": 50,
+          "reach": 24,
+          "correct_stop": 7
+        },
+        "786": {
+          "heading": 270.0,
+          "eligible_graph_poses": 22,
+          "episodes": 50,
+          "reach": 17,
+          "correct_stop": 12
+        },
+        "1673": {
+          "heading": 255.0,
+          "eligible_graph_poses": 40,
+          "episodes": 50,
+          "reach": 26,
+          "correct_stop": 21
+        },
+        "3150": {
+          "heading": 90.0,
+          "eligible_graph_poses": 21,
+          "episodes": 50,
+          "reach": 34,
+          "correct_stop": 31
+        },
+        "672": {
+          "heading": 0.0,
+          "eligible_graph_poses": 33,
+          "episodes": 50,
+          "reach": 21,
+          "correct_stop": 20
+        }
+      },
+      "heldout_graph_goals_without_eligible_pose": 0
+    }
+  },
+  "eligible_known_only": {
+    "episodes": 900,
+    "reach": 394,
+    "correct_stop": 344
+  }
+}

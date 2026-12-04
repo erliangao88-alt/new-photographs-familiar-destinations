@@ -1,0 +1,149 @@
+{
+  "geometry": {
+    "FloorPlan1": {
+      "heldout_goals": 675,
+      "native_anchor1.0": 237,
+      "cardinal_states1.0": 227,
+      "possible_training_overlap": 240
+    },
+    "FloorPlan201": {
+      "heldout_goals": 1047,
+      "native_anchor1.0": 241,
+      "cardinal_states1.0": 220,
+      "possible_training_overlap": 251
+    },
+    "FloorPlan301": {
+      "heldout_goals": 424,
+      "native_anchor1.0": 278,
+      "cardinal_states1.0": 202,
+      "possible_training_overlap": 285
+    },
+    "FloorPlan401": {
+      "heldout_goals": 544,
+      "native_anchor1.0": 327,
+      "cardinal_states1.0": 293,
+      "possible_training_overlap": 339
+    }
+  },
+  "strict25_min_margin_deg": 25.0,
+  "geometry_sensitivity": {
+    "success_1m/native_anchor_without_verified_overlap": {
+      "n": 160,
+      "estimate_pp": 1.25,
+      "ci95_pp": [
+        0.0,
+        2.5
+      ],
+      "rooms": 4
+    },
+    "success_1m/cardinal_states_without_verified_overlap": {
+      "n": 180,
+      "estimate_pp": 0.41666666666666674,
+      "ci95_pp": [
+        -1.6666666666666667,
+        2.5
+      ],
+      "rooms": 4
+    },
+    "success_0p5m/native_anchor_without_verified_overlap": {
+      "n": 280,
+      "estimate_pp": 0.625,
+      "ci95_pp": [
+        0.0,
+        1.8750000000000002
+      ],
+      "rooms": 4
+    },
+    "success_0p5m/cardinal_states_without_verified_overlap": {
+      "n": 280,
+      "estimate_pp": 0.625,
+      "ci95_pp": [
+        0.0,
+        1.8750000000000002
+      ],
+      "rooms": 4
+    },
+    "success_0p25m/native_anchor_without_verified_overlap": {
+      "n": 320,
+      "estimate_pp": 0.625,
+      "ci95_pp": [
+        0.0,
+        1.8750000000000002
+      ],
+      "rooms": 4
+    },
+    "success_0p25m/cardinal_states_without_verified_overlap": {
+      "n": 320,
+      "estimate_pp": 0.625,
+      "ci95_pp": [
+        0.0,
+        1.8750000000000002
+      ],
+      "rooms": 4
+    }
+  },
+  "swaps": {
+    "all": {
+      "arms": 320,
+      "image_nearest": 24,
+      "alternate_nearest": 22,
+      "changed_first_action": 146,
+      "changed_sequence": 244,
+      "changed_endpoint": 220,
+      "changed_route": 244,
+      "success": 7,
+      "cross": 1,
+      "instructed_visual_nearest_minus_alternate_visual_nearest_pp": {
+        "estimate_pp": 0.625,
+        "ci95_pp": [
+          -1.5625000000000004,
+          2.8125
+        ],
+        "rooms": 4
+      }
+    },
+    "low": {
+      "arms": 160,
+      "image_nearest": 13,
+      "alternate_nearest": 10,
+      "changed_first_action": 72,
+      "changed_sequence": 114,
+      "changed_endpoint": 106,
+      "changed_route": 114,
+      "success": 4,
+      "cross": 1,
+      "instructed_visual_nearest_minus_alternate_visual_nearest_pp": {
+        "estimate_pp": 1.8750000000000002,
+        "ci95_pp": [
+          0.625,
+          3.125
+        ],
+        "rooms": 4
+      }
+    },
+    "high": {
+      "arms": 160,
+      "image_nearest": 11,
+      "alternate_nearest": 12,
+      "changed_first_action": 74,
+      "changed_sequence": 130,
+      "changed_endpoint": 114,
+      "changed_route": 130,
+      "success": 3,
+      "cross": 0,
+      "instructed_visual_nearest_minus_alternate_visual_nearest_pp": {
+        "estimate_pp": -0.625,
+        "ci95_pp": [
+          -3.125,
+          1.8750000000000002
+        ],
+        "rooms": 4
+      }
+    }
+  },
+  "QA": {
+    "episodes": 640,
+    "decisions": 16092,
+    "timeout": 17
+  }
+}

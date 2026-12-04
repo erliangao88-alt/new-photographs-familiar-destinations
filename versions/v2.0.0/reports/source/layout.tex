@@ -1,0 +1,16 @@
+\usepackage[a4paper,top=23mm,bottom=24mm,left=25mm,right=24mm,headheight=15pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,tabularx,longtable,array,graphicx,fancyhdr,xcolor,hyperref}
+\definecolor{sea}{HTML}{14575E}
+\definecolor{ink}{HTML}{243D47}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea}
+\urlstyle{same}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{3pt plus .5pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.14}
+\newcommand{\papertitle}[2]{\noindent{\raggedright\fontsize{25}{32}\selectfont\bfseries\color{ink}#1\par}\vspace{4pt}{\noindent\large\color{sea}#2\par}\vspace{12pt}}
+\newcommand{\srctitle}[2]{\href{#2}{#1}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\footnotesize\sffamily\headtext}
+\fancyfoot[R]{\footnotesize\thepage}\renewcommand{\headrulewidth}{.3pt}
+\newcommand{\sourcecode}{\href{https://github.com/erliangao88-alt/new-photographs-familiar-destinations}{github.com/erliangao88-alt/new-photographs-familiar-destinations}}

@@ -1,0 +1,16 @@
+{
+  "rooms": 8,
+  "primary_native_registered": 1730,
+  "cardinal_registered": 58640,
+  "matched_native": 260,
+  "stratified_random_native": 1470,
+  "all_registered_episode_records_equal": true,
+  "strict_cpu_model_load": true,
+  "capture_and_survey_import_in_isolated_worker": true,
+  "staged_modes_checked": [
+    "registered",
+    "capture"
+  ],
+  "sha_verified_study_programs": 11,
+  "new_navigation_episodes_run_for_packaging": 0
+}

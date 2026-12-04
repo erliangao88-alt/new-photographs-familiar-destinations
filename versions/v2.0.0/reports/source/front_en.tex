@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{layout}
+\newcommand{\headtext}{Successor-feature navigation · Experimental report}
+\hypersetup{pdftitle={New Photographs, Familiar Destinations? A four-room experimental report on successor-feature navigation},pdflang={en}}
+\begin{document}\raggedbottom
+\papertitle{New Photographs, Familiar Destinations?}{Stopping, target proximity and the landmark-hub conjecture\\in successor-feature navigation}
+\noindent\textbf{Experimental report}\hfill Four-room frozen-policy study · v2.0.0\par
+\medskip\noindent\textbf{Abstract}\quad\input{abstract_en}\par
+\smallskip\noindent\textbf{Keywords}\quad Successor features; image-goal navigation; zero-shot generalization; stopping; landmarks.
+\input{context_en}
+\input{method_en}
+\subsection*{Online record and frozen controls}
+\input{training_en}
+\begin{center}\includegraphics[width=.92\linewidth]{training_curve_en.pdf}\par{\small Figure 1. Disjoint 50-round online windows; the final window contains nine rounds. The dashed line marks coding capacity 0.2.}\end{center}
+\input{controls_en}
+Each episode starts at least 1 m from its assigned centre, outside the success zone, and allows 500 actions. Across the 19 trained destinations, the Actor reached the region in 61.37\% of trials and stopped there in 60.42\%. Nine arrivals lacked a correct stop. All 376 failures ended with an incorrect STOP; the timeout count was zero for every destination. Applying tighter radii to the same 950 trajectories leaves 22 correct stops at 0.5\,m and one at 0.25\,m. Thus even on known goals, the trained policy is much more proficient at stopping in the taught neighbourhood than at its centre.
+\input{familiar_en}
+\input{interventions_en}
+\section{Discussion}
+\input{interpret_en}
+\input{discussion_en}
+\section{Conclusion and data availability}
+The evidence separates three accomplishments: reaching a region, recognizing the requested destination and choosing to stop. Proximity to trained destinations and the familiarity of a goal photograph can change what a zero-shot score credits. Familiar-scene evaluations should therefore release both arrival and active stopping, identify every trained goal also satisfied by the terminal pose, and report performance on disjoint regions. Low success in eight new layouts and the paired same-layout appearance intervention demonstrate the value of designs that separate visual familiarity, spatial proximity and termination.
+\par The repository archives per-episode data, training records, analysis scripts, frozen weights, the recovery checkpoint and native navigation videos under v2.0.0. The single-kitchen comparison remains available under v1.0.0. Videos were chosen on initial walkable distance and play no part in estimating success rates. \sourcecode.
+\input{appendix_en}
+\input{refs}
+\end{document}

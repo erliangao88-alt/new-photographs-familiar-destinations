@@ -1,0 +1,22 @@
+{
+  "FloorPlan1": {
+    "samples": 512,
+    "sampled_action_mismatch": 0,
+    "max_encoder_abs_difference": 1.1920928955078125e-06
+  },
+  "FloorPlan201": {
+    "samples": 512,
+    "sampled_action_mismatch": 0,
+    "max_encoder_abs_difference": 1.0132789611816406e-06
+  },
+  "FloorPlan301": {
+    "samples": 512,
+    "sampled_action_mismatch": 0,
+    "max_encoder_abs_difference": 1.0728836059570312e-06
+  },
+  "FloorPlan401": {
+    "samples": 512,
+    "sampled_action_mismatch": 0,
+    "max_encoder_abs_difference": 1.1920928955078125e-06
+  }
+}

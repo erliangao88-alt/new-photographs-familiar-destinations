@@ -1,0 +1,2 @@
+# Preserve the exact published byte hashes for the recorded source and evidence.
+* -text !eol

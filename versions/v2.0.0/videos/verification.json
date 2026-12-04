@@ -1,0 +1,10 @@
+{
+  "clips": 17,
+  "actions": 492,
+  "successful_translations": 221,
+  "native_boundary_tests": 1056,
+  "distinct_boundary_positions": 43,
+  "decoded_movies": 17,
+  "independently_scored_movies": 17,
+  "max_recomputed_geodesic_error_m": 2.384185791015625e-07
+}
