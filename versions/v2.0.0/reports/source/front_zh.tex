@@ -5,8 +5,8 @@
 \newcommand{\headtext}{后继表征导航实验报告}
 \hypersetup{pdftitle={新图所至，是否旧地？四房间后继表征导航实验报告},pdflang={zh-CN}}
 \begin{document}\raggedbottom
-\papertitle{新图所至，是否旧地？}{后继表征导航的停车决策、目标邻近性与地标枢纽猜想}
-\noindent\textbf{实验报告}\hfill 四房间冻结评测 · v2.0.0\par
+\papertitle{新图所至，是否旧地？}{后继表征导航中的共享停车区域与主动停车}
+\noindent\textbf{实验报告}\hfill 四房间冻结评测 · 作者审阅稿\par
 \medskip\noindent\textbf{摘要}\quad\input{abstract_zh}\par
 \smallskip\noindent\textbf{关键词}\quad 后继表征；图像目标导航；零样本泛化；停车判据；地标
 \input{context_zh}
@@ -21,9 +21,16 @@
 \section{讨论}
 \input{interpret_zh}
 \input{discussion_zh}
+\subsection{结论的适用范围}
+四房间结果来自一次训练、一个训练随机种子和第 1,959 轮的一份冻结权重。文中的区间反映给定权重下评测样本的变动，无法估计换种子或换存档后的波动。早先的单厨房研究在同一次训练中保留了多个时期的观测；四房间研究只评测了上述存档。
+
 \section{结论与数据}
 这项评测将三个动作分开：到达一个区域、认出给定的目的地、决定停车。训练终点的空间邻近与照片的视觉熟悉度足以改变零样本计分；因此，同场景新目标实验应分别公开每回合是否到达、是否主动停车、最终位姿还满足哪个旧目标，并给出剔除评分区重叠后的结果。八个新布局的低成功率与固定布局换色的成对结果共同说明，高质量证据来自能把熟悉外观、空间邻近和停车决策拆开的实验设计。
 \par 数据、训练记录、逐回合轨迹、核对脚本、冻结权重、可续训存档及真实导航录像见 \sourcecode{} 的 v2.0.0。v1.0.0 保留原单厨房对照。录像按起点可行走距离选取，不纳入成功率分母。
+\par\medskip\noindent\fbox{\begin{minipage}{.94\linewidth}\small
+\textbf{图像目标导航评测建议}\par
+逐条轨迹记录首次到达、主动停车、最终位姿与超时。对每个终态列出全部命中的训练目标区域，即使它错过了指定目标。公开训练与测试目标的位置、朝向，以及起点位姿与评分容差。按图像相似度和停车区重叠情况交叉分层。在相同起点和配对随机数下交换目标照片，比较两次实际停在何处。
+\end{minipage}}\par
 \input{appendix_zh}
 \input{refs}
 \end{document}

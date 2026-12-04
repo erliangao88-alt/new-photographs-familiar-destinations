@@ -1,6 +1,6 @@
 # New Photographs, Familiar Destinations? · v2.0.0
 
-**Stopping, target proximity and the landmark-hub conjecture in successor-feature navigation**
+**Shared success regions and active stopping in successor-feature navigation**
 
 If a robot stops at the correct place for a new photograph, would that pose also have earned a reward for an old photograph? This study follows a frozen Actor through four familiar rooms, eight unseen layouts and a controlled furniture recolor. It preserves the actions and final poses so that readers can score both reaching the place and choosing to stop.
 
@@ -21,7 +21,7 @@ The policy trained in a kitchen, living room, bedroom and bathroom. In an indepe
 | Known destinations | 19 | 950 | 583 | 574 |
 | Held-out destinations | 2,690 | 26,900 | 1,798 | 1,487 |
 
-Of the **1,487** correct held-out stops, **1,040** also qualified for at least one scored training goal in the same room. For each held-out photograph we computed its maximum frozen ResNet-50 cosine similarity to the room's reference images. The high-minus-low correct-stop difference, averaged equally over rooms, was **+6.63 percentage points** (95% goal-cluster interval +5.59 to +7.70). It was **+0.36 points** (-0.08 to +0.82) for goal regions certified disjoint from every scored reference. The report also follows episodes that entered the requested region and subsequently stopped elsewhere. [Familiar-room data and scoring](evaluation/)
+Of the **1,487** correct held-out stops, **1,040** also qualified for at least one scored training goal in the same room. For each held-out photograph we computed its maximum frozen ResNet-50 cosine similarity to the room's reference images. The high-minus-low correct-stop difference, averaged equally over rooms, was **+6.63 percentage points** (95% goal-cluster interval +5.59 to +7.70). It was **+0.36 points** (-0.08 to +0.82) for goal regions certified disjoint from every scored reference. The primary room-equal interval for this disjoint subset includes zero. Pooling trials gives +0.40 points (+0.04 to +0.76). Table 4 reports both weighting schemes. The report also follows episodes that entered the requested region and subsequently stopped elsewhere. [Familiar-room data and scoring](evaluation/)
 
 A separate image-swap experiment gave each of two requests to the same Actor from the same pose with identical random streams. The terminal pose changed in 120 of 160 native pairs. Across 320 requests, five stops satisfied the supplied goal, four the alternative, 103 another scored training destination and 208 another location. Fifteen stops qualified for the training image most similar to the supplied photo, versus 31 for the one most similar to the alternative photo. These counts help distinguish a response to the request from a general tendency to finish at familiar places.
 

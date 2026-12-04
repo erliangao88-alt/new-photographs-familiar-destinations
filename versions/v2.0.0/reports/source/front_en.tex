@@ -3,8 +3,8 @@
 \newcommand{\headtext}{Successor-feature navigation · Experimental report}
 \hypersetup{pdftitle={New Photographs, Familiar Destinations? A four-room experimental report on successor-feature navigation},pdflang={en}}
 \begin{document}\raggedbottom
-\papertitle{New Photographs, Familiar Destinations?}{Stopping, target proximity and the landmark-hub conjecture\\in successor-feature navigation}
-\noindent\textbf{Experimental report}\hfill Four-room frozen-policy study · v2.0.0\par
+\papertitle{New Photographs, Familiar Destinations?}{Shared success regions and active stopping\\in successor-feature navigation}
+\noindent\textbf{Experimental report}\hfill Four-room study · Author-review copy\par
 \medskip\noindent\textbf{Abstract}\quad\input{abstract_en}\par
 \smallskip\noindent\textbf{Keywords}\quad Successor features; image-goal navigation; zero-shot generalization; stopping; landmarks.
 \input{context_en}
@@ -19,9 +19,16 @@ Each episode starts at least 1 m from its assigned centre, outside the success z
 \section{Discussion}
 \input{interpret_en}
 \input{discussion_en}
+\subsection{Scope of inference}
+The four-room results concern one training seed and the single frozen checkpoint from round 1,959. The intervals quantify uncertainty across the sampled evaluation units at these weights; they cannot estimate variation across training seeds or checkpoints. The earlier single-kitchen study included observations at multiple checkpoints within its own run. We did not repeat that check in the four-room study.
+
 \section{Conclusion and data availability}
 The evidence separates three accomplishments: reaching a region, recognizing the requested destination and choosing to stop. Proximity to trained destinations and the familiarity of a goal photograph can change what a zero-shot score credits. Familiar-scene evaluations should therefore release both arrival and active stopping, identify every trained goal also satisfied by the terminal pose, and report performance on disjoint regions. Low success in eight new layouts and the paired same-layout appearance intervention demonstrate the value of designs that separate visual familiarity, spatial proximity and termination.
 \par The repository archives per-episode data, training records, analysis scripts, frozen weights, the recovery checkpoint and native navigation videos under v2.0.0. The single-kitchen comparison remains available under v1.0.0. Videos were chosen on initial walkable distance and play no part in estimating success rates. \sourcecode.
+\par\medskip\noindent\fbox{\begin{minipage}{.94\linewidth}\small
+\textbf{Recommendations for image-goal navigation evaluation}\par
+Record first arrival, active STOP, final pose and timeout on the same trajectory. For every final pose, list all training-goal regions it satisfies, including when it misses the requested goal. Release training and test goal poses, headings, start poses and scoring tolerances. Report results jointly by visual similarity and spatial overlap. From identical starts with paired random streams, swap the requested images and measure where the policy stops.
+\end{minipage}}\par
 \input{appendix_en}
 \input{refs}
 \end{document}

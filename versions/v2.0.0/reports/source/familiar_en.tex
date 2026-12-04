@@ -1,6 +1,6 @@
 \section{New goals in familiar rooms}
 
-Room-specific cosine cutoffs were 0.764, 0.772, 0.798 and 0.782, in kitchen-to-bathroom order. We certify disjointness when every scored training-reference centre lies more than twice the walking radius away or differs in heading by more than twice the angular tolerance. Remaining cases are labelled potentially overlapping; actual dual credit is evaluated at the final pose with respect to the same reference panel. Native trajectories use 15-degree turns and allow forward or backward motion at noncardinal headings. An additional census uses measured four-heading transitions. Its 90-degree turns change the action set, so protocol-specific success rates are reported separately.
+Room-specific cosine cutoffs were 0.764, 0.772, 0.798 and 0.782, in kitchen-to-bathroom order. We certify disjointness when every scored training-reference centre lies more than twice the walking radius away or differs in heading by more than twice the angular tolerance. Remaining cases are labelled potentially overlapping; actual dual credit is evaluated at the final pose with respect to the same reference panel. Native trajectories use 15-degree turns and allow forward or backward motion at noncardinal headings. An additional census uses measured four-heading transitions. Both protocols expose the same five action labels (forward, backward, left turn, right turn and STOP). The 90-degree turn increment restricts the paths the four-heading controller can take. We report its success rates separately.
 
 \begin{center}\begin{minipage}{\linewidth}
 {\small\bfseries Table 3. Native held-out results. High/low entries are correct-stop rates within each stratum.\par}\smallskip
@@ -13,19 +13,21 @@ Bathroom & 5,440 & 504 & 423 & 281 & 12.7\% / 2.9\% & 1.2\% / 1.7\%\\
 \bottomrule\end{tabular}\end{minipage}\end{center}
 
 \begin{center}\begin{minipage}{\linewidth}
-{\small\bfseries Table 4. Appearance and active stopping. Contrasts are high minus low in percentage points, weighted by each similarity group’s own gallery overlap composition within room, then averaged equally over rooms; brackets give goal-cluster 95\% intervals.\par}\smallskip
-\centering\small\begin{tabular}{@{}lrrr@{}}\toprule
-Zones & High stops/trials & Low stops/trials & Difference [95\% interval]\\\midrule
-All & 1,175/13,460 & 312/13,440 & +6.63 [+5.59, +7.70]\\
-Possible overlap & 1,112/7,930 & 236/3,220 & +6.53 [+4.43, +8.57]\\
-Disjoint & 63/5,530 & 76/10,220 & +0.36 [-0.08, +0.82]\\
+{\small\bfseries Table 4. Native correct stops at 1\,m. High-minus-low differences are in percentage points, with 95\% goal-cluster intervals.\par}\smallskip
+\centering\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lrrrr@{}}\toprule
+Zones & High stops/trials & Low stops/trials & Room-equal [95\% CI] & Pooled [95\% CI]\\\midrule
+All & 1,175/13,460 & 312/13,440 & +6.63 [+5.59, +7.70] & +6.41 [+5.53, +7.32]\\
+Possible overlap & 1,112/7,930 & 236/3,220 & +6.53 [+4.43, +8.57] & +6.69 [+4.71, +8.64]\\
+Disjoint & 63/5,530 & 76/10,220 & +0.36 [-0.08, +0.82] & +0.40 [+0.04, +0.76]\\
 \bottomrule\end{tabular}\end{minipage}\end{center}
 
-Rescoring the same 26,900 native trajectories at 1.0, 0.5 and 0.25\,m yields 1,487, 362 and 99 correct stops. In the four-heading census, 2,690 images produced 2,444 arrivals, 1,443 correct stops and 924 dual-credit stops in 26,900 episodes. The room-equal similarity advantage fell from +6.11 points to +0.38 for disjoint goals. The earlier single-kitchen experiment showed the same attenuation.
+For disjoint goals at 1\,m, the primary room-equal analysis found no detectable difference between similarity groups. Its interval spans zero and allows a small advantage or disadvantage. Pooling episodes gives a small positive contrast whose interval just clears zero. Both estimates are below half a percentage point; only the pooled interval excludes zero.
+
+Rescoring the same 26,900 native trajectories at 1.0, 0.5 and 0.25\,m yields 1,487, 362 and 99 correct stops. At 0.25\,m only 15 correct stops occurred among the 15,750 episodes whose 1\,m zones were certified disjoint. At this radius the room-equal high-minus-low difference was +0.41 points [0.21, 0.61] overall and +0.06 [$-0.03$, $+0.15$] in the fixed disjoint subset. These sparse outcomes make the radius comparison exploratory. In the four-heading census, 2,690 images produced 2,444 arrivals, 1,443 correct stops and 924 dual-credit stops in 26,900 episodes. The room-equal similarity advantage fell from +6.11 points to +0.38 for disjoint goals. The earlier single-kitchen experiment showed the same attenuation.
 
 \begin{center}\begin{minipage}{\linewidth}\centering
 \includegraphics[width=.94\linewidth]{proximity_en.pdf}\par\smallskip
-\raggedright\small Figure 2. Similarity contrasts before and after isolating spatially distinct destinations. Segments are four-room 95\% goal-cluster intervals. The earlier kitchen study is shown as published point estimates.
+\raggedright\small Figure 2. Similarity contrasts before and after isolating spatially distinct destinations. The kitchen points use the earlier round-1,665 checkpoint, five training goals, and ten initially unsolved starts sampled with replacement per target. Both four-room rows use the round-1,959 checkpoint and ten distinct starts per target, each at least 1\,m away by its protocol's walking metric. Native runs in both studies turn 15° and translate 0.25\,m along the current heading. The four-heading row uses measured 90° turns, cardinal translations and graph distances. The four-room segments are room-equal 95\% goal-cluster intervals. The earlier kitchen values are published point estimates; the three rows are not a controlled comparison of checkpoints.
 \end{minipage}\end{center}
 
 \subsection{Where does the agent stop after passing the goal?}
@@ -51,7 +53,7 @@ Of these pass-throughs, 204 ended in an active stop still within 1 m of the assi
 
 \subsection{Paired image swaps and successor-value action selection}
 
-The two arms of each of 160 pairs share the start, heading and all three random streams. Changing the request changed the terminal pose in 120/160 pairs. Across 320 arms, five stops satisfied the requested goal, four the alternative, 103 another trained destination and 208 another location. Fifteen stops satisfied the old goal most similar to the instructed image, versus 31 for the old goal most similar to the alternative image. The matched room-equal difference was -5.00 [-9.06, -0.62] points. This runs against a universal nearest-image retrieval account. Familiar locations earn measurable credit, yet their attraction does not mean each new request sends the agent to its closest training photograph.
+Within the 16 distinct image pairs, each of ten matched starts supplies two arms with the same start pose and all three random streams (160 matched starts). Changing the request changed the terminal pose in 120/160 pairs. Across 320 arms, five stops satisfied the requested goal, four the alternative, 103 another trained destination and 208 another location. Fifteen stops satisfied the old goal most similar to the instructed image, versus 31 for the old goal most similar to the alternative image. The matched room-equal difference was -5.00 [-9.06, -0.62] points. This runs against a universal nearest-image retrieval account. Familiar locations earn measurable credit, yet their attraction does not mean each new request sends the agent to its closest training photograph.
 
 Each similarity stratum contributed 160 swap requests. At high similarity, two stops satisfied the instruction and one the alternative. At low similarity the corresponding counts were three and three. Correct stops sit near a floor in both strata, making changes of route and the destinations of erroneous stops especially informative.
 

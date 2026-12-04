@@ -16,7 +16,7 @@ The original kitchen experiment tested 675 held-out goal images from ten starts 
 
 ![Kitchen study. The high-minus-low visual similarity gap was 13.72 percentage points overall and 0.54 among disjoint goals.](assets/similarity-gap.png)
 
-The four-room study asks whether the same pattern appears across a kitchen, living room, bedroom and bathroom. A separately trained policy completed **26,900** native trials with **2,690** held-out images. It reached the requested region **1,798** times and stopped correctly **1,487** times. **1,040** correct stops also earned credit for a scored training destination. The room-averaged high-minus-low correct-stop gap was **+6.63 points** overall and **+0.36 points** with disjoint regions. [Four-room data and methods](versions/v2.0.0/evaluation/)
+The four-room study asks whether the same pattern appears across a kitchen, living room, bedroom and bathroom. A separately trained policy completed **26,900** native trials with **2,690** held-out images. It reached the requested region **1,798** times and stopped correctly **1,487** times. **1,040** correct stops also earned credit for a scored training destination. The room-averaged high-minus-low correct-stop gap was **+6.63 points** overall and **+0.36 points** with disjoint regions (95% interval −0.08 to +0.82). [Four-room data and methods](versions/v2.0.0/evaluation/)
 
 ## What happens when the furniture changes?
 
