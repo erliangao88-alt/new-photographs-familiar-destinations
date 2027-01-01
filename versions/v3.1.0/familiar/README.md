@@ -22,6 +22,12 @@ The script checks the exact plans, start poses and random seeds, action bounds, 
 
 We resample whole goal clusters within each room and similarity group for each subset (4,000 draws), carrying the two modes together. Image swaps draw the four photo pairs in each room with replacement 10,000 times and retain both requests at all ten starts. All intervals are pointwise. A proximity check compares the most visually similar training reference with a different reference as close as possible in start-to-reference distance. Membership is nonexclusive. The two-photo swap offers a stronger test of the effect of the request.
 
+## Landmark hubs (report §8.1)
+
+Run `python -B hubs.py --out recounted` after the first command. The [vote counts](checks/landmark_edges.csv) include every request and reference pair in the same room. Each row is a candidate edge, including pairs with zero votes. A vote requires an explicit STOP uniquely credited to one old reference. Ten starts always remain in the denominator. The ambiguous count is per request and repeats across references. Do not sum it over references.
+
+[In-degrees](checks/landmark_degrees.csv) count distinct requests reaching each threshold from six to ten votes. Use the mean-code leader at six votes in each room for all columns in Table 8. The four IDs are 2610, 2268, 1624 and 2124. They received 623 of the 873 edges at six votes and 380 of 509 at eight. With sampled codes five edges went to the bathroom sink (1673) and one to the bathroom window (2124). Each arm uses the same 1,497 disjoint photographs and 14,970 trial assignments.
+
 ## Rebuild walking distances
 
 An optional audit runs with SciPy and Shapely 2 in addition to NumPy. Run `python -B geometry.py --out walking-check.json` in this directory. It uses the original collision fields and v3 distance solver to recalculate each pose-to-goal walking distance and terminal distances to all scored references. It checks every 1 m, 0.5 m and 0.25 m threshold against the archived trajectories.

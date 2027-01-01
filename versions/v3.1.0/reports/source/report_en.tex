@@ -19,19 +19,19 @@ A delivery robot passes the right door and leaves the parcel at another. Should 
 \take{\textbf{Three tests for a transfer claim.} Did the robot decide to stop correctly? Would an old destination also have earned credit? Did the policy receive the same kind of representation at training and test time?}
 
 \sect{1}{What can a successful episode establish?}
-In \href{https://arxiv.org/pdf/1908.06376#page=8}{Section 7.1} of VUSFA, Siriwardhana et al.\ count reaching a goal in fewer than 500 steps as success, with ten random starts. Their Table 1 reports 20.01\% across all states. The score requires no decision to end the task and does not jointly stratify goals by visual and spatial proximity to training destinations.\cite{vusfa,upstream}
+In \href{https://arxiv.org/pdf/1908.06376#page=8}{Section 7.1} of VUSFA, Siriwardhana et al.\ count reaching a goal in fewer than 500 steps as success, with ten random starts. Their Table 1 reports 20.01\% across all states. The score requires no decision to end the task and does not jointly stratify goals by visual and spatial proximity to training destinations.~\cite{vusfa,upstream}
 
-We score each trace twice. A visit requires a walking distance of at most 1\,m and heading error below $25^\circ$. Completion requires a voluntary STOP at an eligible pose. All trained identities are excluded from the novel set. The paper uses discrete state hits. Our paired differences concern this robot's tolerances and cannot numerically correct the published 20.01\%.\cite{anderson,zhu}
+We score each trace twice. A visit requires a walking distance of at most 1\,m and heading error below $25^\circ$. Completion requires a voluntary STOP at an eligible pose. All trained identities are excluded from the novel set. The paper uses discrete state hits. Our paired differences concern this robot's tolerances and cannot numerically correct the published 20.01\%.~\cite{anderson,zhu}
 
 \sub{Where the policy input changes}
-For training stability, \href{https://arxiv.org/pdf/1908.06376#page=7}{Section 6.1} uses state and goal means for the policy and successor features, and a reparameterized representation for task weights $\omega$. At inference both inputs are sampled. The authors suggest this encourages exploration and generalization. Table 1 compares models without isolating that switch at fixed weights.\cite{vusfa}
+For training stability, \href{https://arxiv.org/pdf/1908.06376#page=7}{Section 6.1} uses state and goal means for the policy and successor features, and a reparameterized representation for task weights $\omega$. At inference both inputs are sampled. The authors suggest this encourages exploration and generalization. Table 1 compares models without isolating that switch at fixed weights.~\cite{vusfa}
 
 For each branch we supply either $z_b=\mu_b$ or $z_b=\mu_b+\sigma_b\odot\epsilon_b$. Both variants sample legal actions using the same uniform quantile at decision $t$. Drawing independent Gaussian noise at each step is our implementation choice.
 
 \sub{Training and frozen evaluation}
-We used AI2-THOR 5.0.0 with a locally adapted LoCoBot interface. The robot translates 0.25\,m forward or backward, rotates $15^\circ$ in either direction, or stops. A failed motion is temporarily masked. Each input consists of the current $224\times224$ RGB observation and a fixed goal photograph. A frozen ResNet-50 and a shared variational encoder provide the inputs to scene fusion, successor features $\psi$ and task weights $\omega$. The value estimate is $\psi^\top\omega$. The Actor receives scene and successor features.\cite{thor,barreto}
+We used AI2-THOR 5.0.0 with a locally adapted LoCoBot interface. The robot translates 0.25\,m forward or backward, rotates $15^\circ$ in either direction, or stops. A failed motion is temporarily masked. Each input consists of the current $224\times224$ RGB observation and a fixed goal photograph. A frozen ResNet-50 and a shared variational encoder provide the inputs to scene fusion, successor features $\psi$ and task weights $\omega$. The value estimate is $\psi^\top\omega$. The Actor receives scene and successor features.~\cite{thor,barreto}
 
-The local system uses synchronous PPO, potential-based shaping and supervision over feasible route actions. The SF prediction loss trains its predictor with gradients stopped at the shared encoder. Four Players each maintain 512 trajectories. Four steps supply 8,192 transitions per round. Each rollout gets four passes with 512-sample minibatches and 256-sample backward passes. The discount is 0.958, initial learning rate $2\times10^{-5}$ with linear decay, PPO clip 0.2 and gradient cap 40. Seed 351 reached 20,480,000 steps. We froze the final weights.\cite{ppo}
+The local system uses synchronous PPO, potential-based shaping and supervision over feasible route actions. The SF prediction loss trains its predictor with gradients stopped at the shared encoder. Four Players each maintain 512 trajectories. Four steps supply 8,192 transitions per round. Each rollout gets four passes with 512-sample minibatches and 256-sample backward passes. The discount is 0.958, initial learning rate $2\times10^{-5}$ with linear decay, PPO clip 0.2 and gradient cap 40. Seed 351 reached 20,480,000 steps. We froze the final weights.~\cite{ppo}
 \fig{training_en.pdf}{.85}
 \note{Figure 2. Nonoverlapping windows of 50 training rounds. The dashed line marks the 0.2 constraint on mean state-and-goal KL per coordinate. Windows 11, 12 CPU cores, 24 threads, 32 GiB RAM, RTX 4090M with 16 GiB VRAM.}
 
@@ -191,7 +191,7 @@ State sampling disturbed more first actions than goal sampling. The whole-trajec
 
 \take{\textbf{Cost of the switch.} Changing from means to draws turned 783 familiar successes into failures and recovered just one. In 386 of 950 trials the very first action changed, before the routes could diverge. This identifies a direct effect on action choice before any difference in obstacles encountered.}
 \sub{Successor-value lookahead}
-On non-STOP decisions a supplementary controller simulated all four moves and chose the legal successor maximizing $\psi(s',g)^\top E[\omega(g)]$ with mean codes. The sampled Actor kept authority over STOP. This diagnostic requires access to hypothetical next images and tests the decision rule.\cite{barreto}
+On non-STOP decisions a supplementary controller simulated all four moves and chose the legal successor maximizing $\psi(s',g)^\top E[\omega(g)]$ with mean codes. The sampled Actor kept authority over STOP. This diagnostic requires access to hypothetical next images and tests the decision rule.~\cite{barreto}
 On the 320 stratified trials it stopped correctly twice versus the Actor's 13, a difference of $-3.44$ points $[-6.25,-0.94]$. On 320 swap arms the counts were one versus three. On the four-heading stratified trials they were 12 versus 11. These observations give no consistent advantage to one-step successor ranking.
 
 \sub{A separate four-heading control}
@@ -217,21 +217,42 @@ The image-swap preference for the old destination associated with the supplied r
 
 \sect{8}{Discussion of three threats to a transfer claim}
 \sub{1. A first hit credits a passing visit}
-For deliveries or inspections requiring the robot to stop, arrival alone is too permissive. On disjoint tasks in familiar rooms, the mean policy visited the goal region 1,087 times. It ended outside that region 998 times, timed out inside 13 times and stopped correctly 76 times. Even with sampled codes, 89 of 173 visits ended outside. For tasks requiring autonomous termination, counting a visit as completion inflates practical performance.\cite{anderson,watkins}
+For deliveries or inspections requiring the robot to stop, arrival alone is too permissive. On disjoint tasks in familiar rooms, the mean policy visited the goal region 1,087 times. It ended outside that region 998 times, timed out inside 13 times and stopped correctly 76 times. Even with sampled codes, 89 of 173 visits ended outside. For tasks requiring autonomous termination, counting a visit as completion inflates practical performance.~\cite{anderson,watkins}
 
 \sub{2. A new request can select an old place}
 Only 172 of 3,498 mean-code successes were exclusive to the new goal. On disjoint requests we compared the visually nearest training reference with another whose starting distance differed by at most 0.5\,m. Across 6,421 eligible trials, the nearer visual match earned 35.99 points more stops with mean codes and 1.20 more with samples. Swapping the photo at a fixed start systematically shifted the mean policy's choice of familiar endpoint. Proximity creates a chance to share credit. Visual resemblance can steer the robot to the very place that earns it.
 
-Restricting tasks to disjoint regions narrowed the similarity gap from 13.72 to 0.54 points in the kitchen study and from 6.63 to 0.36 in the four-frame study. Both modes here show the same pattern. Checkpoints and protocols differ across studies.\cite{zhu,neo,hu,first,second}
+Restricting tasks to disjoint regions narrowed the similarity gap from 13.72 to 0.54 points in the kitchen study and from 6.63 to 0.36 in the four-frame study. Both modes here show the same pattern. Checkpoints and protocols differ across studies.~\cite{zhu,neo,hu,first,second}
 
 \sub{3. The benefit of sampling at test time remains unproven}
 The switch cost 82.32 points on known goals and reduced novel-goal stopping in familiar rooms from 13.00\% to 2.33\%. Once we exclude possible overlaps, both modes score near 0.5\%. Sampling impaired familiar-route execution without a detectable compensating gain in correct stopping at distinct new destinations. The value of variational training and the decision to inject noise at test time warrant separate tests.
 
-\sub{A landmark as a guide and a stopping trap}
-A familiar landmark can orient a traveller well before it becomes the intended endpoint. The North Star image in the \emph{Analects} and the short paths of small-world networks suggest a design question.\cite{analects,watts,helbing,hoang} Could a place that attracts the robot act as a waypoint for nearby services? We define a candidate landmark by a reproducibly high share of wrong stops relative to an accessibility-matched control. Calling it a hub makes a prediction about navigation behaviour, without assuming that the room has a scale-free topology.
-
-A test would expose the agent equally to two landmarks but reward stopping at only one. New facilities would sit nearby with disjoint stop zones. Swapping photos, then replacing the rewarded landmark, should move and then reduce the excess old stops. A useful hub should increase regional arrivals and facility stops. More regional arrivals alone would identify a stopping trap.
 \take{\textbf{Reporting recommendation.} Release the training and test poses, report first arrival and voluntary STOP separately, identify old destinations that also qualify, and repeat swaps at matched starts in disjoint regions.}
+
+\sect{8.1}{The landmark-hub conjecture}
+Travellers bound for different places can take their bearings from the same star. The North Star in the \emph{Analects} offers that image. Scale-free networks suggest a structural analogy. A few high-degree hubs can connect to many other nodes.~\cite{analects,barabasi} If many requests lead a robot back to a handful of familiar places, could we design those places to guide it to nearby services?
+
+\sub{How many photographs repeatedly lead to one old destination?}
+We use the 1,497 photographs whose success regions are disjoint from all scored training regions. We draw a directed edge from photograph $g$ to old destination $h$ if, in at least six of ten trials, the robot issues STOP in a pose credited exclusively to $h$ among the old destinations. Timeouts and ambiguous stops stay in the denominator and cast no vote. The in-degree of $h$ counts distinct photographs that repeatedly draw the robot there.
+
+\captext{Table 8. Highest in-degree destination per room under mean encoding at six votes. The last two columns retain these same sites. All counts refer to photographs.}
+{\small\centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
+Room & Old destination (ID) & Photos & Mean $\geq6$ & Mean $\geq8$ & Sampled $\geq6$\\\midrule
+Kitchen & Stool (2610) & 401 & 152 & 85 & 0\\
+Living room & Dining table (2268) & 807 & 354 & 218 & 0\\
+Bedroom & Bed with laptop (1624) & 139 & 44 & 20 & 0\\
+Bathroom & Window (2124) & 150 & 73 & 57 & 1\\\midrule
+Total & Four sites & 1,497 & 623 & 380 & 1\\\bottomrule
+\end{tabular*}\par}
+
+With mean codes, 873 photographs formed an edge. Of these, 623 (71.36\%) led to the four sites in Table 8. Raising the threshold to eight votes left 509 edges, 380 at the same four sites. Sampled codes produced only six edges at six votes, five at the bathroom sink and one at the window. We selected the four sites on these data, so their concentration is descriptive. These edges record where requests led the robot. They do not establish a power law for the physical environment.
+
+\sub{When could a stopping error become a useful cue?}
+Imagine a hospital with several service counters near a distinctive atrium. The atrium could guide the robot into the right area, leaving the signs above individual counters to guide the last few metres.~\cite{helbing,hoang} Match two landmarks on visibility, familiarity and accessibility. Reward stopping at only one. Give each nearby service a stop region separate from the landmarks and other services. Swap photographs at fixed starts, then replace the rewarded landmark. If the learned attraction accounts for the errors, wrong stops should shift with the photographs and decline after replacement.
+
+To test guidance, compare direct search for each service with a two-stage request from the same start. First approach the landmark, then switch to the service photograph. Both conditions get the same total action budget. Only an active STOP at the requested service completes the task.
+
+\take{\textbf{A falsifiable prediction.} Using the landmark as a waypoint should increase both regional arrivals and correct service stops without increasing premature stops at the landmark. If more robots reach the atrium but fail to find the requested counter, the landmark has failed as a guide to the final destination.}
 
 \sect{9}{Statistical design and reproducibility}
 \sub{Estimand and resampling}

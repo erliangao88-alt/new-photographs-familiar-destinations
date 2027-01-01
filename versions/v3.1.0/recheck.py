@@ -41,6 +41,9 @@ def main():
         env.pop('PYTHONOPTIMIZE',None)
         with (out/(panel+'.log')).open('wb') as log:
             subprocess.run([sys.executable,'-B',d/script,*flags,o],env=env,cwd=d,stdout=log,check=True)
+            if panel=='familiar':
+                subprocess.run([sys.executable,'-B',d/'hubs.py','--baseline',b/'evaluation','--out',o],env=env,cwd=d,stdout=log,check=True)
+                assert (o/'landmark_edges.csv').exists() and (o/'landmark_degrees.csv').exists()
         files=sorted(f for f in o.iterdir() if f.suffix in ['.json','.csv'])
         assert len(files)>=2
         for f in files:check(f,d/folder/f.name)

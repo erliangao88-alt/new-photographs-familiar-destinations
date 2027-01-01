@@ -17,7 +17,7 @@ Can a navigator distinguish a new destination from a familiar place that happens
 | [v1.0.0](versions/v1.0.0/README.md) | Four frames | One kitchen, 5 trained goals, round 1,665 | A first audit of 675 held-out photographs, including image swaps and a successor-value check |
 | [v2.0.0](versions/v2.0.0/README.md) | Four frames | Four rooms, 20 trained goals, 19 references, round 1,959 | 2,690 held-out photos, eight new layouts, controlled recoloring and an endpoint audit |
 | [v3.0.0](versions/v3.0.0/README.md) | One current frame | Four rooms, 20 trained goals, 19 references, round 2,500 | Three training views replaced. Repeated the four-room experiments and paired two ways of running the same policy |
-| [v3.1.0](versions/v3.1.0/README.md) | One current frame | Same frozen v3.0.0 policy | Completed paired inference tests in all four familiar rooms, eight new layouts and the furniture interventions |
+| [v3.1.0 · v3.1.1](versions/v3.1.0/README.md) | One current frame | Same frozen v3.0.0 policy | Completed paired inference tests in all four familiar rooms, eight new layouts and the furniture interventions |
 
 The three training runs use different reference panels. Within each study we compare the correct-stop rate for visually similar and dissimilar requests. When we restrict the comparison to success regions that cannot overlap a scored training destination, the gap narrows in every version.
 
@@ -40,8 +40,10 @@ In eight new layouts, arrivals rose from 36 to 424 on 1,440 native trials. Corre
 
 [Same start, two photographs](versions/v3.1.0/reports/paired-navigation-en.pdf#page=7) · [Recompute the numbers](versions/v3.1.0/README.md#reproduce-all-four-panels) · [New layouts](versions/v3.1.0/unseen/) · [Changing the furniture](versions/v3.1.0/appearance/)
 
-## Can a familiar place become a useful landmark?
+## The landmark-hub conjecture
 
-A landmark could guide a robot into the right neighbourhood yet draw it away from the last few metres. We propose matching two equally familiar landmarks, rewarding STOP at only one, then introducing nearby services with separate stopping regions. Regional arrival, correct service STOP and premature landmark STOP would distinguish guidance from attraction. This is a proposed experiment.
+We tested 1,497 novel photographs with stopping regions disjoint from the familiar destinations. For 873 photographs under mean encoding, at least six of ten starts ended at a single wrong familiar destination for that photograph. **623 of those photographs led to just four places**, one per room. With sampled codes only six photographs cleared the threshold, five at the bathroom sink and one at the bathroom window. [See the counts](versions/v3.1.0/familiar/checks/landmark_degrees.csv).
 
-[Paired study v3.1.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.1.0) · [Download v3.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.0.0) · [v2.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v2.0.0) · [v1.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v1.0.0) · [License](LICENSE) · [Attribution](NOTICE.md)
+Could a landmark that draws the robot to the wrong door help it find the right one? Inspired by the hubs of [scale-free networks](https://doi.org/10.1126/science.286.5439.509), we propose grouping several services around a distinctive landmark. [Section 8.1](versions/v3.1.0/reports/paired-navigation-en.pdf#page=14) describes how to test whether using it as a waypoint helps the robot stop at the requested service.
+
+[Updated report v3.1.1](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.1.1) · [Paired study v3.1.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.1.0) · [Download v3.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.0.0) · [v2.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v2.0.0) · [v1.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v1.0.0) · [License](LICENSE) · [Attribution](NOTICE.md)

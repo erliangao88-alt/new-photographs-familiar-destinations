@@ -1,8 +1,8 @@
-# New Photographs, Familiar Destinations? · v3.1.0
+# New Photographs, Familiar Destinations? · v3.1.1
 
 **What changes when the same successor-feature navigator reads an image two ways?**
 
-[English report](reports/paired-navigation-en.pdf) · [中文实验报告](reports/paired-navigation-zh.pdf) · [LaTeX source](reports/source/) · [Download the paired evidence](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/download/v3.1.0/paired-evidence-v3.1.0.zip)
+[English report](reports/paired-navigation-en.pdf) · [中文实验报告](reports/paired-navigation-zh.pdf) · [LaTeX source](reports/source/) · [Download the paired evidence](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/download/v3.1.1/paired-evidence-v3.1.1.zip)
 
 A photograph of a new destination can help the robot take a familiar route. What tells it that it has reached the right door? We compare the two inference modes across **all four evaluation panels** of the [single-frame study](../v3.0.0/). The [round-2,500 weights](../v3.0.0/freeze.json) and [training history](../v3.0.0/training/) are unchanged. No additional learning took place.
 
@@ -54,6 +54,12 @@ Among 1,011 mean-code visits to disjoint goals without a correct stop, 788 ended
 - [Eight new layouts](unseen/) include 1,440 random and 240 matched native comparisons plus the 58,640-trial four-heading census. In that census visits increased from 3,581 to 15,643 and correct stops from 1,321 to 1,438. The latter gain was +0.20 points [−0.04, 0.44]. The native sample and four-heading census have different starts and geometry.
 - [Changing furniture appearance](appearance/) compares 800 native and 800 graph requests per mode. Recolouring the target and updating the photograph cost 6.0 points with sampled and 2.5 with mean codes in the native simulator. Their difference, +3.5 points [−2.5, 9.5], did not establish better resistance to recolouring.
 - The [v3.0.0 SF lookahead](../v3.0.0/evaluation/) is a separate controller diagnostic. This release compares the two Actor encodings, with no change to the successor-value model.
+
+## The landmark-hub conjecture
+
+On 1,497 requests with disjoint stopping regions, we connected a novel photograph to an old destination when at least six of its ten starts ended in an explicit STOP uniquely assigned to that site. With mean codes, **623 of 873 edges** pointed to the four room leaders. With eight votes required, **380 of 509** still pointed to those four. With sampled codes, only six edges met the original threshold across the full panel. Five pointed to the bathroom sink and one to the window. We chose each room leader on the mean-code data at six votes. This exploratory graph measures concentration of errors.
+
+Inspired by the hubs of [scale-free networks](https://doi.org/10.1126/science.286.5439.509), we ask whether a landmark could serve several destinations if the robot learned to use it as a waypoint. Section 8.1 proposes an equal-budget test of the final approach. [Votes](familiar/checks/landmark_edges.csv) · [Incoming photographs](familiar/checks/landmark_degrees.csv) · [Method](familiar/hubs.py)
 
 ## Reproduce all four panels
 
