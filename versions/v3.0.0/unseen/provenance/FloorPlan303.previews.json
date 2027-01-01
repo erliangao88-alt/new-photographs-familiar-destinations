@@ -1,0 +1,86 @@
+[
+  {
+    "goal": 4,
+    "gallery_rgb_sha256": "7d25315b5d8dc067c0c4c90cf604837231206c4a73c2927302319247da0129ce",
+    "preview_rgb_sha256": "7d25315b5d8dc067c0c4c90cf604837231206c4a73c2927302319247da0129ce",
+    "identical": true
+  },
+  {
+    "goal": 44,
+    "gallery_rgb_sha256": "83b4133314d4af0dfcec6a7268c05820a3f803e0564d1758978067e5a258dcfa",
+    "preview_rgb_sha256": "83b4133314d4af0dfcec6a7268c05820a3f803e0564d1758978067e5a258dcfa",
+    "identical": true
+  },
+  {
+    "goal": 49,
+    "gallery_rgb_sha256": "446c7afd7c761a39c429272703f13bb36f84af932f14e20d1cadc5ae484643e0",
+    "preview_rgb_sha256": "446c7afd7c761a39c429272703f13bb36f84af932f14e20d1cadc5ae484643e0",
+    "identical": true
+  },
+  {
+    "goal": 54,
+    "gallery_rgb_sha256": "8f417cd3b18e9cff58478feab286e1e1a79864478b9748556d1a8298c21b762d",
+    "preview_rgb_sha256": "8f417cd3b18e9cff58478feab286e1e1a79864478b9748556d1a8298c21b762d",
+    "identical": true
+  },
+  {
+    "goal": 59,
+    "gallery_rgb_sha256": "419af3fd9ae252649e13cfa3fe9318a1d47e566ba4592e044513f6f905ee81cd",
+    "preview_rgb_sha256": "419af3fd9ae252649e13cfa3fe9318a1d47e566ba4592e044513f6f905ee81cd",
+    "identical": true
+  },
+  {
+    "goal": 115,
+    "gallery_rgb_sha256": "ba0705447aed72feb3de236b29cdb47b944a112781f169d38bdbbef83eff9e82",
+    "preview_rgb_sha256": "ba0705447aed72feb3de236b29cdb47b944a112781f169d38bdbbef83eff9e82",
+    "identical": true
+  },
+  {
+    "goal": 127,
+    "gallery_rgb_sha256": "81247c0537e17f371d9da52b3029195f867be8954788b8f2d84f07f86953b455",
+    "preview_rgb_sha256": "81247c0537e17f371d9da52b3029195f867be8954788b8f2d84f07f86953b455",
+    "identical": true
+  },
+  {
+    "goal": 135,
+    "gallery_rgb_sha256": "f0d435b14a5f3a62350d80d1f37007e2c10d6e0d79a7d071774e119288839bfd",
+    "preview_rgb_sha256": "f0d435b14a5f3a62350d80d1f37007e2c10d6e0d79a7d071774e119288839bfd",
+    "identical": true
+  },
+  {
+    "goal": 158,
+    "gallery_rgb_sha256": "9d6abe3beb8bd0e9219c56243cd60d6d15c00b3f357f2b6c1e97f00be96a5628",
+    "preview_rgb_sha256": "9d6abe3beb8bd0e9219c56243cd60d6d15c00b3f357f2b6c1e97f00be96a5628",
+    "identical": true
+  },
+  {
+    "goal": 237,
+    "gallery_rgb_sha256": "a98ce213eb5b3fbe93bcc7134c0aea53b4d8606a108c57fe33d9045e0402928b",
+    "preview_rgb_sha256": "a98ce213eb5b3fbe93bcc7134c0aea53b4d8606a108c57fe33d9045e0402928b",
+    "identical": true
+  },
+  {
+    "goal": 274,
+    "gallery_rgb_sha256": "6e6048b6206bfefedcf0a112d185a3364eaf26d1df4e7969a9bd20b9910a377c",
+    "preview_rgb_sha256": "6e6048b6206bfefedcf0a112d185a3364eaf26d1df4e7969a9bd20b9910a377c",
+    "identical": true
+  },
+  {
+    "goal": 275,
+    "gallery_rgb_sha256": "cb24ce38dbc0daa8aa7384b344acb3b31f69d33abd8e12f7c76de2de8bf9d9c5",
+    "preview_rgb_sha256": "cb24ce38dbc0daa8aa7384b344acb3b31f69d33abd8e12f7c76de2de8bf9d9c5",
+    "identical": true
+  },
+  {
+    "goal": 296,
+    "gallery_rgb_sha256": "f54e37d9dbfbbf01de95533de1d8978b95f3e67e869c4d180edb8f9284e59890",
+    "preview_rgb_sha256": "f54e37d9dbfbbf01de95533de1d8978b95f3e67e869c4d180edb8f9284e59890",
+    "identical": true
+  },
+  {
+    "goal": 336,
+    "gallery_rgb_sha256": "d02443da098ee30106bf6a82acb55751a2a6381cd2bbea239c547ee0fac16e03",
+    "preview_rgb_sha256": "d02443da098ee30106bf6a82acb55751a2a6381cd2bbea239c547ee0fac16e03",
+    "identical": true
+  }
+]

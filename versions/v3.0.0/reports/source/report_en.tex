@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\input{layout}
+\newcommand{\headtext}{Successor-feature navigation \enspace / \enspace Experimental report}
+\hypersetup{pdftitle={New Photographs, Familiar Destinations? A single-frame audit of successor-feature navigation},pdflang={en}}
+\begin{document}
+\mast{New Photographs, Familiar Destinations?}{How goal overlap and latent sampling change the evidence\\for zero-shot successor-feature navigation}
+{\sffamily\small E. Gao \hfill Four familiar rooms \quad 8 new layouts \quad Frozen round 2,500}\par
+\sub{Abstract}
+A robot can recognize the neighbourhood in a photograph yet stop at a different door. We examine what a novel-goal success rate credits in an image-conditioned successor-feature policy. In 26,900 trials with 2,690 held-out photographs, the robot entered the requested region 826 times and chose to stop there 627 times. Of these stops, 373 also qualified for a training destination. The room-averaged advantage of visually similar goals was 2.07 percentage points. It fell to 0.22 points on geometrically disjoint requests, with no detectable difference at the 95\% level.
+
+A paired diagnostic identified a second influence. On 950 familiar tasks, changing only how two latent codes entered the frozen policy raised correct stops from 147 to 929. In a separate photo-swap test with disjoint requests, this highly effective familiar-goal policy stopped at training destinations in 270 of 320 trials and at the requested new destination in none. The supplied image often predicted \emph{which old destination} the robot chose. This result depends on the inference rule. It supports evaluating the identity of a robot's chosen endpoint alongside arrival.
+\fig{inference_en.pdf}{.97}
+\note{Figure 1. Correct stops in 50 trials per known goal. Each segment compares the same starts and random action quantiles with one frozen set of weights. Both policies sample actions.}
+\take{\textbf{Central question.} If a new photograph leads a robot to a familiar stopping place, what evidence shows that it learned to seek the new one? We test the distinction through geometry, counterfactual instructions and changes of appearance.}
+
+\sect{1}{What the evaluation measures}
+Siriwardhana et al.\ distinguish zero-shot navigation in familiar scenes from subsequent adaptation. We follow the frozen protocol of their §§6.1 and 7.1. Each new goal receives ten random starts and a maximum of 500 decisions. We sample one state code and one goal code at every decision, then sample a legal action. The paper specifies reparameterization on both branches. The refresh interval and random streams are implementation choices.\cite{vusfa,upstream}
+
+The paper credits reaching a discrete state automatically. Its Table 1 includes training states in the enumerated gallery. Our novel set excludes all trained identities. We score a visit within 1\,m walking distance and under $25^\circ$ heading error, and separately a voluntary STOP there. A trial can leave after a visit. The pose tolerances and action vocabulary differ from the original, so its absolute success rates are not a numerical baseline for this robot.\cite{anderson,zhu}
+\sub{Training and frozen evaluation}
+We used AI2-THOR 5.0.0 with a locally adapted LoCoBot interface. The robot translates 0.25\,m forward or backward, rotates $15^\circ$ in either direction, or stops. A failed motion is temporarily masked. Each input consists of the current $224\times224$ RGB observation and a fixed goal photograph. A frozen ResNet-50 and a shared variational encoder provide the inputs to scene fusion, successor features $\psi$ and task weights $\omega$. The value estimate is $\psi^\top\omega$. The Actor receives scene and successor features.\cite{thor,barreto}
+
+The local system uses synchronous PPO, potential-based shaping and supervision over feasible route actions. The SF prediction loss trains its predictor with gradients stopped at the shared encoder. Four Players each maintain 512 trajectories. Four steps supply 8,192 transitions per round. Each rollout gets four passes with 512-sample minibatches and 256-sample backward passes. The discount is 0.958, initial learning rate $2\times10^{-5}$ with linear decay, PPO clip 0.2 and gradient cap 40. Seed 351 reached 20,480,000 steps. We froze the final weights.\cite{ppo}
+\fig{training_en.pdf}{.94}
+\note{Figure 2. Nonoverlapping windows of 50 training rounds. The dashed line marks the 0.2 constraint on mean state-and-goal KL per coordinate. Windows 11, 12 CPU cores, 24 threads, 32 GiB RAM, RTX 4090M with 16 GiB VRAM.}
+
+Across the final 50 rounds the mean encoder KL was 0.2722, above 0.2. The policy update's approximate KL was 0.000192. Only 0.124\% of probability ratios lay outside the PPO clip interval and none of the 3,200 gradient updates hit the cap. These diagnostics measure different parts of training.
+
+\sect{2}{A different policy at inference time}
+Training used 20 images, five per room. We selected a 19-goal panel after reviewing online performance and initial controls. One low-performing training goal was excluded from the reported controls and every similarity and endpoint reference set. None of the 20 entered the held-out gallery. Each retained goal was tested from 50 distinct random poses at least 1\,m away, outside the success zone.
+\captext{Table 1. Known destinations. Arrivals and STOP are the sampled-latent Actor. The last column gives STOP with both latents at their means. All entries count trials out of 50.}
+{\small\centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}\toprule
+Room & Goal & ID & Arrivals & STOP & Rate & Mean STOP\\\midrule
+\rowsinput goalrows_en.tex 
+\midrule
+All & 19 goals & & 153 & 147 & 15.47\% & 929\\\bottomrule
+\end{tabular*}\par}
+\sub{Holding model, task and action randomness fixed}
+The training Actor consumed the means of both encodings. Returning to that forward pass gave 929/950 correct stops (97.79\%). The two arms differed on 784 outcomes, with 783 gains and one loss. The paired difference was $+82.32$ points [77.16, 87.26]. The sampled Actor timed out once. The mean Actor timed out 15 times, all at the balcony doors.
+
+The final 50 online rounds yielded 25,262 correct stops in 26,124 ended episodes across all training goals, or 25,262/25,483 on the retained panel. Online starts and episode lengths differ from frozen controls. Only the paired trials isolate the inference change. This motivated an exploratory test of the same change on unfamiliar requests.
+
+\sect{3}{How much credit can an old stop receive?}
+We ranked every held-out cardinal photograph by its highest frozen ResNet-50 cosine to a scored training photograph from the same room. A room-specific midpoint separated high and low similarity. At radius $r$, a successful pose can be shared only if one old centre lies within $2r$ and the two headings differ by at most $50^\circ$. Failing this test for every old goal certifies disjointness. Passing it leaves overlap possible. We separately checked the robot's actual final pose against each reference.
+\captext{Table 2. Native sampled Actor, ten starts per novel photograph. Dual counts the subset of correct stops simultaneously acceptable for at least one old reference.}
+{\small\centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Room & Images & Trials & Visits & STOP & Dual\\\midrule
+Kitchen & 675 & 6,750 & 194 & 152 & 84\\
+Living room & 1,047 & 10,470 & 103 & 62 & 22\\
+Bedroom & 424 & 4,240 & 214 & 178 & 101\\
+Bathroom & 544 & 5,440 & 315 & 235 & 166\\\midrule
+Total & 2,690 & 26,900 & 826 & 627 & 373\\\bottomrule
+\end{tabular*}\par}
+
+Potential overlap occurred for 731/1,346 high-similarity images and 462/1,344 low-similarity images. Correct stops numbered 432/13,460 versus 195/13,440. On disjoint requests these counts fell to 38/6,150 versus 46/8,820. The similar group had more chances to score twice for one decision.
+\fig{gap_en.pdf}{.97}
+\note{Figure 3. High minus low similarity, equal room weights and 95\% goal-cluster intervals. Subsetting changes the task distribution. The attenuation is descriptive.}
+
+Of 826 visits, 199 (24.09\%) did not culminate in a correct stop. Of those, 67 stopped at a scored training destination and 132 stopped elsewhere. The bathroom contributed 47 of the 67. Even among the 14,970 disjoint trials, 32 of 89 unconverted visits ended at old goals. A first-hit score conceals these subsequent decisions.
+
+Across disjoint requests we also compared the visually nearest training reference with another old goal of similar starting distance. The nearest one received 2.88 points more stops [2.11, 3.66]. Restricting the initial distance mismatch to 0.5\,m left 6,421 trials and a 1.05-point gap [0.14, 1.94]. This motivated a direct intervention on the request.
+
+\sect{4}{Which destination does the photograph select?}
+We selected 16 pairs of held-out images with disjoint success regions and different nearest training images, four pairs per room. Ten common starts per pair yielded 160 matched starts and 320 requests. Both arms used identical random streams. We compared the final pose with the requested region, the alternate region, and the training regions most similar to each photo.
+
+\captext{Table 3. Native photo swaps. The final two columns credit old destinations nearest in appearance to the supplied or alternative photo. Those labels can overlap.}
+{\small\centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Encoding & Visit & Correct STOP & Any old & Supplied & Alternative\\\midrule
+Sampled & 6 & 3 & 109 & 22 & 28\\
+Means & 22 & 0 & 270 & 192 & 66\\\bottomrule
+\end{tabular*}\par}
+
+\sub{A response to the image can lead to the wrong place}
+The sampled Actor changed endpoints in 115/160 pairs. Correct and alternate stops were tied at three apiece. Its tendency to select the old region linked to the supplied photo was indistinguishable from that linked to the alternate photo ($-1.88$ points, 95\% interval $[-5.31,2.50]$). Successful novel stops were too rare for a precise estimate of task selectivity.
+
+With mean encodings, the endpoint changed in 151/160 pairs. Among 320 requests the robot stopped at the old region linked to the supplied photo 192 times, against 66 for the alternate photo. The difference was $+39.38$ points [20.63, 57.50]. Within-room counts for supplied versus alternate were 46/11, 42/12, 43/9 and 61/34. The direction held in all four rooms. Of 22 visits to the requested region, 19 ended at an old destination. The policy timed out 32 times.
+
+\sub{A second set of novel requests}
+A balanced sample of 32 novel photographs included possible-overlap and disjoint destinations. On 320 paired starts the sampled Actor stopped correctly 13 times. With mean codes this rose to 52. Of those 52, \textbf{51 also qualified for a training goal}. The sample deliberately balances geometry and similarity. Its rate should not be extrapolated to the full gallery.
+\take{The strongest evidence of attraction to a particular old destination comes from the intervention on the supplied photo, under the mean-encoding policy. The sampled policy provides evidence of shared credit but no detectable nearest-photo preference in this swap test.}
+
+\input{case_en}
+\sect{5}{Keeping the room type and changing its layout}
+We transferred the four familiar-room cosine cutoffs to two additional scenes of each type. The resulting groups reflect absolute similarity to the corresponding training room. A new median split in every room would guarantee a high group even when none of its photos looked familiar.
+
+\noindent\begin{minipage}[t]{.445\linewidth}\vspace{0pt}
+\includegraphics[width=\linewidth]{target_examples.jpg}
+\note{Figure 4. Each row contains a familiar-layout held-out image and two matched examples in new rooms. The labels give the scene, view and cosine.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.515\linewidth}\vspace{0pt}
+\captext{Table 4. Random native sample.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Group & Trials & Visits & STOP\\\midrule
+High & 480 & 12 & 6\\
+Low & 960 & 24 & 13\\\midrule
+All & 1,440 & 36 & 19\\\bottomrule
+\end{tabular*}\par}
+We drew up to 12 images per occupied room--similarity cell and ten starts per image. Of 1,440 trials, 130 reached the position radius, 36 also faced the right direction and 19 stopped correctly.
+
+Only the two kitchens and two living rooms offered both similarity groups. Among those four rooms, the high-minus-low STOP difference was $+0.42$ points $[-0.83,1.67]$. In bedrooms and bathrooms, the high group was empty. A pooled contrast would mix visual similarity with room type.
+\end{minipage}
+\sub{Matching tasks across layouts}
+We also paired new-room images with disjoint familiar requests on visual similarity and matched starts by route distance, detour and bearing. Across 240 pairs, visits numbered 4 versus 11 and correct stops 0 versus 5 in familiar versus new rooms. These pairs reused 120 distinct familiar trials. A tighter 125-pair comparison gave 0 versus 2 correct stops. Both comparisons are near the floor, leaving an independent layout penalty unresolved.
+
+A four-heading census covered all 5,864 new-room images from ten starts each. It yielded 3,581 visits and 1,321 correct stops. Among the 797 high-similarity images the robot stopped correctly in 132/7,970 trials. The low group yielded 1,189/50,670. The graph changes both turn size and starting poses.
+
+\sect{6}{Changing the object, then the request}
+One target and one background object per room were recolored separately while keeping the geometry fixed. The original, updated and background-control photographs below refer to the same camera poses. In a fourth condition the robot saw the recolored world but received the original photo.
+
+\noindent\begin{minipage}[t]{.46\linewidth}\vspace{0pt}
+\includegraphics[width=\linewidth]{goal_photos.png}
+\note{Figure 5. The stool, armchair, desk and rack. Each row shows the original, target change and background change.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.505\linewidth}\vspace{0pt}
+\captext{Table 5. The same 200 starts per row.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+Scene and photo & Visit & STOP\\\midrule
+Original & 35 & 34\\
+Target, updated & 23 & 22\\
+Background, updated & 37 & 35\\
+Target, old image & 32 & 31\\\bottomrule
+\end{tabular*}\par}
+Changing the target and refreshing the photograph reduced correct stopping by 6.0 points $[-11.5,-0.5]$. Refreshing a background object gave $+0.5$ points $[-4.5,5.5]$. The bathroom accounted for 11 of the net 12 lost successes.
+
+Holding the altered world fixed, switching from the old photograph to the updated one gained ten successes and lost 19. This yields $-4.5$ points $[-9.5,0.5]$. The photo-only contrast is inconclusive.
+\end{minipage}
+\sub{What the intervention holds fixed}
+The study reused the checked material assets from v2. The archived geometry checks covered 32,496 cardinal action transitions and 384,861 ordered graph distances. All agreed. Original target masks covered 14.35--23.83\% of their images versus 1.92--3.06\% for background controls. Appearance changes were larger for targets. The contrast combines object role and visible extent.
+
+The original controls were rendered in a separate pass. Their STOP labels agreed with 199/200 corresponding familiar trials. We use their own paired baseline. Repeating the four conditions on the cardinal graph produced 31, 28, 30 and 37 correct stops in the same order.
+
+\sect{7}{Inference diagnostics and sensitivity analyses}
+\sub{The first decision before routes can diverge}
+At each known start we recomputed the first decision four ways, holding the observation, goal image, weights and categorical quantile fixed. Total variation is half the $L_1$ distance between the two action distributions. This comparison isolates changes before a different movement can alter subsequent observations.
+
+\captext{Table 6. First-action changes relative to the two-mean forward pass, 950 starts.}
+{\small\centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Noise applied & Changed action & Immediate STOP & Mean total variation\\\midrule
+Neither & 0 & 0 & 0.000\\
+Observation only & 350 & 22 & 0.368\\
+Goal only & 161 & 3 & 0.171\\
+Both & 386 & 37 & 0.401\\\bottomrule
+\end{tabular*}\par}
+State sampling disturbed more first actions than goal sampling. The whole-trajectory comparison jointly changes both codes. CPU and CUDA produced identical actions on 2,048 independent reference probes. CPU replay matched all 950 first actions in each recorded mode.
+
+\sub{Successor-value lookahead}
+On non-STOP decisions a supplementary controller simulated all four moves and chose the legal successor maximizing $\psi(s',g)^\top E[\omega(g)]$ with mean codes. The sampled Actor kept authority over STOP. This diagnostic requires access to hypothetical next images and tests the decision rule.\cite{barreto}
+On the 320 stratified trials it stopped correctly twice versus the Actor's 13, a difference of $-3.44$ points $[-6.25,-0.94]$. On 320 swap arms the counts were one versus three. On the four-heading stratified trials they were 12 versus 11. These observations give no consistent advantage to one-step successor ranking.
+
+\sub{How sensitive are the scores to geometry?}
+At 0.50 and 0.25\,m the original native trajectories yielded 125 and 25 correct novel stops. Rebuilding the disjoint subsets at each radius gave high-minus-low gaps of $-0.01$ points $[-0.17,0.17]$ and $+0.05$ $[-0.07,0.17]$. On a measured $90^\circ$ graph, 1,755/26,900 novel trials entered the zone and 1,062 stopped there. All novel views have a qualifying graph pose. One familiar bedroom target at $240^\circ$ is unreachable under the graph heading criterion. On the remaining 900 known trials the graph Actor recorded 123 correct stops.
+
+\sect{8}{Which claims survive the controls?}
+\sub{Three observations, three different questions}
+An image can change the path, draw the robot toward an old location and still fail to specify a new stopping point. The swap experiment separates these possibilities. With mean encodings the robot stopped correctly on 97.79\% of known trials yet ended 84.38\% of disjoint swap requests at old destinations. The supplied image predicted which old location was chosen. The sampled Actor was less competent on familiar routes and showed no detectable preference in the same test. The degree of reliance on a familiar endpoint depends on how the policy is run.
+
+The pattern is consistent with earlier evidence on distance from training goals and misses after a visit.\cite{zhu,neo,watkins,hu} In v1 the kitchen similarity gap narrowed from 13.72 to 0.54 points on disjoint goals. In v2 the four-room gap narrowed from 6.63 to 0.36. Here it narrowed from 2.07 to 0.22. These are within-study contrasts. The checkpoints and protocols differ across versions. Compared with v2, v3 changes the observation history, three training images and the training duration. Even restricting to 800 common starts for 16 unchanged known goals gives 484 versus 126 correct stops under sampled inference. The comparison does not isolate frame count.\cite{first,second}
+
+\sub{A landmark as a guide and a stopping trap}
+A familiar landmark can orient a traveller well before it becomes the intended endpoint. The North Star image in the \emph{Analects} and the short paths of small-world networks suggest a design question.\cite{analects,watts,helbing,hoang} Could a place that attracts the robot act as a waypoint for nearby services? We define a candidate landmark by a reproducibly high share of wrong stops relative to an accessibility-matched control. Calling it a hub makes a prediction about navigation behaviour, without assuming that the room has a scale-free topology.
+
+A test would expose the agent equally to two landmarks but reward stopping at only one. New facilities would sit nearby with disjoint stop zones. Swapping photos, then replacing the rewarded landmark, should move and then reduce the excess old stops. A useful hub should increase regional arrivals and facility stops. More regional arrivals alone would identify a stopping trap.
+\take{\textbf{Reporting recommendation.} Release the training and test poses, report first arrival and voluntary STOP separately, identify old destinations that also qualify, and repeat swaps at matched starts in disjoint regions.}
+
+\sect{9}{Statistical design and reproducibility}
+\sub{Estimand and resampling}
+Let $Y_{gi}$ indicate a correct STOP for goal $g$ and starting pose $i$. Each held-out photograph contributes $\bar Y_g=\sum_{i=1}^{10}Y_{gi}/10$. Within fixed room $r$, let $G_{rsC}$ collect goals in similarity group $s$ and overlap subset $C$. We report the difference in percentage points
+\[
+ \Delta_C=\frac{100}{4}\sum_{r=1}^4
+ \left(\frac{\sum_{g\in G_{rHC}}\bar Y_g}{|G_{rHC}|}
+ -\frac{\sum_{g\in G_{rLC}}\bar Y_g}{|G_{rLC}|}\right).
+\]
+We resampled goals within room and similarity group 4,000 times, keeping the ten starts together. The sensitivity table in \texttt{overlap\_sensitivity.csv} recomputes membership per radius. Weighting episodes equally instead gives $+1.76$ points [1.28, 2.25] overall and $+0.10$ $[-0.15,0.35]$ for disjoint requests. A finite-anchor overlap screen gives $+0.19$ $[-0.21,0.60]$ for requests without verified overlap.
+
+For swaps, the 10,000 bootstrap samples draw four image pairs per room with replacement and keep both arms at all ten starts together. For known goals we resample 19 goal clusters. The material experiment resamples 50 paired starts in each room. The new-layout comparison draws goals within each supported room and group. Intervals are pointwise 95\% percentiles. The diagnostics are exploratory, with one training seed and one checkpoint.
+
+\sub{Audit trail}
+The four cosine cutoffs were 0.7703, 0.7574, 0.7979 and 0.8217. The rooms were FloorPlan1, 201, 301 and 401. The unseen layouts used the following two scene numbers in each series. The native and four-heading trials use separate starts. Extra video searches are excluded from every estimate. Nine videos replay formal controls and ten illustrate separate successes.
+
+\repo{} provides the frozen model, code, numerical trajectories, verification scripts, paired results and 19 recordings. In the familiar archive, \texttt{reproduce\_familiar.py} checks the primary endpoints and \texttt{swap\_specificity.py} reproduces the old-goal comparison. These programs run from recorded evidence without the simulator. Regenerating RGB observations requires the original calibrated assets.
+\input{bibliography}
+\end{document}
+

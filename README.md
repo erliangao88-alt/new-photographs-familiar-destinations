@@ -2,30 +2,42 @@
 
 **Zero-shot visual navigation with successor representations**
 
-A robot reaches the region shown in a kitchen photograph and keeps going. Fifty steps into its run, it stops somewhere else. If we score only arrival, it succeeded. If we asked it to deliver something at the photographed location, where did it finish the job?
+A robot reaches the spot shown in a kitchen photograph and keeps going. At step 50 it stops somewhere else. A first-arrival score credits the trip. A person waiting for a delivery would have a different question. Where did it stop?
 
-![Top-down replay of kitchen goal 1188, trial 7. The robot enters the requested region at step 11 and stops outside it at step 50.](assets/goal-1188-trial-7.gif)
+![Kitchen goal 1188, trial 7. The robot enters the requested region at step 11 and stops outside it at step 50.](assets/goal-1188-trial-7.gif)
 
-**[Score this run yourself](https://erliangao88-alt.github.io/new-photographs-familiar-destinations/)** · [Four-room study and bilingual reports](versions/v2.0.0/README.md) · [Original kitchen study](versions/v1.0.0/README.md)
+**[Score this trajectory yourself](https://erliangao88-alt.github.io/new-photographs-familiar-destinations/)** · [New single-frame study](versions/v3.0.0/README.md) · [English report](versions/v3.0.0/reports/single-frame-navigation-en.pdf) · [中文报告](versions/v3.0.0/reports/single-frame-navigation-zh.pdf) · [19 videos](versions/v3.0.0/videos/)
 
-*Goal 1188, trial 7.* The robot started 2.56 m from the requested view. At step 11 it was 0.97 m away and faced within 15° of the requested heading. Its final STOP was 1.14 m away, at a pose acceptable for two training goals.
+## Three studies, one question
 
-## When does a new photo lead back to an old destination?
+Can a navigator distinguish a new destination from a familiar place that happens to earn the same credit? We revisit [VUSFA](https://arxiv.org/abs/1908.06376) in AI2-THOR, measuring first arrival, voluntary STOP and the training destinations each final pose would also satisfy.
 
-The original kitchen experiment tested 675 held-out goal images from ten starts each. The Actor reached the requested pose region **811 times in 6,750 episodes** and stopped there **668 times**. Of those correct stops, **551 also qualified for a training goal**. Visually similar images had a **13.72 percentage-point** advantage in correct stopping. Among the 435 goals with disjoint stopping regions, the advantage was **0.54 points**. [Kitchen results and reproduction](versions/v1.0.0/README.md)
+| Study | Observation history | Training and test panel | What changed |
+|---|---|---|---|
+| [v1.0.0](versions/v1.0.0/README.md) | Four frames | One kitchen, 5 trained goals, round 1,665 | A first audit of 675 held-out photographs, including image swaps and a successor-value check |
+| [v2.0.0](versions/v2.0.0/README.md) | Four frames | Four rooms, 20 trained goals, 19 references, round 1,959 | 2,690 held-out photos, eight new layouts, controlled recoloring and an endpoint audit |
+| [v3.0.0](versions/v3.0.0/README.md) | One current frame | Four rooms, 20 trained goals, 19 references, round 2,500 | Three training views replaced. Repeated the four-room experiments and paired two ways of running the same policy |
 
-![Kitchen study. The high-minus-low visual similarity gap was 13.72 percentage points overall and 0.54 among disjoint goals.](assets/similarity-gap.png)
+The reference panels differ between versions. Within each study we compare the correct-stop rate for visually similar and dissimilar requests. When we restrict the comparison to success regions that cannot overlap a scored training destination, the gap narrows in every version.
 
-The four-room study asks whether the same pattern appears across a kitchen, living room, bedroom and bathroom. A separately trained policy completed **26,900** native trials with **2,690** held-out images. It reached the requested region **1,798** times and stopped correctly **1,487** times. **1,040** correct stops also earned credit for a scored training destination. The room-averaged high-minus-low correct-stop gap was **+6.63 points** overall and **+0.36 points** with disjoint regions (95% interval −0.08 to +0.82). [Four-room data and methods](versions/v2.0.0/evaluation/)
+| High minus low similarity, percentage points | All novel requests | Disjoint requests |
+|---|---:|---:|
+| Kitchen | +13.72 | +0.54 |
+| Four rooms, four frames | +6.63 | +0.36 |
+| Four rooms, one frame | +2.07 | +0.22 |
 
-## What happens when the furniture changes?
+These are within-study comparisons. A difference between rows cannot isolate the effect of frame count.
 
-We changed the color of one known target in each room. In the **same recolored world**, across 200 paired native starts, the Actor stopped correctly **127 times with the original photo** and **47 times with the updated photo**. Changing the request cost 40.0 percentage points in correct stops (95% paired interval −47.5 to −32.5). The effect was visible for each of the four objects. [Goal photographs, four conditions and raw trajectories](versions/v2.0.0/appearance/)
+## A photograph can select an old destination
 
-In eight previously unseen rooms, the Actor reached 49 requested pose regions and stopped correctly 27 times in 1,470 native trials. A supplement pairs familiar and unseen tasks by image similarity and starting difficulty. [Unseen rooms](versions/v2.0.0/unseen/) · [Selected successful native replays](versions/v2.0.0/videos/)
+The v3 sampled Actor reached 826 of 26,900 new requests and stopped correctly on 627. Of those stops, **373 also qualified for a familiar goal**. On 950 separate known-goal tasks, using the training encoder means instead of sampling the two latent codes raised correct stops from 147 to 929.
 
-A question for the next experiment is whether a familiar landmark can guide a robot to a nearby new facility. If training previously rewarded stopping at the landmark, the same experience might also cause the robot to stop one destination early. The four-room report proposes comparing equally familiar landmarks with different histories of STOP reward. [English and Chinese reports](versions/v2.0.0/reports/)
+What did this more reliable familiar-route policy do with a new photo? On **320 requests with disjoint success regions**, the mean-code policy stopped at a training destination 270 times and at the requested new destination zero times. The old goal most similar to the supplied photograph earned 192 stops. The corresponding count for the alternative photograph was 66. With sampled codes the counts were 22 and 28. The inference rule changes the conclusion we can draw about visual attraction.
 
-These studies revisit VUSFA's zero-shot evaluation and build on earlier work measuring distance to trained targets. The original VUSFA Table 1 reports automatic arrival over all enumerated goal states. Our released trajectories let readers compare an arrival with an explicitly chosen STOP. [VUSFA](https://arxiv.org/pdf/1908.06376) · [Zhu et al.](https://cs.stanford.edu/groups/vision/pdf/zhu2017icra.pdf) · [Navigation evaluation criteria](https://arxiv.org/abs/1807.06757)
+[Same start, two photographs](versions/v3.0.0/reports/single-frame-navigation-en.pdf#page=6) · [Recompute the numbers](versions/v3.0.0/evaluation/FAMILIAR_REPRODUCTION.md) · [New layouts](versions/v3.0.0/unseen/) · [Changing the furniture](versions/v3.0.0/appearance/)
 
-[Download v2.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v2.0.0) · [Download v1.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v1.0.0) · [License](LICENSE) · [Attribution](NOTICE.md)
+## Can a familiar place become a useful landmark?
+
+A landmark could guide a robot into the right neighbourhood yet draw it away from the last few metres. We propose matching two equally familiar landmarks, rewarding STOP at only one, then introducing nearby services with separate stopping regions. Regional arrival, correct service STOP and premature landmark STOP would distinguish guidance from attraction. This is a proposed experiment.
+
+[Download v3.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.0.0) · [v2.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v2.0.0) · [v1.0.0](https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v1.0.0) · [License](LICENSE) · [Attribution](NOTICE.md)

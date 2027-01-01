@@ -1,0 +1,190 @@
+{
+  "native": {
+    "swap": {
+      "pairs": 320,
+      "n_targets": 32,
+      "reach_1m": {
+        "actor": 6,
+        "sf": 2,
+        "actor_only": 6,
+        "sf_only": 2,
+        "sf_minus_actor": {
+          "estimate_pp": -1.25,
+          "ci95_pp": [
+            -2.5,
+            0.0
+          ],
+          "rooms": 4
+        }
+      },
+      "success_1m": {
+        "actor": 3,
+        "sf": 1,
+        "actor_only": 3,
+        "sf_only": 1,
+        "sf_minus_actor": {
+          "estimate_pp": -0.625,
+          "ci95_pp": [
+            -1.5625,
+            0.3125000000000001
+          ],
+          "rooms": 4
+        }
+      },
+      "timeout": {
+        "actor": 0,
+        "sf": 2,
+        "actor_only": 0,
+        "sf_only": 2,
+        "sf_minus_actor": {
+          "estimate_pp": 0.625,
+          "ci95_pp": [
+            0.0,
+            1.25
+          ],
+          "rooms": 4
+        }
+      }
+    },
+    "heldout": {
+      "pairs": 320,
+      "n_targets": 32,
+      "reach_1m": {
+        "actor": 16,
+        "sf": 4,
+        "actor_only": 13,
+        "sf_only": 1,
+        "sf_minus_actor": {
+          "estimate_pp": -3.7500000000000004,
+          "ci95_pp": [
+            -6.5625,
+            -0.9375000000000001
+          ],
+          "rooms": 4
+        }
+      },
+      "success_1m": {
+        "actor": 13,
+        "sf": 2,
+        "actor_only": 12,
+        "sf_only": 1,
+        "sf_minus_actor": {
+          "estimate_pp": -3.4375000000000004,
+          "ci95_pp": [
+            -6.249999999999999,
+            -0.9375
+          ],
+          "rooms": 4
+        }
+      },
+      "timeout": {
+        "actor": 0,
+        "sf": 3,
+        "actor_only": 0,
+        "sf_only": 3,
+        "sf_minus_actor": {
+          "estimate_pp": 0.9375000000000001,
+          "ci95_pp": [
+            0.0,
+            1.8750000000000002
+          ],
+          "rooms": 4
+        }
+      }
+    }
+  },
+  "cardinal": {
+    "swap": {
+      "pairs": 320,
+      "n_targets": 32,
+      "reach_1m": {
+        "actor": 17,
+        "sf": 11,
+        "actor_only": 15,
+        "sf_only": 9,
+        "sf_minus_actor": {
+          "estimate_pp": -1.8750000000000002,
+          "ci95_pp": [
+            -4.0625,
+            0.6250000000000002
+          ],
+          "rooms": 4
+        }
+      },
+      "success_1m": {
+        "actor": 6,
+        "sf": 5,
+        "actor_only": 6,
+        "sf_only": 5,
+        "sf_minus_actor": {
+          "estimate_pp": -0.3125000000000001,
+          "ci95_pp": [
+            -1.8750000000000002,
+            1.2500000000000004
+          ],
+          "rooms": 4
+        }
+      },
+      "timeout": {
+        "actor": 0,
+        "sf": 0,
+        "actor_only": 0,
+        "sf_only": 0,
+        "sf_minus_actor": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "rooms": 4
+        }
+      }
+    },
+    "heldout": {
+      "pairs": 320,
+      "n_targets": 32,
+      "reach_1m": {
+        "actor": 15,
+        "sf": 15,
+        "actor_only": 8,
+        "sf_only": 8,
+        "sf_minus_actor": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -1.8750000000000002,
+            1.8750000000000002
+          ],
+          "rooms": 4
+        }
+      },
+      "success_1m": {
+        "actor": 11,
+        "sf": 12,
+        "actor_only": 6,
+        "sf_only": 7,
+        "sf_minus_actor": {
+          "estimate_pp": 0.3125,
+          "ci95_pp": [
+            -1.25,
+            1.8750000000000002
+          ],
+          "rooms": 4
+        }
+      },
+      "timeout": {
+        "actor": 0,
+        "sf": 1,
+        "actor_only": 0,
+        "sf_only": 1,
+        "sf_minus_actor": {
+          "estimate_pp": 0.3125,
+          "ci95_pp": [
+            0.0,
+            0.9375000000000001
+          ],
+          "rooms": 4
+        }
+      }
+    }
+  }
+}

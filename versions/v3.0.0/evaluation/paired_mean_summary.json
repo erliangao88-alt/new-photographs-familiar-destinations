@@ -1,0 +1,54 @@
+{
+  "heldout": {
+    "actor": {
+      "n": 320,
+      "hit": 16,
+      "stop": 13,
+      "alternate": 0,
+      "also_old": 9,
+      "timeout": 0,
+      "old_stop": 96
+    },
+    "mean": {
+      "n": 320,
+      "hit": 69,
+      "stop": 52,
+      "alternate": 0,
+      "also_old": 51,
+      "timeout": 10,
+      "old_stop": 284
+    },
+    "actor_only": 5,
+    "mean_only": 44
+  },
+  "swap": {
+    "actor": {
+      "n": 320,
+      "hit": 6,
+      "stop": 3,
+      "alternate": 3,
+      "also_old": 0,
+      "timeout": 0,
+      "old_stop": 109,
+      "pairs_changed_endpoint": 115,
+      "nearest_supplied": 22,
+      "nearest_other": 28,
+      "pass_ended_at_reference": 1
+    },
+    "mean": {
+      "n": 320,
+      "hit": 22,
+      "stop": 0,
+      "alternate": 0,
+      "also_old": 0,
+      "timeout": 32,
+      "old_stop": 270,
+      "pairs_changed_endpoint": 151,
+      "nearest_supplied": 192,
+      "nearest_other": 66,
+      "pass_ended_at_reference": 19
+    },
+    "actor_only": 3,
+    "mean_only": 0
+  }
+}

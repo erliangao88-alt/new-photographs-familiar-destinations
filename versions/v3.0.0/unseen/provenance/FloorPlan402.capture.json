@@ -1,0 +1,33 @@
+{
+  "scene": "FloorPlan402",
+  "layout": {
+    "fixedLayout": true,
+    "layoutSchema": 1,
+    "automaticPhysics": false,
+    "authoredCount": 41,
+    "missingObjects": 0,
+    "newObjects": 0,
+    "authoredMaxMeters": 7.450581e-09,
+    "authoredMaxDegrees": 0.0,
+    "worstPositionId": "HandTowel|-00.11|+01.47|+04.81",
+    "worstRotationId": null,
+    "sceneReloaded": true,
+    "sceneSignature": "c81a80f02d272006c650de0629ad0cd6fb36327fc7ead88e941b46ade9a9a3ec",
+    "objectCount": 41
+  },
+  "positions": 98,
+  "poses": 392,
+  "verified_move_ahead_edges": 392,
+  "traversable_directed": 328,
+  "sample_action_replays": 192,
+  "max_sample_rgb_mae": 0.0003985969387755102,
+  "max_sample_rgb_fraction_over_8": 0.0,
+  "player_sha256": {
+    "AI2-THOR-Base.dll": "b165e53a6dcea6d5685bd5b45c1f7206f74a7f5e73e41244d096d1f56d92c8eb",
+    "AI2THOR.exe": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd",
+    "Assembly-CSharp-firstpass.dll": "14a8ca8fd31a1ea79b2b1c18d3fe0c971182aa90bcf40b75241d2abf96e1f7aa",
+    "Assembly-CSharp.dll": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439",
+    "UnityPlayer.dll": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11",
+    "data.unity3d": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c"
+  }
+}

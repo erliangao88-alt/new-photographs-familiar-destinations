@@ -1,0 +1,281 @@
+{
+  "model_sha256": "9d06bfc86bcf3944509261fdd72e48090e39fd318957e81ec7c30328098f5a7e",
+  "round": 2500,
+  "history_frames": 1,
+  "protocol": "Paired first decisions on known destinations, 50 starts per destination.",
+  "encoding": "State and goal independent Gaussian draws with a shared action quantile across conditions.",
+  "scope": "State-only and goal-only variants are first-decision probes. No later outcomes are imputed.",
+  "probability_metric": "Mean over starts of half the L1 distance between the five action probabilities and their means-only counterparts.",
+  "first_action_mismatches": {
+    "both_vs_recorded_actor": 0,
+    "means_vs_recorded_mean": 0,
+    "means_vs_training_forward": 0
+  },
+  "pooled": {
+    "trials": 950,
+    "encodings": {
+      "means": {
+        "changed_vs_means": 0,
+        "mean_total_variation_vs_means": 0.0,
+        "mean_stop_probability": 8.257e-05,
+        "first_action_counts": {
+          "forward": 109,
+          "backward": 189,
+          "left": 290,
+          "right": 362,
+          "STOP": 0
+        }
+      },
+      "state_only": {
+        "changed_vs_means": 350,
+        "mean_total_variation_vs_means": 0.36756081,
+        "mean_stop_probability": 0.02490367,
+        "first_action_counts": {
+          "forward": 87,
+          "backward": 157,
+          "left": 363,
+          "right": 321,
+          "STOP": 22
+        }
+      },
+      "goal_only": {
+        "changed_vs_means": 161,
+        "mean_total_variation_vs_means": 0.17092405,
+        "mean_stop_probability": 0.00267849,
+        "first_action_counts": {
+          "forward": 114,
+          "backward": 176,
+          "left": 322,
+          "right": 335,
+          "STOP": 3
+        }
+      },
+      "both": {
+        "changed_vs_means": 386,
+        "mean_total_variation_vs_means": 0.40053722,
+        "mean_stop_probability": 0.03977446,
+        "first_action_counts": {
+          "forward": 86,
+          "backward": 144,
+          "left": 376,
+          "right": 307,
+          "STOP": 37
+        }
+      }
+    }
+  },
+  "by_room": {
+    "FloorPlan1": {
+      "trials": 250,
+      "encodings": {
+        "means": {
+          "changed_vs_means": 0,
+          "mean_total_variation_vs_means": 0.0,
+          "mean_stop_probability": 5.812e-05,
+          "first_action_counts": {
+            "forward": 22,
+            "backward": 53,
+            "left": 89,
+            "right": 86,
+            "STOP": 0
+          }
+        },
+        "state_only": {
+          "changed_vs_means": 83,
+          "mean_total_variation_vs_means": 0.32621078,
+          "mean_stop_probability": 0.01814032,
+          "first_action_counts": {
+            "forward": 18,
+            "backward": 46,
+            "left": 119,
+            "right": 65,
+            "STOP": 2
+          }
+        },
+        "goal_only": {
+          "changed_vs_means": 43,
+          "mean_total_variation_vs_means": 0.15005506,
+          "mean_stop_probability": 0.00028345,
+          "first_action_counts": {
+            "forward": 26,
+            "backward": 41,
+            "left": 102,
+            "right": 81,
+            "STOP": 0
+          }
+        },
+        "both": {
+          "changed_vs_means": 99,
+          "mean_total_variation_vs_means": 0.37283702,
+          "mean_stop_probability": 0.04455406,
+          "first_action_counts": {
+            "forward": 18,
+            "backward": 38,
+            "left": 121,
+            "right": 61,
+            "STOP": 12
+          }
+        }
+      }
+    },
+    "FloorPlan201": {
+      "trials": 200,
+      "encodings": {
+        "means": {
+          "changed_vs_means": 0,
+          "mean_total_variation_vs_means": 0.0,
+          "mean_stop_probability": 9.973e-05,
+          "first_action_counts": {
+            "forward": 28,
+            "backward": 30,
+            "left": 42,
+            "right": 100,
+            "STOP": 0
+          }
+        },
+        "state_only": {
+          "changed_vs_means": 82,
+          "mean_total_variation_vs_means": 0.41355121,
+          "mean_stop_probability": 0.00791042,
+          "first_action_counts": {
+            "forward": 19,
+            "backward": 33,
+            "left": 59,
+            "right": 88,
+            "STOP": 1
+          }
+        },
+        "goal_only": {
+          "changed_vs_means": 38,
+          "mean_total_variation_vs_means": 0.21808505,
+          "mean_stop_probability": 0.00574985,
+          "first_action_counts": {
+            "forward": 28,
+            "backward": 32,
+            "left": 45,
+            "right": 94,
+            "STOP": 1
+          }
+        },
+        "both": {
+          "changed_vs_means": 94,
+          "mean_total_variation_vs_means": 0.47505924,
+          "mean_stop_probability": 0.02183722,
+          "first_action_counts": {
+            "forward": 16,
+            "backward": 30,
+            "left": 67,
+            "right": 83,
+            "STOP": 4
+          }
+        }
+      }
+    },
+    "FloorPlan301": {
+      "trials": 250,
+      "encodings": {
+        "means": {
+          "changed_vs_means": 0,
+          "mean_total_variation_vs_means": 0.0,
+          "mean_stop_probability": 7.338e-05,
+          "first_action_counts": {
+            "forward": 23,
+            "backward": 54,
+            "left": 83,
+            "right": 90,
+            "STOP": 0
+          }
+        },
+        "state_only": {
+          "changed_vs_means": 91,
+          "mean_total_variation_vs_means": 0.36148887,
+          "mean_stop_probability": 0.03981586,
+          "first_action_counts": {
+            "forward": 26,
+            "backward": 42,
+            "left": 89,
+            "right": 83,
+            "STOP": 10
+          }
+        },
+        "goal_only": {
+          "changed_vs_means": 47,
+          "mean_total_variation_vs_means": 0.16608876,
+          "mean_stop_probability": 0.00309818,
+          "first_action_counts": {
+            "forward": 27,
+            "backward": 51,
+            "left": 90,
+            "right": 80,
+            "STOP": 2
+          }
+        },
+        "both": {
+          "changed_vs_means": 97,
+          "mean_total_variation_vs_means": 0.38408343,
+          "mean_stop_probability": 0.06056303,
+          "first_action_counts": {
+            "forward": 27,
+            "backward": 39,
+            "left": 87,
+            "right": 83,
+            "STOP": 14
+          }
+        }
+      }
+    },
+    "FloorPlan401": {
+      "trials": 250,
+      "encodings": {
+        "means": {
+          "changed_vs_means": 0,
+          "mean_total_variation_vs_means": 0.0,
+          "mean_stop_probability": 0.00010249,
+          "first_action_counts": {
+            "forward": 36,
+            "backward": 52,
+            "left": 76,
+            "right": 86,
+            "STOP": 0
+          }
+        },
+        "state_only": {
+          "changed_vs_means": 94,
+          "mean_total_variation_vs_means": 0.37819045,
+          "mean_stop_probability": 0.03034943,
+          "first_action_counts": {
+            "forward": 24,
+            "backward": 36,
+            "left": 96,
+            "right": 85,
+            "STOP": 9
+          }
+        },
+        "goal_only": {
+          "changed_vs_means": 33,
+          "mean_total_variation_vs_means": 0.15889954,
+          "mean_stop_probability": 0.00219675,
+          "first_action_counts": {
+            "forward": 33,
+            "backward": 52,
+            "left": 85,
+            "right": 80,
+            "STOP": 0
+          }
+        },
+        "both": {
+          "changed_vs_means": 96,
+          "mean_total_variation_vs_means": 0.3850736,
+          "mean_stop_probability": 0.02855608,
+          "first_action_counts": {
+            "forward": 25,
+            "backward": 37,
+            "left": 101,
+            "right": 80,
+            "STOP": 7
+          }
+        }
+      }
+    }
+  }
+}

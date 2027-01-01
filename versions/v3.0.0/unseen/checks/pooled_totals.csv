@@ -1,0 +1,10 @@
+arm,group,goals,episodes,reach,correct_stop,wrong_stop,timeout,reached_then_left,position_only_reach
+random,all,144,1440,36,19,1421,0,17,130
+random,high,48,480,12,6,474,0,6,32
+random,low,96,960,24,13,947,0,11,98
+matched,all,24,240,11,5,235,0,6,20
+matched,high,8,80,1,1,79,0,0,2
+matched,low,16,160,10,4,156,0,6,18
+cardinal,all,5864,58640,3581,1321,57319,0,2260,5849
+cardinal,high,797,7970,356,132,7838,0,224,577
+cardinal,low,5067,50670,3225,1189,49481,0,2036,5272

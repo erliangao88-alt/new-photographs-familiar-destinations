@@ -1,0 +1,116 @@
+{
+  "actor": {
+    "rooms": {
+      "FloorPlan1": {
+        "supplied": 6,
+        "other": 4,
+        "any_reference": 18,
+        "correct": 0,
+        "pairs": [
+          10.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FloorPlan201": {
+        "supplied": 2,
+        "other": 6,
+        "any_reference": 16,
+        "correct": 0,
+        "pairs": [
+          -10.0,
+          5.0,
+          -10.0,
+          -5.0
+        ]
+      },
+      "FloorPlan301": {
+        "supplied": 2,
+        "other": 3,
+        "any_reference": 34,
+        "correct": 2,
+        "pairs": [
+          0.0,
+          0.0,
+          0.0,
+          -5.0
+        ]
+      },
+      "FloorPlan401": {
+        "supplied": 12,
+        "other": 15,
+        "any_reference": 41,
+        "correct": 1,
+        "pairs": [
+          20.0,
+          -10.0,
+          -15.0,
+          -10.0
+        ]
+      }
+    },
+    "mean_pp": -1.8750000000000002,
+    "ci95_pp": [
+      -5.3125,
+      2.5
+    ]
+  },
+  "mean": {
+    "rooms": {
+      "FloorPlan1": {
+        "supplied": 46,
+        "other": 11,
+        "any_reference": 67,
+        "correct": 0,
+        "pairs": [
+          50.0,
+          65.0,
+          5.0,
+          55.0
+        ]
+      },
+      "FloorPlan201": {
+        "supplied": 42,
+        "other": 12,
+        "any_reference": 59,
+        "correct": 0,
+        "pairs": [
+          40.0,
+          75.0,
+          80.0,
+          -45.0
+        ]
+      },
+      "FloorPlan301": {
+        "supplied": 43,
+        "other": 9,
+        "any_reference": 76,
+        "correct": 0,
+        "pairs": [
+          -5.0,
+          75.0,
+          40.0,
+          60.0
+        ]
+      },
+      "FloorPlan401": {
+        "supplied": 61,
+        "other": 34,
+        "any_reference": 68,
+        "correct": 0,
+        "pairs": [
+          100.0,
+          30.0,
+          -10.0,
+          15.0
+        ]
+      }
+    },
+    "mean_pp": 39.375,
+    "ci95_pp": [
+      20.625,
+      57.49999999999999
+    ]
+  }
+}

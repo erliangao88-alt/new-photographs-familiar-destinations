@@ -1,0 +1,238 @@
+{
+  "native/actor": {
+    "scene_counts": {
+      "FloorPlan1": 7080,
+      "FloorPlan201": 10750,
+      "FloorPlan301": 4570,
+      "FloorPlan401": 5770
+    },
+    "scores": {
+      "known": {
+        "episodes": 950,
+        "reach": 153,
+        "correct_stop": 147,
+        "timeout": 1,
+        "wrong_stop": 802,
+        "decisions": 21297,
+        "successful_also_old": 147,
+        "pass_old": 2,
+        "pass_outside": 4,
+        "pass_timeout": 0
+      },
+      "heldout": {
+        "episodes": 26900,
+        "reach": 826,
+        "correct_stop": 627,
+        "timeout": 1,
+        "wrong_stop": 26272,
+        "decisions": 302495,
+        "successful_also_old": 373,
+        "pass_old": 67,
+        "pass_outside": 132,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 6,
+        "correct_stop": 3,
+        "timeout": 0,
+        "wrong_stop": 317,
+        "decisions": 2682,
+        "successful_also_old": 0,
+        "pass_old": 1,
+        "pass_outside": 2,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 2.0674089242452958,
+      "disjoint": 0.22416743390782845,
+      "possible": 2.4658820151777596
+    }
+  },
+  "native/sf": {
+    "scene_counts": {
+      "FloorPlan1": 160,
+      "FloorPlan201": 160,
+      "FloorPlan301": 160,
+      "FloorPlan401": 160
+    },
+    "scores": {
+      "heldout": {
+        "episodes": 320,
+        "reach": 4,
+        "correct_stop": 2,
+        "timeout": 3,
+        "wrong_stop": 315,
+        "decisions": 7468,
+        "successful_also_old": 1,
+        "pass_old": 0,
+        "pass_outside": 2,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 2,
+        "correct_stop": 1,
+        "timeout": 2,
+        "wrong_stop": 317,
+        "decisions": 6408,
+        "successful_also_old": 0,
+        "pass_old": 0,
+        "pass_outside": 1,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 0.0,
+      "disjoint": -1.25,
+      "possible": 1.25
+    }
+  },
+  "cardinal/actor": {
+    "scene_counts": {
+      "FloorPlan1": 7080,
+      "FloorPlan201": 10750,
+      "FloorPlan301": 4570,
+      "FloorPlan401": 5770
+    },
+    "scores": {
+      "known": {
+        "episodes": 950,
+        "reach": 133,
+        "correct_stop": 123,
+        "timeout": 0,
+        "wrong_stop": 827,
+        "decisions": 18625,
+        "successful_also_old": 123,
+        "pass_old": 5,
+        "pass_outside": 5,
+        "pass_timeout": 0
+      },
+      "heldout": {
+        "episodes": 26900,
+        "reach": 1755,
+        "correct_stop": 1062,
+        "timeout": 2,
+        "wrong_stop": 25836,
+        "decisions": 232271,
+        "successful_also_old": 545,
+        "pass_old": 307,
+        "pass_outside": 386,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 17,
+        "correct_stop": 6,
+        "timeout": 0,
+        "wrong_stop": 314,
+        "decisions": 2011,
+        "successful_also_old": 0,
+        "pass_old": 5,
+        "pass_outside": 6,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 3.437691314538512,
+      "disjoint": 0.1912579881647602,
+      "possible": 3.7773815338483687
+    }
+  },
+  "cardinal/sf": {
+    "scene_counts": {
+      "FloorPlan1": 160,
+      "FloorPlan201": 160,
+      "FloorPlan301": 160,
+      "FloorPlan401": 160
+    },
+    "scores": {
+      "heldout": {
+        "episodes": 320,
+        "reach": 15,
+        "correct_stop": 12,
+        "timeout": 1,
+        "wrong_stop": 307,
+        "decisions": 5892,
+        "successful_also_old": 9,
+        "pass_old": 1,
+        "pass_outside": 2,
+        "pass_timeout": 0
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 11,
+        "correct_stop": 5,
+        "timeout": 0,
+        "wrong_stop": 315,
+        "decisions": 4481,
+        "successful_also_old": 0,
+        "pass_old": 3,
+        "pass_outside": 3,
+        "pass_timeout": 0
+      }
+    },
+    "strict_heading_margin_deg": 25.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 3.7500000000000004,
+      "disjoint": 1.25,
+      "possible": 6.25
+    }
+  },
+  "native/mean": {
+    "scene_counts": {
+      "FloorPlan1": 410,
+      "FloorPlan201": 360,
+      "FloorPlan301": 410,
+      "FloorPlan401": 410
+    },
+    "scores": {
+      "known": {
+        "episodes": 950,
+        "reach": 929,
+        "correct_stop": 929,
+        "timeout": 15,
+        "wrong_stop": 6,
+        "decisions": 25299,
+        "successful_also_old": 929,
+        "pass_old": 0,
+        "pass_outside": 0,
+        "pass_timeout": 0
+      },
+      "heldout": {
+        "episodes": 320,
+        "reach": 69,
+        "correct_stop": 52,
+        "timeout": 10,
+        "wrong_stop": 258,
+        "decisions": 15924,
+        "successful_also_old": 51,
+        "pass_old": 14,
+        "pass_outside": 0,
+        "pass_timeout": 3
+      },
+      "swap": {
+        "episodes": 320,
+        "reach": 22,
+        "correct_stop": 0,
+        "timeout": 32,
+        "wrong_stop": 288,
+        "decisions": 26118,
+        "successful_also_old": 0,
+        "pass_old": 19,
+        "pass_outside": 1,
+        "pass_timeout": 2
+      }
+    },
+    "strict_heading_margin_deg": 5.0,
+    "room_equal_observed_high_low_pp": {
+      "all": 13.749999999999998,
+      "disjoint": 0.0,
+      "possible": 27.499999999999996
+    }
+  }
+}

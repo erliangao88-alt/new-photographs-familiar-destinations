@@ -1,0 +1,92 @@
+{
+  "source": "V2 fixed-layout material galleries, segmentation counts and native geometry audits. Shader, collision, trajectory and model assets are checked separately.",
+  "input_match": "V2 and V3 use identical target, start and seed triples for each appearance comparison. All V3 Actor decisions were recomputed.",
+  "model_sha256": "9d06bfc86bcf3944509261fdd72e48090e39fd318957e81ec7c30328098f5a7e",
+  "players": {
+    "stock": {
+      "AI2THOR.exe": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd",
+      "UnityPlayer.dll": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11",
+      "AI2THOR_Data/data.unity3d": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c",
+      "AI2THOR_Data/Managed/AI2-THOR-Base.dll": "b165e53a6dcea6d5685bd5b45c1f7206f74a7f5e73e41244d096d1f56d92c8eb",
+      "AI2THOR_Data/Managed/Assembly-CSharp.dll": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439"
+    },
+    "material": {
+      "AI2THOR.exe": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd",
+      "UnityPlayer.dll": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11",
+      "AI2THOR_Data/data.unity3d": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c",
+      "AI2THOR_Data/Managed/AI2-THOR-Base.dll": "74c78686a9005ba25a9de30df6e92e91263eb01ce9e554971936663b5c7f2c3b",
+      "AI2THOR_Data/Managed/Assembly-CSharp.dll": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439",
+      "AI2THOR_Data/Managed/StudyMaterials.dll": "a73e17ff6ab9e4f4fd79af4c8021387585d0defa2b0da106d02b817c2d8120cc"
+    },
+    "audit": {
+      "AI2THOR.exe": "3e6b1ac372889d60dc801b32319e266e50ab2aa267508dedd869ca4d6d29eebd",
+      "UnityPlayer.dll": "4fbe8373506b67e35108230a38bc4c909b2d8ee647d9260f7bbea1d67de4fd11",
+      "AI2THOR_Data/data.unity3d": "fef5a83a406e04bd5b444f347e5d382e179780fe55fde9ec5523c22289a0992c",
+      "AI2THOR_Data/Managed/AI2-THOR-Base.dll": "2a5ded30a57d65e0faf2db6ff71b633992c0794b4eb8cde502b0e8ce70b9b8a1",
+      "AI2THOR_Data/Managed/Assembly-CSharp.dll": "befa5c80a53e16eb2dacf53a1efeb3ea58750accad8443479484d101e2c24439",
+      "AI2THOR_Data/Managed/StudyMaterials.dll": "180196ef837ff922896bdaa480fa33987ed0fa0af8816a86e18f6c84c8eae23c"
+    }
+  },
+  "rooms": {
+    "FloorPlan1": {
+      "poses": 680,
+      "worlds": 3,
+      "tested_native_edges": 8160,
+      "tested_ordered_position_pairs": 86700,
+      "transition_mismatches": 0,
+      "graph_distance_mismatches": 0,
+      "geometry_fingerprint": "1011|b6fd54c0ac6f686d29a013292e0773a9425d93098d973fd73fd4347cffc0ba88",
+      "goal": 2610,
+      "pose_sha256": "48e771cc69210b4315e462b17593067032d4ad09e7c933386a640a8741f654b7",
+      "cardinal_sha256": "b54f3b954f296886dc3ad0e7ed77d08da7f212c079df8d1ad438880dbd83bb7d",
+      "field_sha256": "f4b07e848c3bf3eb4c2bd2bb6e6ed28248a8d337485589d77bf92629fd498637",
+      "native_v2_keys_matched": 50,
+      "cardinal_v2_keys_matched": 50
+    },
+    "FloorPlan201": {
+      "poses": 1052,
+      "worlds": 3,
+      "tested_native_edges": 12624,
+      "tested_ordered_position_pairs": 207507,
+      "transition_mismatches": 0,
+      "graph_distance_mismatches": 0,
+      "geometry_fingerprint": "792|d613e3af8899ba3bf673a282649fb05054336ffbf6974743bdd63dc3fb08f93c",
+      "goal": 1944,
+      "pose_sha256": "f3e426cf88300aa4eef252b6288e6ef81a7ed40cb0d752bdbbd7eb0f5fed362b",
+      "cardinal_sha256": "62523b7fb17ccaad49c5e4347b9d3d8dabf224c03c4a63fc0859feec397b159a",
+      "field_sha256": "498813582c35bc55442a01e89ccdd174462a20109bb8c163a6a7f7aef5ae4e5f",
+      "native_v2_keys_matched": 50,
+      "cardinal_v2_keys_matched": 50
+    },
+    "FloorPlan301": {
+      "poses": 428,
+      "worlds": 3,
+      "tested_native_edges": 5136,
+      "tested_ordered_position_pairs": 34347,
+      "transition_mismatches": 0,
+      "graph_distance_mismatches": 0,
+      "geometry_fingerprint": "694|32a600400fadccdd733ce34352ad8f41da273c52914de7b809704671698f4671",
+      "goal": 1884,
+      "pose_sha256": "42d3deae06073fd07987b11bb828bf65bab32f8233b765104faf93f16432e7b7",
+      "cardinal_sha256": "a0f4fa46309a758be2fb7038d26c8c0045524f99f0c88caef03a221250b5fe2d",
+      "field_sha256": "5352bbf40437f970adc970a86ef72e9254adf37ee0a1c665a20973ab2f8eee8a",
+      "native_v2_keys_matched": 50,
+      "cardinal_v2_keys_matched": 50
+    },
+    "FloorPlan401": {
+      "poses": 548,
+      "worlds": 3,
+      "tested_native_edges": 6576,
+      "tested_ordered_position_pairs": 56307,
+      "transition_mismatches": 0,
+      "graph_distance_mismatches": 0,
+      "geometry_fingerprint": "355|bffcd8248ac512ac1549dd4634ebfa38b1a3f1ebe53e9a760fb0c5d724334743",
+      "goal": 786,
+      "pose_sha256": "30e56ea2787aa1db1f75e398a393657aab6a95c0dc13078752c8dea31192037c",
+      "cardinal_sha256": "ca47663441fb7eab7dfa71ed810b93b9cf449f80dbc4615c984b5811788025ac",
+      "field_sha256": "7900914daf3262045453684c4c5c18027720ed8186a223674f8c008edb6c27f6",
+      "native_v2_keys_matched": 50,
+      "cardinal_v2_keys_matched": 50
+    }
+  }
+}

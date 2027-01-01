@@ -1,0 +1,5 @@
+arm,measure,rooms,high_minus_low_pp,lower95_pp,upper95_pp
+random,reach,FloorPlan2 FloorPlan3 FloorPlan202 FloorPlan203,1.0416666666666667,-0.8333333333333337,3.125
+random,correct_stop,FloorPlan2 FloorPlan3 FloorPlan202 FloorPlan203,0.41666666666666674,-0.8333333333333335,1.666666666666667
+cardinal,reach,FloorPlan2 FloorPlan3 FloorPlan202 FloorPlan203,1.445827163886992,-0.1747428098793502,3.3515122476652235
+cardinal,correct_stop,FloorPlan2 FloorPlan3 FloorPlan202 FloorPlan203,0.9245558642831876,-0.12962085705497559,2.1287696510252596

@@ -1,0 +1,114 @@
+{
+  "last50": {
+    "first_round": 2451,
+    "last_round": 2500,
+    "trained_20": {
+      "samples": 409600,
+      "ended": 26124,
+      "successes": 25262,
+      "timeouts": 33,
+      "success_fraction": 0.9670035216659011,
+      "mean_episode_return": 8.953072564575443,
+      "successful_start_m": 1.831253071743607,
+      "successful_path_m": 1.339660413891468,
+      "successful_steps": 14.591797957406381,
+      "post_update_goal_kl_nats": 186.3860619200766
+    },
+    "evaluated_19": {
+      "samples": 389200,
+      "ended": 25483,
+      "successes": 25262,
+      "timeouts": 33,
+      "success_fraction": 0.9913275517011341,
+      "mean_episode_return": 9.173416720499825,
+      "successful_start_m": 1.831253071743607,
+      "successful_path_m": 1.339660413891468,
+      "successful_steps": 14.591797957406381,
+      "post_update_goal_kl_nats": 191.47826728013166
+    },
+    "all_training_updates": {
+      "mean_reward": 0.57105300873518,
+      "approximate_kl": 0.00019219614161966492,
+      "clip_fraction": 0.0012353515625,
+      "post_update_mixed_kl": 0.27224298417568205,
+      "post_update_goal_kl_nats": 186.38606353759766,
+      "post_update_state_kl_nats": 92.39075225830078,
+      "value_loss": 0.18703585856885183,
+      "policy_loss": -0.0017633427237524302,
+      "successor_loss": 2.9942613602802157,
+      "entropy": 0.30646760601084677,
+      "total_loss": 0.11721633885053981,
+      "route_loss": 0.8787567344040145,
+      "short_relative_rms": 0.2560558324559944,
+      "optimizer_steps": 3200,
+      "gradient_clips": 0,
+      "max_gradient_norm": 39.04689025878906,
+      "beta_end": 0.039158167433112845,
+      "sf_short_absolute_rms": 1.7303934119963054,
+      "sf_short_relative_rms_pooled": 0.25604414619979693,
+      "action_fractions": {
+        "forward": 0.21646240234375,
+        "backward": 0.1588525390625,
+        "left": 0.274404296875,
+        "right": 0.28658203125,
+        "stop": 0.06369873046875
+      }
+    }
+  },
+  "last150": {
+    "first_round": 2351,
+    "last_round": 2500,
+    "trained_20": {
+      "samples": 1228800,
+      "ended": 78091,
+      "successes": 75447,
+      "timeouts": 77,
+      "success_fraction": 0.9661420650266996,
+      "mean_episode_return": 8.94367396604277,
+      "successful_start_m": 1.8385611813626175,
+      "successful_path_m": 1.3502790580400137,
+      "successful_steps": 14.71708616644797,
+      "post_update_goal_kl_nats": 186.5021298642953
+    },
+    "evaluated_19": {
+      "samples": 1167600,
+      "ended": 76208,
+      "successes": 75447,
+      "timeouts": 77,
+      "success_fraction": 0.9900141717404997,
+      "mean_episode_return": 9.160156944876041,
+      "successful_start_m": 1.8385611813626175,
+      "successful_path_m": 1.3502790580400137,
+      "successful_steps": 14.71708616644797,
+      "post_update_goal_kl_nats": 191.57400472899093
+    },
+    "all_training_updates": {
+      "mean_reward": 0.5683869249622027,
+      "approximate_kl": 0.0006613971851810746,
+      "clip_fraction": 0.005233561197916667,
+      "post_update_mixed_kl": 0.27235585123300554,
+      "post_update_goal_kl_nats": 186.5021294148763,
+      "post_update_state_kl_nats": 92.39026224772135,
+      "value_loss": 0.20319197258659794,
+      "policy_loss": -0.002731000522241326,
+      "successor_loss": 2.9951968216151,
+      "entropy": 0.3069637795444578,
+      "total_loss": 0.12439132208189212,
+      "route_loss": 0.8848946239056144,
+      "short_relative_rms": 0.25607546376238216,
+      "optimizer_steps": 9600,
+      "gradient_clips": 1,
+      "max_gradient_norm": 41.58992385864258,
+      "beta_end": 0.039158167433112845,
+      "sf_short_absolute_rms": 1.7306636939668838,
+      "sf_short_relative_rms_pooled": 0.2560671089980033,
+      "action_fractions": {
+        "forward": 0.21599283854166668,
+        "backward": 0.15965087890625,
+        "left": 0.2761385091145833,
+        "right": 0.28472981770833333,
+        "stop": 0.06348795572916667
+      }
+    }
+  }
+}

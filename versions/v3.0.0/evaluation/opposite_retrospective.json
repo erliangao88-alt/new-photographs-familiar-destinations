@@ -1,0 +1,30 @@
+{
+  "native/actor": {
+    "all_arms": 320,
+    "eligible_arms": 2,
+    "correct_first_translation": 0,
+    "correct_stop": 0,
+    "cross_stop": 0
+  },
+  "native/sf": {
+    "all_arms": 320,
+    "eligible_arms": 2,
+    "correct_first_translation": 0,
+    "correct_stop": 0,
+    "cross_stop": 0
+  },
+  "cardinal/actor": {
+    "all_arms": 320,
+    "eligible_arms": 6,
+    "correct_first_translation": 0,
+    "correct_stop": 0,
+    "cross_stop": 0
+  },
+  "cardinal/sf": {
+    "all_arms": 320,
+    "eligible_arms": 6,
+    "correct_first_translation": 0,
+    "correct_stop": 0,
+    "cross_stop": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "round": 2500,
+  "steps": 20480000,
+  "model_sha256": "9d06bfc86bcf3944509261fdd72e48090e39fd318957e81ec7c30328098f5a7e",
+  "checkpoint_sha256": "286e7c19b842063346c8a303ad92db3a049f05b5fa254193ae28b8cdf0fc45be",
+  "source_run": "FourRoom20_20261229_233415_035618",
+  "frozen_local": "2027-01-01T11:00:42.829839+08:00",
+  "training_goals": 20,
+  "evaluation_reference_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "history_frames": 1
+}

@@ -1,0 +1,22 @@
+{
+  "scene": "FloorPlan202",
+  "source_sha256": "3d746ddb1f5b5b5bbb8adde696d99c579dc6be1daf28809d573734b524fdf8cd",
+  "audit": {
+    "scene": "FloorPlan202",
+    "archive_sha256": "3d746ddb1f5b5b5bbb8adde696d99c579dc6be1daf28809d573734b524fdf8cd",
+    "steps": 3309,
+    "actions": [
+      845,
+      817,
+      815,
+      832
+    ],
+    "blocked": 218,
+    "success": 7,
+    "timeout": 2972,
+    "fresh_player": true,
+    "exhaustive_state_action_pairs": 2944,
+    "max_rgb_mae": 0.005587000425170068,
+    "max_rgb_fraction_over_8": 5.978954081632653e-05
+  }
+}

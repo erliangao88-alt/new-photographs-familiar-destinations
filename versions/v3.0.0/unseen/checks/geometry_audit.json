@@ -1,0 +1,42 @@
+{
+  "FloorPlan2": {
+    "episodes": 280,
+    "poses": 4294,
+    "max_abs_distance_error_m": 0.0
+  },
+  "FloorPlan3": {
+    "episodes": 280,
+    "poses": 2538,
+    "max_abs_distance_error_m": 0.0
+  },
+  "FloorPlan202": {
+    "episodes": 280,
+    "poses": 6093,
+    "max_abs_distance_error_m": 4.76837158203125e-07
+  },
+  "FloorPlan203": {
+    "episodes": 280,
+    "poses": 3883,
+    "max_abs_distance_error_m": 0.0
+  },
+  "FloorPlan302": {
+    "episodes": 140,
+    "poses": 1553,
+    "max_abs_distance_error_m": 0.0
+  },
+  "FloorPlan303": {
+    "episodes": 140,
+    "poses": 2645,
+    "max_abs_distance_error_m": 0.0
+  },
+  "FloorPlan402": {
+    "episodes": 140,
+    "poses": 2011,
+    "max_abs_distance_error_m": 0.0
+  },
+  "FloorPlan403": {
+    "episodes": 140,
+    "poses": 1931,
+    "max_abs_distance_error_m": 0.0
+  }
+}

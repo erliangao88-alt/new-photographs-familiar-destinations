@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "requested_rounds": 2500,
+  "completed_rounds": 2500,
+  "environment_steps": 20480000,
+  "started_at": "2026-12-29T23:34:15",
+  "ended_at": "2027-01-01T08:33:17",
+  "elapsed_seconds": 205150.421,
+  "device": "cuda",
+  "trainable_parameters": 3677189,
+  "active_goal_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ]
+}

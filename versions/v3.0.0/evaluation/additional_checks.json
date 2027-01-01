@@ -1,0 +1,228 @@
+{
+  "mean_minus_sampled": {
+    "base_hit": 153,
+    "alt_hit": 929,
+    "base_stop": 147,
+    "alt_stop": 929,
+    "base_timeout": 1,
+    "alt_timeout": 15,
+    "n": 950,
+    "goals": 19,
+    "alt_only": 783,
+    "base_only": 1,
+    "first_action_changes": 386,
+    "delta_pp": 82.3157894736842,
+    "paired_goal_ci": [
+      77.15789473684211,
+      87.26315789473685
+    ]
+  },
+  "v3_minus_v2_common": {
+    "base_hit": 490,
+    "alt_hit": 132,
+    "base_stop": 484,
+    "alt_stop": 126,
+    "base_timeout": 0,
+    "alt_timeout": 0,
+    "n": 800,
+    "goals": 16,
+    "alt_only": 44,
+    "base_only": 402,
+    "first_action_changes": 450,
+    "delta_pp": -44.75,
+    "paired_goal_ci": [
+      -49.875,
+      -39.5
+    ]
+  },
+  "known": {
+    "n": 950,
+    "arrivals": 153,
+    "correct": 147,
+    "timeouts": 1,
+    "also_old": 147,
+    "passed_old": 2,
+    "passed_unattributed": 4,
+    "passed_timeout": 0,
+    "half": 4,
+    "quarter": 2
+  },
+  "means": {
+    "n": 950,
+    "arrivals": 929,
+    "correct": 929,
+    "timeouts": 15,
+    "also_old": 929,
+    "passed_old": 0,
+    "passed_unattributed": 0,
+    "passed_timeout": 0,
+    "half": 19,
+    "quarter": 3
+  },
+  "novel": {
+    "n": 26900,
+    "arrivals": 826,
+    "correct": 627,
+    "timeouts": 1,
+    "also_old": 373,
+    "passed_old": 67,
+    "passed_unattributed": 132,
+    "passed_timeout": 0,
+    "half": 125,
+    "quarter": 25
+  },
+  "old_assignments_nonexclusive": [
+    {
+      "scene": "FloorPlan1",
+      "goal": 1740,
+      "any": 275,
+      "wrong": 256,
+      "passed": 1,
+      "correct": 19
+    },
+    {
+      "scene": "FloorPlan1",
+      "goal": 1218,
+      "any": 476,
+      "wrong": 468,
+      "passed": 2,
+      "correct": 8
+    },
+    {
+      "scene": "FloorPlan1",
+      "goal": 3102,
+      "any": 261,
+      "wrong": 251,
+      "passed": 0,
+      "correct": 10
+    },
+    {
+      "scene": "FloorPlan1",
+      "goal": 3324,
+      "any": 351,
+      "wrong": 298,
+      "passed": 1,
+      "correct": 53
+    },
+    {
+      "scene": "FloorPlan1",
+      "goal": 2610,
+      "any": 517,
+      "wrong": 503,
+      "passed": 1,
+      "correct": 14
+    },
+    {
+      "scene": "FloorPlan201",
+      "goal": 1944,
+      "any": 438,
+      "wrong": 432,
+      "passed": 0,
+      "correct": 6
+    },
+    {
+      "scene": "FloorPlan201",
+      "goal": 2268,
+      "any": 367,
+      "wrong": 355,
+      "passed": 3,
+      "correct": 12
+    },
+    {
+      "scene": "FloorPlan201",
+      "goal": 5118,
+      "any": 602,
+      "wrong": 598,
+      "passed": 0,
+      "correct": 4
+    },
+    {
+      "scene": "FloorPlan201",
+      "goal": 3576,
+      "any": 308,
+      "wrong": 307,
+      "passed": 2,
+      "correct": 1
+    },
+    {
+      "scene": "FloorPlan301",
+      "goal": 1624,
+      "any": 482,
+      "wrong": 477,
+      "passed": 6,
+      "correct": 5
+    },
+    {
+      "scene": "FloorPlan301",
+      "goal": 1248,
+      "any": 429,
+      "wrong": 389,
+      "passed": 4,
+      "correct": 40
+    },
+    {
+      "scene": "FloorPlan301",
+      "goal": 1884,
+      "any": 239,
+      "wrong": 220,
+      "passed": 1,
+      "correct": 19
+    },
+    {
+      "scene": "FloorPlan301",
+      "goal": 396,
+      "any": 307,
+      "wrong": 272,
+      "passed": 0,
+      "correct": 35
+    },
+    {
+      "scene": "FloorPlan301",
+      "goal": 330,
+      "any": 284,
+      "wrong": 277,
+      "passed": 0,
+      "correct": 7
+    },
+    {
+      "scene": "FloorPlan401",
+      "goal": 2238,
+      "any": 110,
+      "wrong": 100,
+      "passed": 0,
+      "correct": 10
+    },
+    {
+      "scene": "FloorPlan401",
+      "goal": 786,
+      "any": 300,
+      "wrong": 280,
+      "passed": 16,
+      "correct": 20
+    },
+    {
+      "scene": "FloorPlan401",
+      "goal": 1673,
+      "any": 1067,
+      "wrong": 1004,
+      "passed": 23,
+      "correct": 63
+    },
+    {
+      "scene": "FloorPlan401",
+      "goal": 2124,
+      "any": 936,
+      "wrong": 896,
+      "passed": 8,
+      "correct": 40
+    },
+    {
+      "scene": "FloorPlan401",
+      "goal": 672,
+      "any": 251,
+      "wrong": 207,
+      "passed": 2,
+      "correct": 44
+    }
+  ]
+}

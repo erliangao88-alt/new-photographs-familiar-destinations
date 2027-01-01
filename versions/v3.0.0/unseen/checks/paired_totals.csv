@@ -1,0 +1,7 @@
+population,group,pairs,unique_old_trials,distinct_new_targets,old_reach,new_reach,old_stop,new_stop
+all,all,240,120,24,4,11,0,5
+all,high,80,40,8,2,1,0,1
+all,low,160,80,16,2,10,0,4
+caliper_sensitivity,all,125,91,22,4,7,0,2
+caliper_sensitivity,high,45,37,7,2,1,0,1
+caliper_sensitivity,low,80,54,15,2,6,0,1

@@ -1,0 +1,272 @@
+{
+  "schema": "four_room_certified_routes_v1",
+  "scene_order": [
+    "FloorPlan1",
+    "FloorPlan201",
+    "FloorPlan301",
+    "FloorPlan401"
+  ],
+  "rooms": {
+    "FloorPlan1": {
+      "schema": "certified_native_routes_v1",
+      "geometry_sha256": "ed1245b9c294c4aef50970d55c5ec269a11123fc0014d765874b978fa290bdf7",
+      "held_out_observation_cells": [
+        3,
+        18,
+        36,
+        50,
+        57,
+        72,
+        90,
+        95,
+        102,
+        103,
+        104,
+        106,
+        108,
+        119,
+        127,
+        129,
+        138,
+        139
+      ],
+      "matched_move_turn_cases": 19,
+      "held_out_matched_move_turn_cases": 2,
+      "train_counts": {
+        "far_move": [
+          13,
+          29,
+          29,
+          68,
+          35
+        ],
+        "far_turn": [
+          87,
+          31,
+          151,
+          181,
+          125
+        ],
+        "near_turn": [
+          441,
+          441,
+          672,
+          483,
+          609
+        ],
+        "near_stop": [
+          63,
+          63,
+          96,
+          69,
+          87
+        ]
+      },
+      "holdout_count": 210,
+      "sample_unit": "individual state and goal",
+      "goal_anchor_ids": [
+        1740,
+        1218,
+        3102,
+        3324,
+        2610
+      ]
+    },
+    "FloorPlan201": {
+      "schema": "certified_native_routes_v1",
+      "geometry_sha256": "807f0450e0a85fccda185dfb47ac8b56d2bf21817b69f563b6c05a17e6b64f04",
+      "held_out_observation_cells": [
+        7,
+        8,
+        14,
+        17,
+        27,
+        38,
+        50,
+        81,
+        84,
+        85,
+        94,
+        97,
+        114,
+        129,
+        140,
+        149,
+        175,
+        186,
+        194,
+        213
+      ],
+      "matched_move_turn_cases": 13,
+      "held_out_matched_move_turn_cases": 0,
+      "train_counts": {
+        "far_move": [
+          78,
+          66,
+          26,
+          18,
+          13
+        ],
+        "far_turn": [
+          265,
+          193,
+          64,
+          60,
+          33
+        ],
+        "near_turn": [
+          735,
+          693,
+          525,
+          609,
+          420
+        ],
+        "near_stop": [
+          105,
+          99,
+          75,
+          87,
+          60
+        ]
+      },
+      "holdout_count": 198,
+      "sample_unit": "individual state and goal",
+      "goal_anchor_ids": [
+        1944,
+        2268,
+        5118,
+        3372,
+        3576
+      ]
+    },
+    "FloorPlan301": {
+      "schema": "certified_native_routes_v1",
+      "geometry_sha256": "a2ebcb798dcc8773a477a296e3e6f8e9c4f3f297ce44adc9a0dcfca6446ef1f0",
+      "held_out_observation_cells": [
+        0,
+        2,
+        5,
+        6,
+        11,
+        13,
+        16,
+        23,
+        25,
+        27,
+        29,
+        35,
+        38,
+        48,
+        50,
+        52,
+        58,
+        67,
+        78,
+        100
+      ],
+      "matched_move_turn_cases": 12,
+      "held_out_matched_move_turn_cases": 2,
+      "train_counts": {
+        "far_move": [
+          24,
+          22,
+          31,
+          25,
+          16
+        ],
+        "far_turn": [
+          110,
+          53,
+          55,
+          46,
+          54
+        ],
+        "near_turn": [
+          546,
+          819,
+          420,
+          336,
+          294
+        ],
+        "near_stop": [
+          78,
+          117,
+          60,
+          48,
+          42
+        ]
+      },
+      "holdout_count": 191,
+      "sample_unit": "individual state and goal",
+      "goal_anchor_ids": [
+        1624,
+        1248,
+        1884,
+        396,
+        330
+      ]
+    },
+    "FloorPlan401": {
+      "schema": "certified_native_routes_v1",
+      "geometry_sha256": "77b84b170ec21044ae74bd36c202d16d236999f3b681dd91f52fe24c6fbfad1a",
+      "held_out_observation_cells": [
+        3,
+        6,
+        11,
+        22,
+        28,
+        32,
+        34,
+        39,
+        40,
+        49,
+        57,
+        62,
+        69,
+        88,
+        93
+      ],
+      "matched_move_turn_cases": 26,
+      "held_out_matched_move_turn_cases": 1,
+      "train_counts": {
+        "far_move": [
+          56,
+          50,
+          46,
+          60,
+          44
+        ],
+        "far_turn": [
+          140,
+          105,
+          187,
+          157,
+          142
+        ],
+        "near_turn": [
+          420,
+          420,
+          882,
+          945,
+          693
+        ],
+        "near_stop": [
+          60,
+          60,
+          126,
+          135,
+          99
+        ]
+      },
+      "holdout_count": 208,
+      "sample_unit": "individual state and goal",
+      "goal_anchor_ids": [
+        2238,
+        786,
+        1673,
+        2124,
+        672
+      ]
+    }
+  }
+}

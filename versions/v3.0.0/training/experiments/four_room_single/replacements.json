@@ -1,0 +1,5 @@
+[
+  {"scene":"FloorPlan1","local_goal":2,"previous":1122,"pose":3102,"label":"Brown door","zh":"棕色木门"},
+  {"scene":"FloorPlan201","local_goal":2,"previous":4422,"pose":5118,"label":"Balcony doors","zh":"阳台玻璃门"},
+  {"scene":"FloorPlan401","local_goal":3,"previous":3150,"pose":2124,"label":"Bathroom window","zh":"浴室小窗"}
+]

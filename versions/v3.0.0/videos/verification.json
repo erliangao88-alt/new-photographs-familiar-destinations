@@ -1,0 +1,21 @@
+{
+  "clips": 19,
+  "sources": {
+    "registered": 9,
+    "supplemental": 10
+  },
+  "successful_active_stops": 19,
+  "actions": 807,
+  "successful_translations": 270,
+  "starts_at_least_3_5_m": 11,
+  "starts_at_least_3_m": 15,
+  "longest_standard_start_below_3_m": 4,
+  "decoded_movies": 19,
+  "recomputed_routes": 19,
+  "matched_audit_trajectories": 9,
+  "matched_extra_trajectories": 10,
+  "extra_completed_attempts": 330,
+  "max_encoded_camera_mae": 3.7185,
+  "max_encoded_target_mae": 3.0572,
+  "max_recomputed_geodesic_error_m": 2.384185791015625e-07
+}

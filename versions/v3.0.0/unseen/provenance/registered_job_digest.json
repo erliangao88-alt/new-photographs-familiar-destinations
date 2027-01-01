@@ -1,0 +1,98 @@
+{
+  "FloorPlan2.cardinal.jobs.json": {
+    "sha256": "c635e110b9943e5afbadb813a059859c152387c7087ba87c08e01d538f341332",
+    "count": 7560
+  },
+  "FloorPlan2.fullnative.jobs.json": {
+    "sha256": "a33a392a619ecd1fca91f97e7f1a8ed5084544b6979dca0c71e13c9c326e39ff",
+    "count": 280
+  },
+  "FloorPlan2.native.jobs.json": {
+    "sha256": "47c14565c55b6ea3dafb84c000577b20446bf2ef75af62aecc5d04856656d7c1",
+    "count": 40
+  },
+  "FloorPlan202.cardinal.jobs.json": {
+    "sha256": "c8705f9b2303f49acda7e3c9487917fb553310de1cf1e4be0650b04cf31a8b5b",
+    "count": 7360
+  },
+  "FloorPlan202.fullnative.jobs.json": {
+    "sha256": "c2ae9a2b7891ae1ce33fcf0b5d5c62b4de80fd334790388ed5e62f7a4d3c0eef",
+    "count": 280
+  },
+  "FloorPlan202.native.jobs.json": {
+    "sha256": "c2a6d34f8e7c6d9dbbfc3f13bef2ac210e739205afa2401fcead83d884190a9a",
+    "count": 40
+  },
+  "FloorPlan203.cardinal.jobs.json": {
+    "sha256": "13a1870d6a6eaa465370d0ee7ac959078481e6eea16da57268ccd0261993419d",
+    "count": 24920
+  },
+  "FloorPlan203.fullnative.jobs.json": {
+    "sha256": "fb451c0d8a82dc619ee6b767afa2443743633e041a91c5b891d5c07125030a94",
+    "count": 280
+  },
+  "FloorPlan203.native.jobs.json": {
+    "sha256": "e51390297f7cc1adea772403825feda0de89593af482556f9829a9a50eb29ee1",
+    "count": 40
+  },
+  "FloorPlan3.cardinal.jobs.json": {
+    "sha256": "91411542cec52f9cca2d09005593a1170b7e65716d331c8af7e08e2426f5739a",
+    "count": 5600
+  },
+  "FloorPlan3.fullnative.jobs.json": {
+    "sha256": "dd194757c17160da6800c88e198c99f14d43a223a462c86541f116225a0a7618",
+    "count": 280
+  },
+  "FloorPlan3.native.jobs.json": {
+    "sha256": "7ca8b83e71bb8ee3c07fec9a6be0c706ef7123e17751586775c4396b23870677",
+    "count": 40
+  },
+  "FloorPlan302.cardinal.jobs.json": {
+    "sha256": "65990c6846ffdcd1b4454cea0ac959b73424ff29f74b6ebeb00f8738bf239165",
+    "count": 2200
+  },
+  "FloorPlan302.fullnative.jobs.json": {
+    "sha256": "b1df1e1ae535de09242e9aa4873e3b56fa98f201dd4c5459c9e35110eb487521",
+    "count": 140
+  },
+  "FloorPlan302.native.jobs.json": {
+    "sha256": "c867c97b24c40ea66e3b60ee9a5e7aaa9701b8de1c0425cdc8c754dca174efc9",
+    "count": 20
+  },
+  "FloorPlan303.cardinal.jobs.json": {
+    "sha256": "2105af7c3a95166c60be880091e4ccaf931ef57171434247951826e03ee967e1",
+    "count": 3520
+  },
+  "FloorPlan303.fullnative.jobs.json": {
+    "sha256": "ab569e637b7444e9f2a7bf2fd49d7329c0e8bd81b6ebda345e1617dd1628567e",
+    "count": 140
+  },
+  "FloorPlan303.native.jobs.json": {
+    "sha256": "a443470f3db2dd4cb20af0b8396f38b3ace12baae5d331f4aa5f41f3e293e3d3",
+    "count": 20
+  },
+  "FloorPlan402.cardinal.jobs.json": {
+    "sha256": "37448ce8ab53b85cd9af303625df9147da52865d45df21d23b09a7a3faa4af16",
+    "count": 3920
+  },
+  "FloorPlan402.fullnative.jobs.json": {
+    "sha256": "440e22d3470b82050a0fc17ce35ff677e7a600a6f604fec4bad50ae3ac14ca7e",
+    "count": 140
+  },
+  "FloorPlan402.native.jobs.json": {
+    "sha256": "6a07b5236ca330f913d8157966a8855263627afcee5e0538a680f535a4ed53ba",
+    "count": 20
+  },
+  "FloorPlan403.cardinal.jobs.json": {
+    "sha256": "10683657ff5046f45e7978e0fbbb3b6789df312e819ca33c6cf67260dcd2cb6f",
+    "count": 3560
+  },
+  "FloorPlan403.fullnative.jobs.json": {
+    "sha256": "61447194609d42be186d660696297868359f058f007afe12919ceca1208517d0",
+    "count": 140
+  },
+  "FloorPlan403.native.jobs.json": {
+    "sha256": "4b16f2b821e0fd8675e3dec3a14918d58288cbfe315c59fc0fdb942c87869d9d",
+    "count": 20
+  }
+}

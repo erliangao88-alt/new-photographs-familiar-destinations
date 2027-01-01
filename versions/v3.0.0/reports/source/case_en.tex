@@ -1,0 +1,13 @@
+\sect{4.1}{One starting pose, two familiar endpoints}
+From kitchen pose 620 we issued two different photographs to the mean-code Actor. The robot began with the same heading and random seed in each run. Both requests belonged to the low-similarity group. Within that group one can still ask which training photograph is relatively closest.
+\begin{center}\small\sffamily
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}cccc@{}}
+\includegraphics[width=.23\linewidth]{view1860.png}&\includegraphics[width=.23\linewidth]{view2610.png}&\includegraphics[width=.23\linewidth]{view2136.png}&\includegraphics[width=.23\linewidth]{view3102.png}\\
+Request 1860 & Old view 2610 & Request 2136 & Old view 3102\\
+\end{tabular*}\end{center}
+\fig{example_en.pdf}{.96}
+\note{Paired example. Dots mark reachable anchor positions. Colored paths show measured camera positions. The square marks the actual STOP. The diamond identifies the closest training image by cosine, regardless of where the robot stopped.}
+
+For request 1860 the robot stopped after 27 actions, 3.09\,m from the new destination. Its final pose was 0.963\,m and $15^\circ$ from the familiar stool pose. For request 2136 it stopped after 68 actions, 2.26\,m from the new destination and 0.607\,m and $15^\circ$ from the trained door pose. Only the corresponding old destination earned credit on each route.
+
+We selected a readable example among 32 pairs with two unambiguous old endpoints, maximizing the minimum planar separation of plotted markers. The aggregate test in Table 3 counts all 160 pairs. The recording is available under FloorPlan1, pair 3, trial 1 (zero-based), seed 4024544662 in \texttt{FloorPlan1.control.mean.jsonl}.
