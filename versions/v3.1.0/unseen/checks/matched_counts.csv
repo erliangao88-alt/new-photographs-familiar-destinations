@@ -1,0 +1,7 @@
+subset,group,pairs,familiar_trials,distinct_new,sampled_old_reach,sampled_new_reach,sampled_old_stop,sampled_new_stop,sampled_old_timeout,sampled_new_timeout,mean_old_reach,mean_new_reach,mean_old_stop,mean_new_stop,mean_old_timeout,mean_new_timeout
+all,all,240,120,229,4,11,0,5,0,0,10,70,0,1,10,148
+all,high,80,40,80,2,1,0,1,0,0,4,22,0,0,8,54
+all,low,160,80,149,2,10,0,4,0,0,6,48,0,1,2,94
+caliper,all,125,91,124,4,7,0,2,0,0,10,43,0,0,6,73
+caliper,high,45,37,45,2,1,0,1,0,0,4,18,0,0,6,35
+caliper,low,80,54,79,2,6,0,1,0,0,6,25,0,0,0,38

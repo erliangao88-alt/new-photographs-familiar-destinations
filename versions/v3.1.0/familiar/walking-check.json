@@ -1,0 +1,102 @@
+{
+  "FloorPlan1.native.actor.jsonl": {
+    "episodes": 410,
+    "poses": 7630,
+    "max_error_m": 0.0
+  },
+  "FloorPlan1.expanded.actor.jsonl": {
+    "episodes": 6670,
+    "poses": 72717,
+    "max_error_m": 0.0
+  },
+  "FloorPlan1.native.mean.jsonl": {
+    "episodes": 250,
+    "poses": 5495,
+    "max_error_m": 0.0
+  },
+  "FloorPlan1.control.mean.jsonl": {
+    "episodes": 160,
+    "poses": 7247,
+    "max_error_m": 0.0
+  },
+  "FloorPlan1.expanded.mean.jsonl.gz": {
+    "episodes": 6670,
+    "poses": 403528,
+    "max_error_m": 0.0
+  },
+  "FloorPlan201.native.actor.jsonl": {
+    "episodes": 360,
+    "poses": 10679,
+    "max_error_m": 0.0
+  },
+  "FloorPlan201.expanded.actor.jsonl": {
+    "episodes": 10390,
+    "poses": 150806,
+    "max_error_m": 0.0
+  },
+  "FloorPlan201.native.mean.jsonl": {
+    "episodes": 200,
+    "poses": 13837,
+    "max_error_m": 0.0
+  },
+  "FloorPlan201.control.mean.jsonl": {
+    "episodes": 160,
+    "poses": 18482,
+    "max_error_m": 0.0
+  },
+  "FloorPlan201.expanded.mean.jsonl.gz": {
+    "episodes": 10390,
+    "poses": 878768,
+    "max_error_m": 0.0
+  },
+  "FloorPlan301.native.actor.jsonl": {
+    "episodes": 410,
+    "poses": 4823,
+    "max_error_m": 0.0
+  },
+  "FloorPlan301.expanded.actor.jsonl": {
+    "episodes": 4160,
+    "poses": 39900,
+    "max_error_m": 0.0
+  },
+  "FloorPlan301.native.mean.jsonl": {
+    "episodes": 250,
+    "poses": 3326,
+    "max_error_m": 0.0
+  },
+  "FloorPlan301.control.mean.jsonl": {
+    "episodes": 160,
+    "poses": 5529,
+    "max_error_m": 0.0
+  },
+  "FloorPlan301.expanded.mean.jsonl.gz": {
+    "episodes": 4160,
+    "poses": 225598,
+    "max_error_m": 0.0
+  },
+  "FloorPlan401.native.actor.jsonl": {
+    "episodes": 410,
+    "poses": 6278,
+    "max_error_m": 0.0
+  },
+  "FloorPlan401.expanded.actor.jsonl": {
+    "episodes": 5360,
+    "poses": 61811,
+    "max_error_m": 0.0
+  },
+  "FloorPlan401.native.mean.jsonl": {
+    "episodes": 250,
+    "poses": 3591,
+    "max_error_m": 0.0
+  },
+  "FloorPlan401.control.mean.jsonl": {
+    "episodes": 160,
+    "poses": 11424,
+    "max_error_m": 0.0
+  },
+  "FloorPlan401.expanded.mean.jsonl.gz": {
+    "episodes": 5360,
+    "poses": 365996,
+    "max_error_m": 0.0
+  }
+}

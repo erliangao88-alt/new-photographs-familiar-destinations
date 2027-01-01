@@ -1,0 +1,31 @@
+\usepackage[a4paper,top=22mm,bottom=21mm,left=24mm,right=24mm,headheight=15pt,headsep=13pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,array,tabularx,graphicx,xcolor,fancyhdr,hyperref}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{}
+\definecolor{sea}{HTML}{00695F}
+\definecolor{ink}{HTML}{183744}
+\definecolor{muted}{HTML}{4D6871}
+\definecolor{paper}{HTML}{EFF6F4}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt plus .4pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\tabcolsep}{4.3pt}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\mast}[2]{\noindent{\raggedright\fontsize{24}{31}\selectfont\bfseries\color{ink}#1\par}\vspace{3pt}{\noindent\fontsize{14}{18}\selectfont\color{sea}#2\par}\vspace{9pt}}
+\newcommand{\sect}[2]{\clearpage{\noindent\sffamily\fontsize{17}{23}\selectfont\bfseries\color{ink}\textcolor{sea}{#1}\hspace{9pt}#2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\color{sea}\large #1\par}\nopagebreak}
+\newcommand{\captext}[1]{\par{\small\sffamily\bfseries\color{ink}#1\par}\nopagebreak}
+\newcommand{\note}[1]{\par{\small\color{muted}#1\par}}
+\newcommand{\take}[1]{\par\medskip\setlength{\fboxsep}{8pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par}
+\newcommand{\fig}[2]{\par\noindent\makebox[\linewidth]{\includegraphics[width=#2\linewidth]{#1}}\par}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\footnotesize\sffamily\color{muted}\headtext}
+\fancyhead[R]{\footnotesize\sffamily\color{sea}\bfseries VUSFA \ \ /\ \ v3.1.0}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}\href{https://github.com/erliangao88-alt/new-photographs-familiar-destinations/tree/v3.1.0/versions/v3.1.0}{github.com/erliangao88-alt/new-photographs-familiar-destinations}}
+\fancyfoot[R]{\footnotesize\sffamily\thepage}\renewcommand{\headrulewidth}{.35pt}
+\newcommand{\repo}{\href{https://github.com/erliangao88-alt/new-photographs-familiar-destinations/releases/tag/v3.1.0}{GitHub v3.1.0}}
+\raggedbottom
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\makeatletter\let\rowsinput\@@input\makeatother
+

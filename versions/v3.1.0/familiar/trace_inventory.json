@@ -1,0 +1,22 @@
+{
+  "FloorPlan1.expanded.mean.jsonl.gz": {
+    "trials": 6670,
+    "bytes": 3654158,
+    "sha256": "9c2dd07fe221d6ec881746673e29cd9011ac5f1c16d3eb7cff391cdf4fb7402c"
+  },
+  "FloorPlan201.expanded.mean.jsonl.gz": {
+    "trials": 10390,
+    "bytes": 7056307,
+    "sha256": "87fc026748cd506b70a888fe6bd8970a1f10f344b2671c2f2b1aff0dacb5e1b6"
+  },
+  "FloorPlan301.expanded.mean.jsonl.gz": {
+    "trials": 4160,
+    "bytes": 2138843,
+    "sha256": "a299757741e8371a4256e5339cfc855222029d47c4c069ea603ad64f5fc8c3ec"
+  },
+  "FloorPlan401.expanded.mean.jsonl.gz": {
+    "trials": 5360,
+    "bytes": 2956997,
+    "sha256": "7bed140d56dbb1a9ed46274b5810b311613c1a1e72417f200e63660ea2cdd169"
+  }
+}

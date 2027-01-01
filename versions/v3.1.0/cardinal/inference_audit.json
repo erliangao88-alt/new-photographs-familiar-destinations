@@ -1,0 +1,35 @@
+{
+  "checkpoint_sha256": "9d06bfc86bcf3944509261fdd72e48090e39fd318957e81ec7c30328098f5a7e",
+  "grid_engine_sha256": "36df7a0421be8cd57846b2544346e40b500252a079799cffcd501564dd07d14c",
+  "batch": 1024,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "numpy_version": "2.5.1",
+  "rooms": {
+    "FloorPlan1": {
+      "n": 7080,
+      "features_sha256": "f2aa3eddf23494ad1cf3e42279899ca9d8a69aa30a9a26f37a5a7505a11ccf13",
+      "sampled_rechecks": 7080,
+      "sampled_sequence_mismatches": 0
+    },
+    "FloorPlan201": {
+      "n": 10750,
+      "features_sha256": "c22522737601703f29e8d2b2e1a9656ae25862b8a340984d8b471b63f271d1f2",
+      "sampled_rechecks": 10750,
+      "sampled_sequence_mismatches": 0
+    },
+    "FloorPlan301": {
+      "n": 4570,
+      "features_sha256": "562db0e8dff7bd552eb4383be6c511ba3eb57e7d47bbaeb7c24e40c03e7eba45",
+      "sampled_rechecks": 4570,
+      "sampled_sequence_mismatches": 0
+    },
+    "FloorPlan401": {
+      "n": 5770,
+      "features_sha256": "5302030d8f4b5ee56fd7c8bb30957f67ed16fedb0d0de0e901df752c42dfa963",
+      "sampled_rechecks": 5770,
+      "sampled_sequence_mismatches": 0
+    }
+  },
+  "max_torch_reserved_bytes": 79691776
+}

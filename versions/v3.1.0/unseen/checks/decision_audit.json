@@ -1,0 +1,58 @@
+{
+  "FloorPlan2": {
+    "trials": 7560,
+    "sampled_steps": 75717,
+    "sampled_errors": 0,
+    "mean_steps": 2889611,
+    "mean_errors": 0
+  },
+  "FloorPlan3": {
+    "trials": 5600,
+    "sampled_steps": 29746,
+    "sampled_errors": 0,
+    "mean_steps": 812295,
+    "mean_errors": 0
+  },
+  "FloorPlan202": {
+    "trials": 7360,
+    "sampled_steps": 90570,
+    "sampled_errors": 0,
+    "mean_steps": 2156814,
+    "mean_errors": 0
+  },
+  "FloorPlan203": {
+    "trials": 24920,
+    "sampled_steps": 294179,
+    "sampled_errors": 0,
+    "mean_steps": 9131098,
+    "mean_errors": 0
+  },
+  "FloorPlan302": {
+    "trials": 2200,
+    "sampled_steps": 16912,
+    "sampled_errors": 0,
+    "mean_steps": 551830,
+    "mean_errors": 0
+  },
+  "FloorPlan303": {
+    "trials": 3520,
+    "sampled_steps": 28966,
+    "sampled_errors": 0,
+    "mean_steps": 460410,
+    "mean_errors": 0
+  },
+  "FloorPlan402": {
+    "trials": 3920,
+    "sampled_steps": 32524,
+    "sampled_errors": 0,
+    "mean_steps": 1619552,
+    "mean_errors": 0
+  },
+  "FloorPlan403": {
+    "trials": 3560,
+    "sampled_steps": 27848,
+    "sampled_errors": 0,
+    "mean_steps": 885934,
+    "mean_errors": 0
+  }
+}

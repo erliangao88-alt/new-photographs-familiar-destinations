@@ -1,0 +1,98 @@
+{
+  "FloorPlan2": {
+    "sampled": {
+      "episodes": 280,
+      "poses": 4294,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 280,
+      "poses": 111467,
+      "max_abs_distance_error_m": 0.0
+    }
+  },
+  "FloorPlan3": {
+    "sampled": {
+      "episodes": 280,
+      "poses": 2538,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 280,
+      "poses": 74264,
+      "max_abs_distance_error_m": 0.0
+    }
+  },
+  "FloorPlan202": {
+    "sampled": {
+      "episodes": 280,
+      "poses": 6093,
+      "max_abs_distance_error_m": 4.76837158203125e-07
+    },
+    "mean": {
+      "episodes": 280,
+      "poses": 104842,
+      "max_abs_distance_error_m": 4.76837158203125e-07
+    }
+  },
+  "FloorPlan203": {
+    "sampled": {
+      "episodes": 280,
+      "poses": 3883,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 280,
+      "poses": 113256,
+      "max_abs_distance_error_m": 0.0
+    }
+  },
+  "FloorPlan302": {
+    "sampled": {
+      "episodes": 140,
+      "poses": 1553,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 140,
+      "poses": 51891,
+      "max_abs_distance_error_m": 0.0
+    }
+  },
+  "FloorPlan303": {
+    "sampled": {
+      "episodes": 140,
+      "poses": 2645,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 140,
+      "poses": 42398,
+      "max_abs_distance_error_m": 0.0
+    }
+  },
+  "FloorPlan402": {
+    "sampled": {
+      "episodes": 140,
+      "poses": 2011,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 140,
+      "poses": 60913,
+      "max_abs_distance_error_m": 0.0
+    }
+  },
+  "FloorPlan403": {
+    "sampled": {
+      "episodes": 140,
+      "poses": 1931,
+      "max_abs_distance_error_m": 0.0
+    },
+    "mean": {
+      "episodes": 140,
+      "poses": 64196,
+      "max_abs_distance_error_m": 0.0
+    }
+  }
+}
